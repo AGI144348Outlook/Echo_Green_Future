@@ -4,6 +4,8 @@
 
 | Source | Title | License | Files stored | Keywords | Record |
 |---|---|---|---|---|---|
+| huggingface | Rapidata/world-models-physics-generation-human-feedback-benchmark | cc-by | 0/165 | physics | [record](catalog/huggingface/Rapidata_world-models-physics-generation-human-feedback-benchmark/record.json) |
+| huggingface | harborframework/terminal-bench-science-lfs | apache-2.0 | 1/786 | science | [record](catalog/huggingface/harborframework_terminal-bench-science-lfs/record.json) |
 | zenodo | THE HISTORICAL SIGNIFICANCE OF SEALS IN THE STUDY OF MANUSCRIPTS OF JALAL AL DIN RUMI'S WO | cc-by | 0/1 | Corpus of Indus Seals and Inscriptions | [record](catalog/zenodo/24568513/record.json) |
 | zenodo | THE HISTORICAL SIGNIFICANCE OF SEALS IN THE STUDY OF MANUSCRIPTS OF JALAL AL DIN RUMI'S WO | cc-by | 0/1 | Corpus of Indus Seals and Inscriptions | [record](catalog/zenodo/24566322/record.json) |
 | huggingface | Vikhrmodels/russian_physics | apache-2.0 | 0/0 | physics | [record](catalog/huggingface/Vikhrmodels_russian_physics/record.json) |
@@ -12,7 +14,6 @@
 | huggingface | argus-science/et3space-workcell | cc-by | 0/11 | science | [record](catalog/huggingface/argus-science_et3space-workcell/record.json) |
 | huggingface | Royal-lobster/10001-Science-Facts | mit | 0/3 | science | [record](catalog/huggingface/Royal-lobster_10001-Science-Facts/record.json) |
 | huggingface | AItonomy/ScienceIDE-Traces | unknown | 0/0 | science | [record](catalog/huggingface/AItonomy_ScienceIDE-Traces/record.json) |
-| huggingface | Rapidata/world-models-physics-generation-human-feedback-benchmark | cc-by | 0/165 | physics | [record](catalog/huggingface/Rapidata_world-models-physics-generation-human-feedback-benchmark/record.json) |
 | zenodo | LEXICAL-SEMANTIC CLASSIFICATION AND NAMING MOTIVATION OF TOPONYMS IN THE ANDIJAN REGION: A | cc-by | 0/1 | etymology | [record](catalog/zenodo/24498707/record.json) |
 | huggingface | ianncity/GLM-5.2-Science | apache-2.0 | 0/4 | science | [record](catalog/huggingface/ianncity_GLM-5.2-Science/record.json) |
 | huggingface | LisaMegaWatts/philosophy-corpus | mit | 0/77 | philosophy | [record](catalog/huggingface/LisaMegaWatts_philosophy-corpus/record.json) |
@@ -57,7 +58,6 @@
 | huggingface | Lots-of-LoRAs/task691_mmmlu_answer_generation_college_physics | apache-2.0 | 0/5 | physics | [record](catalog/huggingface/Lots-of-LoRAs_task691_mmmlu_answer_generation_college_physics/record.json) |
 | huggingface | mlfoundations-dev/teacher_science_qwq | unknown | 0/16 | science | [record](catalog/huggingface/mlfoundations-dev_teacher_science_qwq/record.json) |
 | huggingface | Rapidata/physics-iq-verified | cc-by | 0/155 | physics | [record](catalog/huggingface/Rapidata_physics-iq-verified/record.json) |
-| huggingface | harborframework/terminal-bench-science-lfs | apache-2.0 | 1/829 | science | [record](catalog/huggingface/harborframework_terminal-bench-science-lfs/record.json) |
 | huggingface | Gen-Verse/Science-Last-Exam-reference | cc-by | 0/0 | science | [record](catalog/huggingface/Gen-Verse_Science-Last-Exam-reference/record.json) |
 | huggingface | lusxvr/agentic-science-trajectories | unknown | 0/0 | science | [record](catalog/huggingface/lusxvr_agentic-science-trajectories/record.json) |
 | huggingface | RA-Data-Science/DiEm_HTR | cc-by | 0/6 | science | [record](catalog/huggingface/RA-Data-Science_DiEm_HTR/record.json) |
