@@ -85,3 +85,11 @@ The former requirement to perform ten prototype tests every hourly run and the h
 ## 9. Honest completion and continuance
 
 Contract 000 continues recursively. Setup means folders/protocols and list-only snapshots published and read back; it does not mean all source files have been contextually read, all capabilities discovered, all branches integrated or all runtimes tested. Repository checkpoints and report issues carry current state and unresolved decisions. Curator updates references before destination copies, preserves failures and routes the next maintained directory/repository. Timothy may revise the roster, priorities or protocols at any time.
+
+## 32. Private Citadel 2024 blueprint reconstruction (temporary appendix)
+
+Timothy-directed workstream, active and dissolvable. The full governance directive and verified completion/retirement conditions are in [C000-CITADEL-2024-BLUEPRINT-RECONSTRUCTION.md](appendices/C000-CITADEL-2024-BLUEPRINT-RECONSTRUCTION.md); coordination is in [Issue #406](https://github.com/AGI144348Outlook/Echo_Green_Future/issues/406).
+
+This entry is a routing record only. Conversation exports, message text, source identifiers, access details, working evidence, checkpoints, and reconstructed blueprint content remain in the authorized private archive environment and must not be copied into this repository or its public discussions.
+
+The appendix remains active until its verified completion conditions are met. Completion dissolves this appendix, not the overarching Contract 000 schedule.
