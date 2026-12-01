@@ -1,0 +1,71 @@
+{
+ "id": "huggingface:seeyounexttime/chinese-dictionary",
+ "title": "seeyounexttime/chinese-dictionary",
+ "url": "https://huggingface.co/datasets/seeyounexttime/chinese-dictionary",
+ "doi": null,
+ "description": "\n\t\n\t\t\n\t\n\t\n\t\tChinese Dictionary (Words and Phrases)\n\t\n\n汉语词典数据集：1.6 万条字词（含拼音、部首、笔画、释义）与 26 万条词语释义。\n\n样本数：280,576\n语言：中文（zh）\n\n\n\t\n\t\t\n\t\n\t\n\t\t加载\n\t\n\nfrom datasets import load_dataset\n\nds = load_dataset(\"seeyounexttime/chinese-dictionary\", split=\"train\")\nprint(ds[0])\n\n\n\t\n\t\t\n\t\n\t\n\t\t字段\n\t\n\n\n\t\n\t\t\n字段\n类型\n说明\n\n\n\t\t\nkind\nstring\n类型（idiom/xiehouyu/word/ci）\n\n\nterm\nstring\n词条\n\n\npinyin\nstring\n普通话拼音\n\n\nexplanation\nstring\n释义\n\n\nradicals\nstring\n部首\n\n\nstrokes\nstring\n总笔画数\n\n\noldword\nstring\n繁体/异体字\n\n\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\t来源与许可\n\t\n\n数据来自… See the full description on the dataset page: https://huggingface.co/datasets/seeyounexttime/chinese-dictionary.",
+ "found_by_keywords": [
+  "dictionary"
+ ],
+ "topic_section": "my keywords",
+ "provenance": {
+  "source": {
+   "value": "https://huggingface.co/datasets/seeyounexttime/chinese-dictionary",
+   "status": "unverified"
+  },
+  "version": {
+   "value": "9ea8cc663ca20b618653465d0acee27fb6cc44cf",
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-11-02T10:07:41.000Z",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "mit",
+   "normalized": "mit",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (huggingface) for 'dictionary'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:30be14b4c0c8b72d7e84fb89b5e1e53bdf606552c8d8bf69f3279ec3731bc114",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-01T21:37:25+00:00",
+ "files": [
+  {
+   "name": ".gitattributes",
+   "url": "https://huggingface.co/datasets/seeyounexttime/chinese-dictionary/resolve/9ea8cc663ca20b618653465d0acee27fb6cc44cf/.gitattributes",
+   "declared_size": 2504,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "README.md",
+   "url": "https://huggingface.co/datasets/seeyounexttime/chinese-dictionary/resolve/9ea8cc663ca20b618653465d0acee27fb6cc44cf/README.md",
+   "declared_size": 1585,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "train-00000-of-00001.parquet",
+   "url": "https://huggingface.co/datasets/seeyounexttime/chinese-dictionary/resolve/9ea8cc663ca20b618653465d0acee27fb6cc44cf/train-00000-of-00001.parquet",
+   "declared_size": 14439828,
+   "declared_checksum": "sha256:26745163fcb78c71a7c7aadbde7abf6ea3cd56d077b08f3d96a7fe76ee6e8049",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
