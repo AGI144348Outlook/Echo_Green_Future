@@ -1,0 +1,1160 @@
+{
+ "id": "huggingface:allenai/dr-tulu2-science",
+ "title": "allenai/dr-tulu2-science",
+ "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science",
+ "doi": null,
+ "description": "\n\t\n\t\t\n\t\n\t\n\t\tDR-Tulu2-Science\n\t\n\n\n\n\n\n\nDataset Description · Dataset Summary · Supported Tasks and Leaderboards · Dataset Structure · Dataset Creation · Annotations · Personal and Sensitive Information · Considerations for Using the Data · Additional Information\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\n\n\t\n\t\t\nField\nDetails\n\n\n\t\t\nHomepage\nallenai.org/blog/dr-tulu2\n\n\nRepository\ngithub.com/allenai/dr-tulu2\n\n\nPaper\nallenai.org/papers/dr-tulu2\n\n\nLanguages\nEnglish\n\n\nPoint of contact\nZijian Chen… See the full description on the dataset page: https://huggingface.co/datasets/allenai/dr-tulu2-science.",
+ "found_by_keywords": [
+  "science"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://huggingface.co/datasets/allenai/dr-tulu2-science",
+   "status": "unverified"
+  },
+  "version": {
+   "value": "166b8fc698c1216f762517396b90bee6d221f296",
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-12-01T09:02:00.000Z",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "odc-by",
+   "normalized": "odc-by",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (huggingface) for 'science'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:d98b588d956e6c3b3012ed101ab09671ee85998c9ccbbbbcbea93aaca4bc39a4",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-04T10:23:12+00:00",
+ "files": [
+  {
+   "name": ".gitattributes",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/.gitattributes",
+   "declared_size": 3663,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "README.md",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/README.md",
+   "declared_size": 18631,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "corpus/part-00000.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00000.parquet",
+   "declared_size": 129727324,
+   "declared_checksum": "sha256:4689ab4f3e1ff1350e316d1b35cd5bad17eb4b7f4810a64998e411d3943aa1ef",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "corpus/part-00001.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00001.parquet",
+   "declared_size": 131390225,
+   "declared_checksum": "sha256:633190ecdb232c3d2eeb17cd0cc8f0ee07abaf2e386fb07ad02a986c680d31ef",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "corpus/part-00002.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00002.parquet",
+   "declared_size": 130823702,
+   "declared_checksum": "sha256:20c77965063c0acc30bb25d267a9f0f228ba10870a5dd6f5b5632c13769f1400",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "corpus/part-00003.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00003.parquet",
+   "declared_size": 127526871,
+   "declared_checksum": "sha256:e630613fe3d052ee1e05203499cf981a0f7b96565935c25cc2bd62a9e187db6f",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "corpus/part-00004.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00004.parquet",
+   "declared_size": 126982243,
+   "declared_checksum": "sha256:f130b277375e85d34c4e0401bb76c84839fb0cf8c536e20cc8dbdc4bd2737e8f",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "corpus/part-00005.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00005.parquet",
+   "declared_size": 128470210,
+   "declared_checksum": "sha256:568579eb6f5b582aa82ac4c6f2e25052ef69d62747fa7675d8c5b3c18f4c80df",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "corpus/part-00006.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00006.parquet",
+   "declared_size": 134535006,
+   "declared_checksum": "sha256:124466e54c193a79254a017996903240608583d97d53102c47fd3794195462e7",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "corpus/part-00007.parquet",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/corpus/part-00007.parquet",
+   "declared_size": 53186777,
+   "declared_checksum": "sha256:83b924dcc72d27de21d9fbda3851a53da55a090a6b9f1e48da7acc5f21c9b23f",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "index/_0.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0.fdm",
+   "declared_size": 158,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0.fdt",
+   "declared_size": 3454,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0.fdx",
+   "declared_size": 64,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0.nvd",
+   "declared_size": 788,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0_Lucene104_0.doc",
+   "declared_size": 2549483,
+   "declared_checksum": "sha256:f464b4ec33dfffdcc124e3b440a28c8559b95744bb10a855a99132b567d04e16",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0_Lucene104_0.tim",
+   "declared_size": 1380823,
+   "declared_checksum": "sha256:da2bbc9de46d66445966c0419a7e25de08d3c1ee990c7175bc54086a3d492920",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0_Lucene104_0.tip",
+   "declared_size": 29705,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0_Lucene104_0.tmd",
+   "declared_size": 208,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0_Lucene90_0.dvd",
+   "declared_size": 3718,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_0_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_0_Lucene90_0.dvm",
+   "declared_size": 133,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1.fdm",
+   "declared_size": 158,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1.fdt",
+   "declared_size": 6108,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1.fdx",
+   "declared_size": 76,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1.nvd",
+   "declared_size": 1229,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1_Lucene104_0.doc",
+   "declared_size": 6012464,
+   "declared_checksum": "sha256:d98a338d333addd44d59b39d63361e10ff93a6ec91a2c51b36662d32fcd06677",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1_Lucene104_0.tim",
+   "declared_size": 4141537,
+   "declared_checksum": "sha256:7005c7a609925bbb2eb907111576155c3affeb72b64b9d1b8be81250a5434a2f",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1_Lucene104_0.tip",
+   "declared_size": 85696,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1_Lucene104_0.tmd",
+   "declared_size": 209,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1_Lucene90_0.dvd",
+   "declared_size": 7177,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_1_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_1_Lucene90_0.dvm",
+   "declared_size": 171,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2.fdm",
+   "declared_size": 158,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2.fdt",
+   "declared_size": 7676,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2.fdx",
+   "declared_size": 73,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2.nvd",
+   "declared_size": 1754,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2_Lucene104_0.doc",
+   "declared_size": 7137016,
+   "declared_checksum": "sha256:f4d713c2cd43a0d468a4f85bf490168a5ca04a8b1babb2df6ca2f53b7dbd9b4c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2_Lucene104_0.tim",
+   "declared_size": 4858988,
+   "declared_checksum": "sha256:cfcec3883e61adcd07123331b36f6177053ee48faf94873871bb6f22757aa38b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2_Lucene104_0.tip",
+   "declared_size": 100392,
+   "declared_checksum": "sha256:f310b4ac2533bcebd38d83cf6a59755ed697bbf13474bffbc670aea324d61590",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2_Lucene104_0.tmd",
+   "declared_size": 208,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2_Lucene90_0.dvd",
+   "declared_size": 6853,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_2_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_2_Lucene90_0.dvm",
+   "declared_size": 133,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3.fdm",
+   "declared_size": 157,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3.fdt",
+   "declared_size": 5252,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3.fdx",
+   "declared_size": 76,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3.nvd",
+   "declared_size": 1185,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3_Lucene104_0.doc",
+   "declared_size": 5589292,
+   "declared_checksum": "sha256:4e17ea9c0d20db0e436a0a6d8496659a55ab0cdc6eaeece97c9a2853afcd149e",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3_Lucene104_0.tim",
+   "declared_size": 3943579,
+   "declared_checksum": "sha256:d66efa9b45d1f58b353247ed5fad0b70bb96e880cd45d07148c89caf41599d88",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3_Lucene104_0.tip",
+   "declared_size": 83609,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3_Lucene104_0.tmd",
+   "declared_size": 210,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3_Lucene90_0.dvd",
+   "declared_size": 5703,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_3_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_3_Lucene90_0.dvm",
+   "declared_size": 133,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4.fdm",
+   "declared_size": 158,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4.fdt",
+   "declared_size": 7375,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4.fdx",
+   "declared_size": 73,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4.nvd",
+   "declared_size": 1729,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4_Lucene104_0.doc",
+   "declared_size": 7211334,
+   "declared_checksum": "sha256:640f421f9c657ac0db0b538abf5a51cf9b055b6e577f584b0fb08172aaa496e9",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4_Lucene104_0.tim",
+   "declared_size": 5226857,
+   "declared_checksum": "sha256:2d76d6ee603e46ffc1f4bf880b14bc40016a8caef3b2198a12e0240ef873849d",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4_Lucene104_0.tip",
+   "declared_size": 104858,
+   "declared_checksum": "sha256:f66a2a611a2b983f0bcc4698fd8f3e5d88b3377ea1a775602864ece6290855cb",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4_Lucene104_0.tmd",
+   "declared_size": 208,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4_Lucene90_0.dvd",
+   "declared_size": 6753,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_4_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_4_Lucene90_0.dvm",
+   "declared_size": 133,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5.fdm",
+   "declared_size": 158,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5.fdt",
+   "declared_size": 21193,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5.fdx",
+   "declared_size": 84,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5.nvd",
+   "declared_size": 4859,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5_Lucene104_0.doc",
+   "declared_size": 10551920,
+   "declared_checksum": "sha256:28b0368c4656233b45e1aa30315f19aef6f6e1ae25d8aa5224ca51d7f0af6d2e",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "index/_5_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5_Lucene104_0.tim",
+   "declared_size": 5320884,
+   "declared_checksum": "sha256:b983a3036d6adc5a8967af83eb5efd429c053829e6077e8986363901c3a3e0c5",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5_Lucene104_0.tip",
+   "declared_size": 109361,
+   "declared_checksum": "sha256:e6947e1bf126f02c78a09c13a991cf147e84040ef67a308c034fe8932eb41325",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5_Lucene104_0.tmd",
+   "declared_size": 204,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5_Lucene90_0.dvd",
+   "declared_size": 25369,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_5_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_5_Lucene90_0.dvm",
+   "declared_size": 171,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6.fdm",
+   "declared_size": 158,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6.fdt",
+   "declared_size": 4639,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6.fdx",
+   "declared_size": 64,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6.nvd",
+   "declared_size": 1040,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6_Lucene104_0.doc",
+   "declared_size": 5495156,
+   "declared_checksum": "sha256:f92fc6ec2df4a32691a481cba95e2fba4bbc0602d85725fd9fa0953d10b4268e",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6_Lucene104_0.tim",
+   "declared_size": 3981371,
+   "declared_checksum": "sha256:1b9974ea50136639d0271f3f6c8b2727d2a45c4de4e2da102af5c05880623e0f",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6_Lucene104_0.tip",
+   "declared_size": 83809,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6_Lucene104_0.tmd",
+   "declared_size": 210,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6_Lucene90_0.dvd",
+   "declared_size": 4978,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_6_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_6_Lucene90_0.dvm",
+   "declared_size": 133,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7.fdm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7.fdm",
+   "declared_size": 158,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7.fdt",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7.fdt",
+   "declared_size": 5778,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7.fdx",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7.fdx",
+   "declared_size": 76,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7.fnm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7.fnm",
+   "declared_size": 326,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7.nvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7.nvd",
+   "declared_size": 1389,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7.nvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7.nvm",
+   "declared_size": 103,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7.si",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7.si",
+   "declared_size": 495,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7_Lucene104_0.doc",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7_Lucene104_0.doc",
+   "declared_size": 6395222,
+   "declared_checksum": "sha256:4465c1f5b4912a831de110bbbe07ecb8537c0e995ef812fea53f06156674bfd7",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7_Lucene104_0.psm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7_Lucene104_0.psm",
+   "declared_size": 104,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7_Lucene104_0.tim",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7_Lucene104_0.tim",
+   "declared_size": 4593933,
+   "declared_checksum": "sha256:ee1b7553368b117bf3c163c8e4b4e34d853a21ea8ade5da8d52626e47ee7a9a5",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7_Lucene104_0.tip",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7_Lucene104_0.tip",
+   "declared_size": 95684,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7_Lucene104_0.tmd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7_Lucene104_0.tmd",
+   "declared_size": 208,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7_Lucene90_0.dvd",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7_Lucene90_0.dvd",
+   "declared_size": 5393,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/_7_Lucene90_0.dvm",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/_7_Lucene90_0.dvm",
+   "declared_size": 133,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "index/segments_1",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/index/segments_1",
+   "declared_size": 736,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "questions.jsonl",
+   "url": "https://huggingface.co/datasets/allenai/dr-tulu2-science/resolve/166b8fc698c1216f762517396b90bee6d221f296/questions.jsonl",
+   "declared_size": 1100245,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
