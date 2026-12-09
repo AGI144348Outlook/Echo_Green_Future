@@ -3,7 +3,7 @@
  "title": "nvidia/Nemotron-SFT-Science-v2",
  "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2",
  "doi": null,
- "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Description:\n\t\n\nNemotron-Science-v2 is a science reasoning dataset with synthetic (synthetic MCQ, RQA) and non-synthetic vendor problems and LLM-generated solutions. It comprises three domains (Physics, Biology, and Chemistry), two question formats (multiple-choice questions [MCQ] and open questions [OpenQ]), and three generation setups: chain-of-thought (CoT) reasoning without tools, Python tool usage, and search tools usage with the Tavily API.\nThe solutions were… See the full description on the dataset page: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2.",
+ "description": "Selected examples from this dataset were used to train Nemotron 3 Ultra and Nemotron 3.5 Lightning.\n\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description:\n\t\n\nNemotron-Science-v2 is a science reasoning dataset with synthetic (synthetic MCQ, RQA) and non-synthetic vendor problems and LLM-generated solutions. It comprises three domains (Physics, Biology, and Chemistry), two question formats (multiple-choice questions [MCQ] and open questions [OpenQ]), and three generation setups: chain-of-thought (CoT) reasoning… See the full description on the dataset page: https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2.",
  "found_by_keywords": [
   "science"
  ],
@@ -14,11 +14,11 @@
    "status": "unverified"
   },
   "version": {
-   "value": "6536a5021222a94126968e8c92f29ee47fc8a7df",
+   "value": "4fc66ae8ebca85ae373c2cea343afa7108085e18",
    "status": "unverified"
   },
   "date": {
-   "value": "2026-06-04T04:50:29.000Z",
+   "value": "2026-12-08T20:54:41.000Z",
    "status": "unverified"
   },
   "license": {
@@ -31,66 +31,66 @@
    "status": "unverified"
   },
   "checksum": {
-   "value": "sha256:8736959a637aaec59ada0672c5817db52c232ef2482427a19a3e10734f451607",
+   "value": "sha256:6b17499d9285c5fdb9d6898ee47c37906e05e63dcfc9665ccfd0c9e6bbe1930d",
    "of": "record.raw.json.gz (uncompressed)",
    "status": "unverified"
   }
  },
- "fetched_at": "2026-10-08T06:20:41+00:00",
+ "fetched_at": "2026-12-09T12:58:36+00:00",
  "files": [
   {
    "name": ".gitattributes",
-   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/6536a5021222a94126968e8c92f29ee47fc8a7df/.gitattributes",
+   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/4fc66ae8ebca85ae373c2cea343afa7108085e18/.gitattributes",
    "declared_size": 2694,
    "declared_checksum": null,
    "format": null,
    "stored": null,
-   "skipped": "dry run"
+   "skipped": "repository file budget (300 MB) reached"
   },
   {
    "name": "README.md",
-   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/6536a5021222a94126968e8c92f29ee47fc8a7df/README.md",
-   "declared_size": 3439,
+   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/4fc66ae8ebca85ae373c2cea343afa7108085e18/README.md",
+   "declared_size": 3598,
    "declared_checksum": null,
    "format": null,
    "stored": null,
-   "skipped": "dry run"
+   "skipped": "repository file budget (300 MB) reached"
   },
   {
    "name": "rqa.jsonl",
-   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/6536a5021222a94126968e8c92f29ee47fc8a7df/rqa.jsonl",
+   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/4fc66ae8ebca85ae373c2cea343afa7108085e18/rqa.jsonl",
    "declared_size": 9534379615,
    "declared_checksum": "sha256:2679a7673bf009af0fa8f4e8871f975a7b247583da390dba700de17be02a4f65",
    "format": null,
    "stored": null,
-   "skipped": "dry run"
+   "skipped": "larger than 10 MB"
   },
   {
    "name": "so.jsonl",
-   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/6536a5021222a94126968e8c92f29ee47fc8a7df/so.jsonl",
+   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/4fc66ae8ebca85ae373c2cea343afa7108085e18/so.jsonl",
    "declared_size": 15941758748,
    "declared_checksum": "sha256:7cccf3c84219a829ad2edb07de7e5ba52004ccf2f6ad21f4008ac24b878db6bd",
    "format": null,
    "stored": null,
-   "skipped": "dry run"
+   "skipped": "larger than 10 MB"
   },
   {
    "name": "syn_mcq.jsonl",
-   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/6536a5021222a94126968e8c92f29ee47fc8a7df/syn_mcq.jsonl",
+   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/4fc66ae8ebca85ae373c2cea343afa7108085e18/syn_mcq.jsonl",
    "declared_size": 569824996,
    "declared_checksum": "sha256:966b1ecd6b60563e432b7839de5e8a1c98ba77dcf874a974285bc5988192de5d",
    "format": null,
    "stored": null,
-   "skipped": "dry run"
+   "skipped": "larger than 10 MB"
   },
   {
    "name": "vendor.jsonl",
-   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/6536a5021222a94126968e8c92f29ee47fc8a7df/vendor.jsonl",
+   "url": "https://huggingface.co/datasets/nvidia/Nemotron-SFT-Science-v2/resolve/4fc66ae8ebca85ae373c2cea343afa7108085e18/vendor.jsonl",
    "declared_size": 26639470663,
    "declared_checksum": "sha256:e23f6f5615c2fc0e69483124ff08aa613462efd2f69c80e27a1113a246a04d05",
    "format": null,
    "stored": null,
-   "skipped": "dry run"
+   "skipped": "larger than 10 MB"
   }
  ],
  "skip_reason": null,
