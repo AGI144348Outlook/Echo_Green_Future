@@ -1,0 +1,107 @@
+{
+ "id": "zenodo:24726411",
+ "title": "Data for pub \"Sampled evolutionary distances shape our understanding of protein structural variation\"",
+ "url": "https://zenodo.org/records/24726411",
+ "doi": "10.5281/zenodo.24726411",
+ "description": "<p>This release accompanies the pub: <a href=\"https://doi.org/10.82153/efgy-m204\"><em>Sampled evolutionary distances shape our understanding of protein structural variation</em></a>. It contains saved simulation and empirical results for rebuilding the study&rsquo;s analyses, figures, numerical exports, and additional manuscript statistics.</p>\n<ul>\n<li><code>publication-checkpoints-2026-10-15.tar.gz</code> contains 2,744 saved simulation checkpoints.</li>\n<li><code>ppk1-publication-checkpoints-2026-11-12.tar.gz</code> contains six saved PPK1 sampling outputs used to rebuild the empirical figures.</li>\n<li><code>ppk1-all-pairs-and-manuscript-summaries.tar.gz</code> contains structural similarity scores and tree distances for 1,152,921 PPK1 protein pairs, along with sequence-group membership, sampling records, and manuscript summary tables.</li>\n</ul>\n<p>Each archive has a matching <code>.sha256</code> file for integrity verification.</p>\n<p>Use the <strong>v1.0.0</strong> software and follow <code>docs/publication-reproduction.md</code> to set up the environment. <a href=\"https://github.com/Arcadia-Science/evolutionary-distance-structural-similarity/tree/v1.0.0\">GitHub source</a> &middot; <a href=\"https://doi.org/10.5281/zenodo.24841407\">Zenodo software archive</a></p>\n<p>To rebuild the figures and numerical exports, extract the simulation and PPK1 figure archives at the root of the Git checkout, excluding <code>publication/input-manifest.json</code> from both archives to preserve the checkout&rsquo;s manifest. Run <code>python scripts/reproduce_publication.py --check-inputs --verify-input-hashes</code>, then <code>python scripts/reproduce_publication.py</code>. To regenerate the additional manuscript statistics, extract the all-pairs archive at the same root and run <code>python scripts/summarize_timing_and_ppk1_range.py</code>.</p>",
+ "found_by_keywords": [
+  "science"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://zenodo.org/records/24726411",
+   "status": "unverified"
+  },
+  "version": {
+   "value": 4,
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-12-04T18:05:56.761021+00:00",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc-by-4.0",
+   "normalized": "cc-by",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (zenodo) for 'science'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:53f36e489e8724e4ab3b20db571110f8702ba399e15307f887c3c58ecbf64714",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-10T19:56:31+00:00",
+ "files": [
+  {
+   "name": "publication-checkpoints-2026-10-15.tar.gz",
+   "url": "https://zenodo.org/api/records/24726411/files/publication-checkpoints-2026-10-15.tar.gz/content",
+   "declared_size": 228852849,
+   "declared_checksum": "md5:ed7e182e412d159f70c3654f952433e9",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "ppk1-publication-checkpoints-2026-11-12.tar.gz",
+   "url": "https://zenodo.org/api/records/24726411/files/ppk1-publication-checkpoints-2026-11-12.tar.gz/content",
+   "declared_size": 2599935,
+   "declared_checksum": "md5:0e848359ebe4b137b860fc95afc3e154",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ppk1-all-pairs-and-manuscript-summaries.tar.gz",
+   "url": "https://zenodo.org/api/records/24726411/files/ppk1-all-pairs-and-manuscript-summaries.tar.gz/content",
+   "declared_size": 12170703,
+   "declared_checksum": "md5:023e5abf1a8c342a12d5354099c02bcb",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "publication-checkpoints-2026-10-15.tar.gz.sha256",
+   "url": "https://zenodo.org/api/records/24726411/files/publication-checkpoints-2026-10-15.tar.gz.sha256/content",
+   "declared_size": 108,
+   "declared_checksum": "md5:b51d9f6e432012ba20b0bc21189ed59e",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ppk1-all-pairs-and-manuscript-summaries.tar.gz.sha256",
+   "url": "https://zenodo.org/api/records/24726411/files/ppk1-all-pairs-and-manuscript-summaries.tar.gz.sha256/content",
+   "declared_size": 113,
+   "declared_checksum": "md5:8cca3727825d26b4de6a8b7b15d11940",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ppk1-publication-checkpoints-2026-11-12.tar.gz.sha256",
+   "url": "https://zenodo.org/api/records/24726411/files/ppk1-publication-checkpoints-2026-11-12.tar.gz.sha256/content",
+   "declared_size": 113,
+   "declared_checksum": "md5:727f607bee3cc93174e8dfa55d577a58",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "CITATION.cff",
+   "url": "https://zenodo.org/api/records/24726411/files/CITATION.cff/content",
+   "declared_size": 1044,
+   "declared_checksum": "md5:86d2b2b42ce97a266e1d47cd2777ec3a",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
