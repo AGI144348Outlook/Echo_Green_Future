@@ -1,0 +1,53 @@
+{
+ "id": "zenodo:23377605",
+ "title": "Brightfield microscopy images and single-cell morphology measurements of Saccharomyces cerevisiae and Schizosaccharomyces pombe",
+ "url": "https://zenodo.org/records/23377605",
+ "doi": "10.5281/zenodo.23377605",
+ "description": "<h3><strong>Overview</strong></h3>\n<p>Brightfield microscopy images and single-cell morphology measurements of&nbsp;<em>Saccharomyces cerevisiae</em> and <em>Schizosaccharomyces pombe</em>, collected to demonstrate a cloud-scalable single-cell phenotyping pipeline.</p>\n<h3><strong>Contents</strong></h3>\n<ul>\n<li><strong>Raw images</strong> (<code>raw/</code>): 64 brightfield images in Nikon ND2 format, from 16 wells of a 384-well plate. Each well was imaged at four fields in a 2&times;2 grid.</li>\n<li><strong>Segmentation masks</strong> (<code>derived/masks/</code>): 64 label-image TIFF files, one per raw image, from Cellpose-SAM segmentation. Each pixel holds the integer ID of the cell it belongs to, with 0 for background.</li>\n<li><strong>Measurements</strong> (<code>derived/measurements/</code>): 64 CSV files, one per raw image, with per-cell morphology measurements computed from the masks.</li>\n<li><strong>Overlays</strong> (<code>derived/overlays/</code>): 64 JPG images, one per raw image, with the segmentation outlines drawn on the brightfield image for visual quality control.</li>\n</ul>\n<h3><strong>Associated work</strong></h3>\n<p>These data accompany the Arcadia pub &ldquo;<a href=\"https://doi.org/10.57844/arcadia-tb5a-ft98\">Scaling single-cell phenotyping with Cellpose and cloud GPU compute</a>&rdquo;. The pub&rsquo;s notebook downloads these files when S3 access isn&rsquo;t available. Code is available from the GitHub repo: <a href=\"https://github.com/Arcadia-Science/cloud-scaled-cell-phenotyping\">Arcadia-Science/cloud-scaled-cell-phenotyping</a>.</p>",
+ "found_by_keywords": [
+  "science"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://zenodo.org/records/23377605",
+   "status": "unverified"
+  },
+  "version": {
+   "value": 6,
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-10-19T20:46:35.567766+00:00",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc-by-4.0",
+   "normalized": "cc-by",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (zenodo) for 'science'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:918edcb535906d9cfd0b4ce604d68453e5e0508c775865d416b39612577df80a",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-11T10:26:46+00:00",
+ "files": [
+  {
+   "name": "20260611_141152_330.zip",
+   "url": "https://zenodo.org/api/records/23377605/files/20260611_141152_330.zip/content",
+   "declared_size": 763655906,
+   "declared_checksum": "md5:35c6bac47b77372d9d5e6afb789b1a1f",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
