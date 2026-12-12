@@ -1,0 +1,116 @@
+{
+ "id": "zenodo:24961001",
+ "title": "Auditing EVEE's explanations of pathogenicity predictions for missense variants",
+ "url": "https://zenodo.org/records/24961001",
+ "doi": "10.5281/zenodo.24961001",
+ "description": "<p>Data and pretrained models needed to reproduce every summary table and figure of the pub <em>Auditing EVEE&rsquo;s explanations of pathogenicity predictions for missense variants</em>.</p>\n<ul>\n<li><code>data.tar.zst</code>: variant cohort, EVEE's released pathogenicity probabilities and feature names (unpacks to the data root, <code>$DATA</code>).</li>\n<li><code>data_evee_features.tar.zst</code>: the EVEE feature matrix the models read, 368 columns for 4,247,870 variants (unpacks to <code>$DATA</code>).</li>\n<li><code>data_distance.tar.zst</code>: binned regional peak distances (one-hot distance bin and sign for each of 92 regional heads, 644 int8 columns) for the distance extension (unpacks to <code>$DATA</code>).</li>\n<li><code>runs.tar.zst</code>: the trained glass-box models, keep-and-retrain (ROAR) masks, student predictions and vocabulary-run predictions that the figures read (unpacks to <code>$RUNS</code>).</li>\n<li><code>reference_summary.tar.zst</code>: the authors' summary outputs (JSON and Markdown tables, and the per-variant occlusion sample, and the distance extension's five-fold results for all six students), to compare a reproduction against (unpacks to <code>$RUNS/reference_summary</code>).</li>\n<li><code>CITATION.cff</code>: how to cite the pub.</li>\n<li><code>MANIFEST.sha256</code>: SHA-256 checksums.</li>\n</ul>\n<p><strong>Attribution.</strong> The EVEE feature matrix, the binned distances, EVEE's pathogenicity probabilities and the variant annotations are derived from the EVEE dataset (<a href=\"https://doi.org/10.5281/zenodo.19701997\">doi:10.5281/zenodo.19701997</a>), licensed CC BY 4.0, which accompanies the preprint: Michael T. Pearce, Thomas Dooms, Ryo Yamamoto, Shant Ayanian, Alexander J. Ryu, Joshua Meehl, Carl Molnar, Tuomo Kiiskinen, Mark Bissell, Dron Hazra, Ching Fang, Nam Nguyen, Michael Anderson, Collin Osborne, Patrick Duffy, Bridget Toomey, Elena Myasoedova, Eric Klee, Panos Korfiatis, Matt Redlon, Archa Jain, Daniel Balsam, Nicho",
+ "found_by_keywords": [
+  "science"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://zenodo.org/records/24961001",
+   "status": "unverified"
+  },
+  "version": {
+   "value": 4,
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-12-11T23:17:06.833728+00:00",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc-by-4.0",
+   "normalized": "cc-by",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (zenodo) for 'science'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:34b45f7372291d525ca8a541933cb5c3afaa176065a4e032762cf1b9efe13d0d",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-12T19:56:12+00:00",
+ "files": [
+  {
+   "name": "README_zenodo.md",
+   "url": "https://zenodo.org/api/records/24961001/files/README_zenodo.md/content",
+   "declared_size": 5297,
+   "declared_checksum": "md5:fe40ca07c8f571f7c8278218c9d4bab1",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "data_distance.tar.zst",
+   "url": "https://zenodo.org/api/records/24961001/files/data_distance.tar.zst/content",
+   "declared_size": 189653479,
+   "declared_checksum": "md5:86833166efe6c87f4dd0ca929db99d42",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "reference_summary.tar.zst",
+   "url": "https://zenodo.org/api/records/24961001/files/reference_summary.tar.zst/content",
+   "declared_size": 52649325,
+   "declared_checksum": "md5:5d48bb1a184f9f6cfc38a6559815f807",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "MANIFEST.sha256",
+   "url": "https://zenodo.org/api/records/24961001/files/MANIFEST.sha256/content",
+   "declared_size": 431,
+   "declared_checksum": "md5:a2a6a95bf01a4768e4c5193c273870ae",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "CITATION.cff",
+   "url": "https://zenodo.org/api/records/24961001/files/CITATION.cff/content",
+   "declared_size": 1158,
+   "declared_checksum": "md5:52a554624717c25e5d16380d7e630a9b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "runs.tar.zst",
+   "url": "https://zenodo.org/api/records/24961001/files/runs.tar.zst/content",
+   "declared_size": 1039228489,
+   "declared_checksum": "md5:c61960ccdebc1a7dcbff102357876007",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "data.tar.zst",
+   "url": "https://zenodo.org/api/records/24961001/files/data.tar.zst/content",
+   "declared_size": 33143034,
+   "declared_checksum": "md5:059a0b3d0aee0b5eded66ecdc33e04c7",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "data_evee_features.tar.zst",
+   "url": "https://zenodo.org/api/records/24961001/files/data_evee_features.tar.zst/content",
+   "declared_size": 2752447457,
+   "declared_checksum": "md5:da0dc53fbbfe34a0067036c4a0302135",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
