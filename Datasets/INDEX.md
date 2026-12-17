@@ -5,6 +5,7 @@
 | Source | Title | License | Files stored | Keywords | Record |
 |---|---|---|---|---|---|
 | huggingface | OpenPhysics-Bench/physics-commons-contributions | other | 0/0 | physics | [record](catalog/huggingface/OpenPhysics-Bench_physics-commons-contributions/record.json) |
+| huggingface | anyantudre/moore-image-lexicon | other | 0/229 | lexicon | [record](catalog/huggingface/anyantudre_moore-image-lexicon/record.json) |
 | huggingface | nvidia/Nemotron-Science-v1 | cc-by | 0/4 | science | [record](catalog/huggingface/nvidia_Nemotron-Science-v1/record.json) |
 | huggingface | harborframework/terminal-bench-science-lfs | apache-2.0 | 0/406 | science | [record](catalog/huggingface/harborframework_terminal-bench-science-lfs/record.json) |
 | huggingface | interslavic/dictionary-raw | unknown | 0/17 | dictionary | [record](catalog/huggingface/interslavic_dictionary-raw/record.json) |
@@ -230,7 +231,6 @@
 | huggingface | khopilot/khmer-lexicon | cc-by | 0/0 | lexicon | [record](catalog/huggingface/khopilot_khmer-lexicon/record.json) |
 | huggingface | Rapidata/sora-video-generation-physics-likert-scoring | apache-2.0 | 0/201 | physics | [record](catalog/huggingface/Rapidata_sora-video-generation-physics-likert-scoring/record.json) |
 | zenodo | ProteinCartograhpy data accompanying "Identification of capsid-like proteins in venomous a | cc-by | 0/10 | science | [record](catalog/zenodo/12796464/record.json) |
-| huggingface | anyantudre/moore-image-lexicon | other | 0/229 | lexicon | [record](catalog/huggingface/anyantudre_moore-image-lexicon/record.json) |
 | datagov | Fibroblast biology: Role of synovial fibroblasts in the pathogenesis of rheumatoid arthrit | unknown | 0/1 | biology | [record](catalog/datagov/https_healthdata.gov_api_views_rdzr-36dn/record.json) |
 | huggingface | mrohith29/high-school-physics | mit | 0/3 | physics | [record](catalog/huggingface/mrohith29_high-school-physics/record.json) |
 | huggingface | HumynLabs/physics-problems | cc-by | 0/60 | physics | [record](catalog/huggingface/HumynLabs_physics-problems/record.json) |
