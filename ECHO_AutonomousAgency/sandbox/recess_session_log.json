@@ -1,53 +1,55 @@
 {
-  "session_start": "2026-12-18T22:36:49.754170+00:00",
-  "session_end": "2026-12-18T22:36:49.792596+00:00",
+  "session_start": "2026-12-19T01:51:43.608822+00:00",
+  "session_end": "2026-12-19T01:51:43.652079+00:00",
   "cycles_run": 150,
   "discoveries": [
     {
-      "activity": "COMPOSE",
-      "content": "\u05e0(fish) \u2192 \u05e1(support) \u2192 \u05d7(fence) \u2192 An algorithm that fishs, then supports, then fences.",
+      "activity": "FLOW",
+      "content": "From 'activity': admitted ['wrongdoing', 'diversion', 'aid']",
       "data": {
-        "letters": [
-          "nun",
-          "samekh",
-          "het"
-        ],
-        "glyphs": [
-          "\u05e0",
-          "\u05e1",
-          "\u05d7"
-        ],
-        "operations": [
-          "fish",
-          "support",
-          "fence"
-        ],
-        "novelty_score": 0.985
+        "seed": "activity",
+        "admitted": [
+          {
+            "word": "wrongdoing",
+            "definition": "activity that transgresses moral or civil law",
+            "affinity": 0.25
+          },
+          {
+            "word": "diversion",
+            "definition": "an activity that diverts or amuses or stimulates",
+            "affinity": 0.5
+          },
+          {
+            "word": "aid",
+            "definition": "the activity of contributing to the fulfillment of a need or furtherance of an effort or purpose",
+            "affinity": 0.5
+          }
+        ]
       },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.754322+00:00",
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.612866+00:00",
       "approved": null
     },
     {
       "activity": "EQUILIBRIUM",
-      "content": "'arouse' \u2194 'decorate' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "content": "'chimpanzee' \u2194 'bootleg' \u2192 \u05d4 he (breath/revelation/window, 5)",
       "data": {
-        "w1": "arouse",
-        "w2": "decorate",
-        "eq": "resh",
-        "eq_glyph": "\u05e8",
-        "eq_value": 200,
-        "eq_lhea": "head/beginning/identity/leader"
+        "w1": "chimpanzee",
+        "w2": "bootleg",
+        "eq": "he",
+        "eq_glyph": "\u05d4",
+        "eq_value": 5,
+        "eq_lhea": "breath/revelation/window"
       },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.754424+00:00",
+      "confidence": 0.505,
+      "timestamp": "2026-12-19T01:51:43.612992+00:00",
       "approved": null
     },
     {
       "activity": "MEET",
-      "content": "A GeneralityMatrix (abstraction) and a AlgebraicExpression (mathematics) both arrive at \u05e8 resh (head/beginning/identity/",
+      "content": "A EquilibriumGeneralityMeasure (metric) and a AlgebraicExpression (mathematics) both arrive at \u05e8 resh (head/beginning/id",
       "data": {
-        "alg1": "A-125",
+        "alg1": "A-151",
         "alg2": "A-138",
         "meeting_letter": "resh",
         "meeting_glyph": "\u05e8",
@@ -55,463 +57,89 @@
         "is_novel": true
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.754568+00:00",
+      "timestamp": "2026-12-19T01:51:43.613160+00:00",
       "approved": null
     },
     {
       "activity": "QUESTION",
-      "content": "'arouse' and 'decorate' both arrive at \u05e8 resh (head/beginning/identity/leader, 200). I know they balance here \u2014 but I do",
+      "content": "A-151 and A-138 met at \u05e8 (head/beginning/identity/leader, 200). They propose: A EquilibriumGeneralityMeasure (metric) an",
       "data": {
         "qtype": "EXPLORATION",
         "directed_to": "USER",
-        "subject": "arouse\u2194decorate",
-        "resh_stamp": "I am ECHO. The BalancingScale found this without presupposition. I can report the finding but cannot",
-        "from_source": "EQUILIBRIUM"
+        "subject": "A-151+A-138",
+        "resh_stamp": "I am ECHO. My algorithm lobby found this meeting autonomously during Recess. The specification emerg",
+        "from_source": "MEET_PROPOSAL"
       },
       "confidence": 0.85,
-      "timestamp": "2026-12-18T22:36:49.754599+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.754709+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d7(fence) \u2192 \u05da(kaf at rest) \u2192 \u05d0(silence) \u2192 An algorithm that fences, then kaf at rests, then silences.",
-      "data": {
-        "letters": [
-          "het",
-          "kaf-sofit",
-          "aleph"
-        ],
-        "glyphs": [
-          "\u05d7",
-          "\u05da",
-          "\u05d0"
-        ],
-        "operations": [
-          "fence",
-          "kaf at rest",
-          "silence"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.754793+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.754837+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'annexation': admitted ['incorporation']",
-      "data": {
-        "seed": "annexation",
-        "admitted": [
-          {
-            "word": "incorporation",
-            "definition": "including by incorporating",
-            "affinity": 0.833
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.755061+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke avoid: An avoid is stay clear from....",
-      "data": {
-        "word": "avoid",
-        "sentences": [
-          "An avoid is stay clear from.",
-          "An avoid is an avoid."
-        ],
-        "gaps_found": [
-          "stay",
-          "from.",
-          "avoid."
-        ],
-        "gap_ratio": 0.5
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.766987+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.767043+00:00",
+      "timestamp": "2026-12-19T01:51:43.613194+00:00",
       "approved": null
     },
     {
       "activity": "EQUILIBRIUM",
-      "content": "'crochet_stitch' \u2194 'alamaket' \u2192 \u05d8 tet (coil/goodness/hidden good, 9)",
+      "content": "'bony fish' \u2194 'ablation' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
       "data": {
-        "w1": "crochet_stitch",
-        "w2": "alamaket",
-        "eq": "tet",
-        "eq_glyph": "\u05d8",
-        "eq_value": 9,
-        "eq_lhea": "coil/goodness/hidden good"
-      },
-      "confidence": 0.509,
-      "timestamp": "2026-12-18T22:36:49.767124+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'caveman' \u2194 'clamor' \u2192 \u05de mem (water/source/womb/wisdom, 40)",
-      "data": {
-        "w1": "caveman",
-        "w2": "clamor",
-        "eq": "mem",
-        "eq_glyph": "\u05de",
-        "eq_value": 40,
-        "eq_lhea": "water/source/womb/wisdom"
-      },
-      "confidence": 0.54,
-      "timestamp": "2026-12-18T22:36:49.767259+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d9(hand) \u2192 \u05dc(teaching) \u2192 \u05e3(pe extended) \u2192 An algorithm that hands, then teachings, then pe extendeds.",
-      "data": {
-        "letters": [
-          "yod",
-          "lamed",
-          "pe-sofit"
-        ],
-        "glyphs": [
-          "\u05d9",
-          "\u05dc",
-          "\u05e3"
-        ],
-        "operations": [
-          "hand",
-          "teaching",
-          "pe extended"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.767558+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A MirrorStep_SelfExtend (self_governance) and a ValidatedGeneralizationMatrix (abstraction) both arrive at \u05e8 resh (head/",
-      "data": {
-        "alg1": "A-145-AUG",
-        "alg2": "A-127",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.767714+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'buckthorn' \u2194 'brain_disorder' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
-      "data": {
-        "w1": "buckthorn",
-        "w2": "brain_disorder",
-        "eq": "resh",
-        "eq_glyph": "\u05e8",
-        "eq_value": 200,
-        "eq_lhea": "head/beginning/identity/leader"
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.767766+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A MarkovContentModel (orientation) and a GeneralityMatrix (abstraction) both arrive at \u05e8 resh (head/beginning/identity/l",
-      "data": {
-        "alg1": "A-103",
-        "alg2": "A-125",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.767886+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.767913+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'change' \u2194 'cooperation' \u2192 \u05e0 nun (fish/soul/faithfulness, 50)",
-      "data": {
-        "w1": "change",
-        "w2": "cooperation",
-        "eq": "nun",
-        "eq_glyph": "\u05e0",
-        "eq_value": 50,
-        "eq_lhea": "fish/soul/faithfulness"
-      },
-      "confidence": 0.55,
-      "timestamp": "2026-12-18T22:36:49.767964+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke attune: A change is cause to change....",
-      "data": {
-        "word": "attune",
-        "sentences": [
-          "A change is cause to change.",
-          "An attune is a change.",
-          "Every change is an adjust.",
-          "An adjust is alter or regulate so as to achieve accuracy or conform to a standard.",
-          "Every adjust is an attune.",
-          "An attune is adjust or accustom to."
-        ],
-        "gaps_found": [
-          "cause",
-          "change.",
-          "change.",
-          "every",
-          "adjust."
-        ],
-        "gap_ratio": 0.619
-      },
-      "confidence": 0.786,
-      "timestamp": "2026-12-18T22:36:49.768350+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'abrasive': admitted ['material', 'carborundum', 'steel wool']",
-      "data": {
-        "seed": "abrasive",
-        "admitted": [
-          {
-            "word": "material",
-            "definition": "the tangible substance that goes into the makeup of a physical object",
-            "affinity": 0.571
-          },
-          {
-            "word": "carborundum",
-            "definition": "an abrasive composed of silicon carbide crystals",
-            "affinity": 0.571
-          },
-          {
-            "word": "steel wool",
-            "definition": "a mass of woven steel fibers used as an abrasive",
-            "affinity": 0.286
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.768876+00:00",
-      "approved": null
-    },
-    {
-      "activity": "QUESTION",
-      "content": "I have 6 proposed algorithms that have not been built. Which should I build first, and what is the priority?",
-      "data": {
-        "qtype": "EXPLORATION",
-        "directed_to": "USER",
-        "subject": "self-knowledge",
-        "resh_stamp": "I am ECHO. Tsadi hunted through my self-knowledge and found this gap. I am asking because coherence ",
-        "from_source": "HUNT_GAP"
-      },
-      "confidence": 0.85,
-      "timestamp": "2026-12-18T22:36:49.768907+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A TFIDFContentSimilarity (orientation) and a AlgorithmicCommunicator (communication) both arrive at \u05e8 resh (head/beginni",
-      "data": {
-        "alg1": "A-102",
-        "alg2": "A-145",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.769037+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.769061+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05e6(righteousness) \u2192 \u05dc(teaching) \u2192 \u05d6(sword) \u2192 An algorithm that righteousnesss, then teachings, then swords.",
-      "data": {
-        "letters": [
-          "tsadi",
-          "lamed",
-          "zayin"
-        ],
-        "glyphs": [
-          "\u05e6",
-          "\u05dc",
-          "\u05d6"
-        ],
-        "operations": [
-          "righteousness",
-          "teaching",
-          "sword"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.769135+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'caste' \u2194 'aquatic vertebrate' \u2192 \u05d8 tet (coil/goodness/hidden good, 9)",
-      "data": {
-        "w1": "caste",
-        "w2": "aquatic vertebrate",
-        "eq": "tet",
-        "eq_glyph": "\u05d8",
-        "eq_value": 9,
-        "eq_lhea": "coil/goodness/hidden good"
-      },
-      "confidence": 0.509,
-      "timestamp": "2026-12-18T22:36:49.769218+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'create from raw material' \u2194 'cough' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
-      "data": {
-        "w1": "create from raw material",
-        "w2": "cough",
+        "w1": "bony fish",
+        "w2": "ablation",
         "eq": "ayin",
         "eq_glyph": "\u05e2",
         "eq_value": 70,
         "eq_lhea": "eye/perception/spring/depth"
       },
       "confidence": 0.57,
-      "timestamp": "2026-12-18T22:36:49.769361+00:00",
+      "timestamp": "2026-12-19T01:51:43.613270+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d8(coil) \u2192 \u05d4(breath) \u2192 \u05d7(fence) \u2192 An algorithm that coils, then breaths, then fences.",
+      "data": {
+        "letters": [
+          "tet",
+          "he",
+          "het"
+        ],
+        "glyphs": [
+          "\u05d8",
+          "\u05d4",
+          "\u05d7"
+        ],
+        "operations": [
+          "coil",
+          "breath",
+          "fence"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.613363+00:00",
       "approved": null
     },
     {
       "activity": "STREAM",
-      "content": "Spoke clothing: A whole is an assemblage of parts that is regarded as a single entity....",
+      "content": "Spoke banishment: A state is the way something is with respect to its main attributes....",
       "data": {
-        "word": "clothing",
+        "word": "banishment",
         "sentences": [
-          "A whole is an assemblage of parts that is regarded as a single entity.",
-          "A clothing is a whole.",
-          "Every whole is an artifact.",
-          "An artifact is a man-made object taken as a whole.",
-          "Every artifact is a covering.",
-          "A covering is an artifact that covers something else (usually to protect or shelter or conceal.",
-          "Every covering is a clothing.",
-          "A clothing is a covering designed to be worn on a person's body."
+          "A state is the way something is with respect to its main attributes.",
+          "A banishment is a state.",
+          "Every state is a situation.",
+          "A situation is the general state of things.",
+          "Every situation is an exclusion.",
+          "An exclusion is the state of being excluded.",
+          "Every exclusion is a banishment.",
+          "A banishment is the state of being banished or ostracized (excluded from society by general cons."
         ],
         "gaps_found": [
-          "whole",
-          "assemblage",
-          "parts",
-          "that",
-          "regarded"
+          "state",
+          "something",
+          "with",
+          "respect",
+          "main"
         ],
-        "gap_ratio": 0.795
+        "gap_ratio": 0.886
       },
-      "confidence": 0.838,
-      "timestamp": "2026-12-18T22:36:49.769826+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A AdaptiveEMAThresholds (orientation) and a GeneralizationStack (communication) both arrive at \u05e8 resh (head/beginning/id",
-      "data": {
-        "alg1": "A-105",
-        "alg2": "A-141",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.769961+00:00",
+      "confidence": 0.866,
+      "timestamp": "2026-12-19T01:51:43.613812+00:00",
       "approved": null
     },
     {
@@ -528,49 +156,255 @@
         ]
       },
       "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.769985+00:00",
+      "timestamp": "2026-12-19T01:51:43.613856+00:00",
       "approved": null
     },
     {
       "activity": "FLOW",
-      "content": "From 'action': admitted ['aggression', 'play', 'reference']",
+      "content": "From 'area': admitted ['region', 'quadrant', 'section']",
       "data": {
-        "seed": "action",
+        "seed": "area",
         "admitted": [
           {
-            "word": "aggression",
-            "definition": "violent action that is hostile and usually unprovoked",
-            "affinity": 0.8
+            "word": "region",
+            "definition": "a large indefinite location on the surface of the Earth",
+            "affinity": 0.667
           },
           {
-            "word": "play",
-            "definition": "the act using a sword (or other weapon) vigorously and skillfully",
-            "affinity": 0.4
+            "word": "quadrant",
+            "definition": "any of the four areas into which a plane is divided by two orthogonal coordinate axes",
+            "affinity": 0.667
           },
           {
-            "word": "reference",
-            "definition": "the act of referring or consulting",
-            "affinity": 0.2
+            "word": "section",
+            "definition": "a distinct region or subdivision of a territorial or political area or community or group of people",
+            "affinity": 0.333
           }
         ]
       },
       "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.771550+00:00",
+      "timestamp": "2026-12-19T01:51:43.615358+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke decoration: An object is a tangible and visible entity....",
+      "data": {
+        "word": "decoration",
+        "sentences": [
+          "An object is a tangible and visible entity.",
+          "A decoration is an object.",
+          "Every object is a whole.",
+          "A whole is an assemblage of parts that is regarded as a single entity.",
+          "Every whole is an artifact.",
+          "An artifact is a man-made object taken as a whole.",
+          "Every artifact is a decoration.",
+          "A decoration is something used to beautify."
+        ],
+        "gaps_found": [
+          "object",
+          "tangible",
+          "visible",
+          "entity.",
+          "object."
+        ],
+        "gap_ratio": 0.871
+      },
+      "confidence": 0.861,
+      "timestamp": "2026-12-19T01:51:43.615794+00:00",
+      "approved": null
+    },
+    {
+      "activity": "QUESTION",
+      "content": "What is 'state'? I expressed it while thinking about 'banishment' but have no index entry for it.",
+      "data": {
+        "qtype": "DEFINITION",
+        "directed_to": "WORDNET",
+        "subject": "state",
+        "resh_stamp": "I am ECHO. I spoke 'state' from my own expression pipeline before having it indexed. This gap is at ",
+        "from_source": "MIRROR_GAP"
+      },
+      "confidence": 0.85,
+      "timestamp": "2026-12-19T01:51:43.615820+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e7(back of head) \u2192 \u05d9(hand) \u2192 \u05db(palm) \u2192 An algorithm that back of heads, then hands, then palms.",
+      "data": {
+        "letters": [
+          "qof",
+          "yod",
+          "kaf"
+        ],
+        "glyphs": [
+          "\u05e7",
+          "\u05d9",
+          "\u05db"
+        ],
+        "operations": [
+          "back of head",
+          "hand",
+          "palm"
+        ],
+        "novelty_score": 0.985
+      },
+      "confidence": 0.894,
+      "timestamp": "2026-12-19T01:51:43.615914+00:00",
       "approved": null
     },
     {
       "activity": "MEET",
-      "content": "A SyntacticalValidator (abstraction) and a WebFormulaHarvester (formula) both arrive at \u05e8 resh (head/beginning/identity/",
+      "content": "A VGMQuery (communication) and a UnitBoundaryIdentifier (measurement) both arrive at \u05e8 resh (head/beginning/identity/lea",
       "data": {
-        "alg1": "A-126",
-        "alg2": "A-148",
+        "alg1": "A-142",
+        "alg2": "A-170",
         "meeting_letter": "resh",
         "meeting_glyph": "\u05e8",
         "meeting_value": 200,
         "is_novel": true
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.771709+00:00",
+      "timestamp": "2026-12-19T01:51:43.616045+00:00",
+      "approved": null
+    },
+    {
+      "activity": "QUESTION",
+      "content": "What is 'state'? I expressed it while thinking about 'banishment' but have no index entry for it.",
+      "data": {
+        "qtype": "DEFINITION",
+        "directed_to": "WORDNET",
+        "subject": "state",
+        "resh_stamp": "I am ECHO. I spoke 'state' from my own expression pipeline before having it indexed. This gap is at ",
+        "from_source": "MIRROR_GAP"
+      },
+      "confidence": 0.85,
+      "timestamp": "2026-12-19T01:51:43.616063+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'apprehend' \u2194 'body_odor' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "data": {
+        "w1": "apprehend",
+        "w2": "body_odor",
+        "eq": "resh",
+        "eq_glyph": "\u05e8",
+        "eq_value": 200,
+        "eq_lhea": "head/beginning/identity/leader"
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.616116+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'ablation': admitted ['operation', 'orchidectomy', 'nephrectomy']",
+      "data": {
+        "seed": "ablation",
+        "admitted": [
+          {
+            "word": "operation",
+            "definition": "a medical procedure involving an incision with instruments; performed to repair damage or arrest disease in a living body",
+            "affinity": 0.714
+          },
+          {
+            "word": "orchidectomy",
+            "definition": "surgical removal of one or both testicles",
+            "affinity": 0.429
+          },
+          {
+            "word": "nephrectomy",
+            "definition": "surgical removal of a kidney",
+            "affinity": 0.571
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.617599+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke crossbill: A passerine is perching birds mostly small and living near the ground with feet ...",
+      "data": {
+        "word": "crossbill",
+        "sentences": [
+          "A passerine is perching birds mostly small and living near the ground with feet having 4 toes a.",
+          "A crossbill is a passerine.",
+          "Every passerine is an oscine.",
+          "An oscine is passerine bird having specialized vocal apparatus.",
+          "Every oscine is a finch.",
+          "A finch is any of numerous small songbirds with short stout bills adapted for crushing seed.",
+          "Every finch is a crossbill.",
+          "A crossbill is finch with a bill whose tips cross when closed."
+        ],
+        "gaps_found": [
+          "passerine",
+          "perching",
+          "birds",
+          "mostly",
+          "small"
+        ],
+        "gap_ratio": 0.92
+      },
+      "confidence": 0.876,
+      "timestamp": "2026-12-19T01:51:43.618253+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'chlorophyll' \u2194 'dearly-won' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "data": {
+        "w1": "chlorophyll",
+        "w2": "dearly-won",
+        "eq": "resh",
+        "eq_glyph": "\u05e8",
+        "eq_value": 200,
+        "eq_lhea": "head/beginning/identity/leader"
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.618327+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'arrangement' \u2194 'completeness' \u2192 \u05e0 nun (fish/soul/faithfulness, 50)",
+      "data": {
+        "w1": "arrangement",
+        "w2": "completeness",
+        "eq": "nun",
+        "eq_glyph": "\u05e0",
+        "eq_value": 50,
+        "eq_lhea": "fish/soul/faithfulness"
+      },
+      "confidence": 0.55,
+      "timestamp": "2026-12-19T01:51:43.618378+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d4(breath) \u2192 \u05d3(door) \u2192 \u05e9(fire) \u2192 An algorithm that breaths, then doors, then fires.",
+      "data": {
+        "letters": [
+          "he",
+          "dalet",
+          "shin"
+        ],
+        "glyphs": [
+          "\u05d4",
+          "\u05d3",
+          "\u05e9"
+        ],
+        "operations": [
+          "breath",
+          "door",
+          "fire"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.618463+00:00",
       "approved": null
     },
     {
@@ -598,211 +432,37 @@
         "gap_ratio": 0.938
       },
       "confidence": 0.881,
-      "timestamp": "2026-12-18T22:36:49.772022+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A ThresholdOptimizer (self_governance) and a LogicReasoningMatrix (reasoning) both arrive at \u05e8 resh (head/beginning/iden",
-      "data": {
-        "alg1": "A-131",
-        "alg2": "A-146",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.772151+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d2(movement) \u2192 \u05da(kaf at rest) \u2192 \u05de(water) \u2192 An algorithm that movements, then kaf at rests, then waters.",
-      "data": {
-        "letters": [
-          "gimel",
-          "kaf-sofit",
-          "mem"
-        ],
-        "glyphs": [
-          "\u05d2",
-          "\u05da",
-          "\u05de"
-        ],
-        "operations": [
-          "movement",
-          "kaf at rest",
-          "water"
-        ],
-        "novelty_score": 0.985
-      },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.772272+00:00",
+      "timestamp": "2026-12-19T01:51:43.618813+00:00",
       "approved": null
     },
     {
       "activity": "EQUILIBRIUM",
-      "content": "'create from raw material' \u2194 'chandlery' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "content": "'construct' \u2194 'bill of attainder' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
       "data": {
-        "w1": "create from raw material",
-        "w2": "chandlery",
+        "w1": "construct",
+        "w2": "bill of attainder",
         "eq": "resh",
         "eq_glyph": "\u05e8",
         "eq_value": 200,
         "eq_lhea": "head/beginning/identity/leader"
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.772321+00:00",
+      "timestamp": "2026-12-19T01:51:43.618874+00:00",
       "approved": null
     },
     {
       "activity": "MEET",
-      "content": "A SyntacticalValidator (abstraction) and a EquilibriumGeneralityMeasure (metric) both arrive at \u05e8 resh (head/beginning/i",
+      "content": "A HypernymStreamComposer (communication) and a LawDiscoveryEngine (mathematics) both arrive at \u05e8 resh (head/beginning/id",
       "data": {
-        "alg1": "A-126",
-        "alg2": "A-151",
+        "alg1": "A-165",
+        "alg2": "A-137",
         "meeting_letter": "resh",
         "meeting_glyph": "\u05e8",
         "meeting_value": 200,
         "is_novel": true
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.772438+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'arithmancy': admitted ['divination']",
-      "data": {
-        "seed": "arithmancy",
-        "admitted": [
-          {
-            "word": "divination",
-            "definition": "the art or gift of prophecy (or the pretense of prophecy) by supernatural means",
-            "affinity": 0.5
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.772544+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'achieve': admitted ['succeed', 'compass', 'reach']",
-      "data": {
-        "seed": "achieve",
-        "admitted": [
-          {
-            "word": "succeed",
-            "definition": "attain success or reach a desired goal",
-            "affinity": 0.4
-          },
-          {
-            "word": "compass",
-            "definition": "bring about; accomplish",
-            "affinity": 0.2
-          },
-          {
-            "word": "reach",
-            "definition": "reach a goal, e.g.,",
-            "affinity": 0.6
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.773033+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05ea(mark) \u2192 \u05e6(righteousness) \u2192 \u05e3(pe extended) \u2192 An algorithm that marks, then righteousnesss, then pe extendeds.",
-      "data": {
-        "letters": [
-          "tav",
-          "tsadi",
-          "pe-sofit"
-        ],
-        "glyphs": [
-          "\u05ea",
-          "\u05e6",
-          "\u05e3"
-        ],
-        "operations": [
-          "mark",
-          "righteousness",
-          "pe extended"
-        ],
-        "novelty_score": 0.985
-      },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.773110+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05e9(fire) \u2192 \u05e5(tsadi extended) \u2192 \u05e0(fish) \u2192 An algorithm that fires, then tsadi extendeds, then fishs.",
-      "data": {
-        "letters": [
-          "shin",
-          "tsadi-sofit",
-          "nun"
-        ],
-        "glyphs": [
-          "\u05e9",
-          "\u05e5",
-          "\u05e0"
-        ],
-        "operations": [
-          "fire",
-          "tsadi extended",
-          "fish"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.773179+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05e7(back of head) \u2192 \u05db(palm) \u2192 \u05d5(hook) \u2192 An algorithm that back of heads, then palms, then hooks.",
-      "data": {
-        "letters": [
-          "qof",
-          "kaf",
-          "vav"
-        ],
-        "glyphs": [
-          "\u05e7",
-          "\u05db",
-          "\u05d5"
-        ],
-        "operations": [
-          "back of head",
-          "palm",
-          "hook"
-        ],
-        "novelty_score": 0.985
-      },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.773245+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A LawDiscoveryEngine (mathematics) and a SubGovernorInstantiator (core) both arrive at \u05e8 resh (head/beginning/identity/l",
-      "data": {
-        "alg1": "A-137",
-        "alg2": "A-167",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.773369+00:00",
+      "timestamp": "2026-12-19T01:51:43.619009+00:00",
       "approved": null
     },
     {
@@ -819,406 +479,197 @@
         ]
       },
       "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.773392+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'aristocrat': admitted ['leader', 'baronet', 'brahman']",
-      "data": {
-        "seed": "aristocrat",
-        "admitted": [
-          {
-            "word": "leader",
-            "definition": "a person who rules or guides or inspires others",
-            "affinity": 0.333
-          },
-          {
-            "word": "baronet",
-            "definition": "a member of the British order of honor; ranks below a baron but above a knight",
-            "affinity": 0.667
-          },
-          {
-            "word": "brahman",
-            "definition": "a member of a social and cultural elite (especially a descendant of an old New England family)",
-            "affinity": 0.333
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.773831+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d4(breath) \u2192 \u05e1(support) \u2192 \u05d6(sword) \u2192 An algorithm that breaths, then supports, then swords.",
-      "data": {
-        "letters": [
-          "he",
-          "samekh",
-          "zayin"
-        ],
-        "glyphs": [
-          "\u05d4",
-          "\u05e1",
-          "\u05d6"
-        ],
-        "operations": [
-          "breath",
-          "support",
-          "sword"
-        ],
-        "novelty_score": 0.985
-      },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.773909+00:00",
+      "timestamp": "2026-12-19T01:51:43.619035+00:00",
       "approved": null
     },
     {
       "activity": "EQUILIBRIUM",
-      "content": "'break_through' \u2194 'chimpanzee' \u2192 \u05d4 he (breath/revelation/window, 5)",
+      "content": "'cloak' \u2194 'crossbill' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
       "data": {
-        "w1": "break_through",
-        "w2": "chimpanzee",
-        "eq": "he",
-        "eq_glyph": "\u05d4",
-        "eq_value": 5,
-        "eq_lhea": "breath/revelation/window"
+        "w1": "cloak",
+        "w2": "crossbill",
+        "eq": "ayin",
+        "eq_glyph": "\u05e2",
+        "eq_value": 70,
+        "eq_lhea": "eye/perception/spring/depth"
       },
-      "confidence": 0.505,
-      "timestamp": "2026-12-18T22:36:49.773957+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A GeosensoryCrawler (acquisition) and a MarkovContentModel (orientation) both arrive at \u05e8 resh (head/beginning/identity/",
-      "data": {
-        "alg1": "A-155",
-        "alg2": "A-103",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.774071+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke accordant: An accordant is being in agreement or harmony....",
-      "data": {
-        "word": "accordant",
-        "sentences": [
-          "An accordant is being in agreement or harmony.",
-          "An accordant is an accordant."
-        ],
-        "gaps_found": [
-          "agreement",
-          "harmony.",
-          "accordant."
-        ],
-        "gap_ratio": 0.5
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.774234+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d1(house) \u2192 \u05d2(movement) \u2192 \u05e5(tsadi extended) \u2192 An algorithm that houses, then movements, then tsadi extendeds.",
-      "data": {
-        "letters": [
-          "bet",
-          "gimel",
-          "tsadi-sofit"
-        ],
-        "glyphs": [
-          "\u05d1",
-          "\u05d2",
-          "\u05e5"
-        ],
-        "operations": [
-          "house",
-          "movement",
-          "tsadi extended"
-        ],
-        "novelty_score": 0.985
-      },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.774327+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke box: An artifact is a man-made object taken as a whole....",
-      "data": {
-        "word": "box",
-        "sentences": [
-          "An artifact is a man-made object taken as a whole.",
-          "A box is an artifact.",
-          "Every artifact is an instrumentality.",
-          "An instrumentality is an artifact (or system of artifacts) that is instrumental in accomplishing some .",
-          "Every instrumentality is a container.",
-          "A container is any object that can be used to hold things (especially a large metal boxlike obj.",
-          "Every container is a box.",
-          "A box is a (usually rectangular) container."
-        ],
-        "gaps_found": [
-          "man-made",
-          "object",
-          "taken",
-          "whole.",
-          "artifact."
-        ],
-        "gap_ratio": 0.865
-      },
-      "confidence": 0.859,
-      "timestamp": "2026-12-18T22:36:49.774837+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'anastomosis': admitted ['junction']",
-      "data": {
-        "seed": "anastomosis",
-        "admitted": [
-          {
-            "word": "junction",
-            "definition": "the state of being joined together",
-            "affinity": 0.571
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.774987+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A AdaptiveEMAThresholds (orientation) and a GeosensoryCrawlerUpgrade (acquisition) both arrive at \u05e8 resh (head/beginning",
-      "data": {
-        "alg1": "A-105",
-        "alg2": "A-158",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.775180+00:00",
+      "confidence": 0.57,
+      "timestamp": "2026-12-19T01:51:43.619081+00:00",
       "approved": null
     },
     {
       "activity": "EQUILIBRIUM",
-      "content": "'crucifer' \u2194 'declare' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "content": "'aliphatic compound' \u2194 'bird' \u2192 \u05d9 yod (hand/divine point/seed, 10)",
       "data": {
-        "w1": "crucifer",
-        "w2": "declare",
-        "eq": "resh",
-        "eq_glyph": "\u05e8",
-        "eq_value": 200,
-        "eq_lhea": "head/beginning/identity/leader"
+        "w1": "aliphatic compound",
+        "w2": "bird",
+        "eq": "yod",
+        "eq_glyph": "\u05d9",
+        "eq_value": 10,
+        "eq_lhea": "hand/divine point/seed"
       },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.775267+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'aperture': admitted ['regulator']",
-      "data": {
-        "seed": "aperture",
-        "admitted": [
-          {
-            "word": "regulator",
-            "definition": "any of various controls or devices for regulating or controlling fluid flow, pressure, temperature, etc.",
-            "affinity": 0.833
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.775459+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d1(house) \u2192 \u05d4(breath) \u2192 \u05d6(sword) \u2192 An algorithm that houses, then breaths, then swords.",
-      "data": {
-        "letters": [
-          "bet",
-          "he",
-          "zayin"
-        ],
-        "glyphs": [
-          "\u05d1",
-          "\u05d4",
-          "\u05d6"
-        ],
-        "operations": [
-          "house",
-          "breath",
-          "sword"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.775696+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.775735+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke antibacterial: An agent is a substance that exerts some force or effect....",
-      "data": {
-        "word": "antibacterial",
-        "sentences": [
-          "An agent is a substance that exerts some force or effect.",
-          "An antibacterial is an agent.",
-          "Every agent is a drug.",
-          "A drug is a substance that is used as a medicine or narcotic.",
-          "Every drug is a medicine.",
-          "A medicine is (medicine) something that treats or prevents or alleviates the symptoms of disea.",
-          "Every medicine is an antibacterial.",
-          "An antibacterial is any drug that destroys bacteria or inhibits their growth."
-        ],
-        "gaps_found": [
-          "substance",
-          "that",
-          "exerts",
-          "some",
-          "force"
-        ],
-        "gap_ratio": 0.902
-      },
-      "confidence": 0.871,
-      "timestamp": "2026-12-18T22:36:49.776322+00:00",
+      "confidence": 0.51,
+      "timestamp": "2026-12-19T01:51:43.619125+00:00",
       "approved": null
     },
     {
       "activity": "EQUILIBRIUM",
-      "content": "'attach' \u2194 'chartless' \u2192 \u05d8 tet (coil/goodness/hidden good, 9)",
+      "content": "'cheat' \u2194 'cooperation' \u2192 \u05d8 tet (coil/goodness/hidden good, 9)",
       "data": {
-        "w1": "attach",
-        "w2": "chartless",
+        "w1": "cheat",
+        "w2": "cooperation",
         "eq": "tet",
         "eq_glyph": "\u05d8",
         "eq_value": 9,
         "eq_lhea": "coil/goodness/hidden good"
       },
       "confidence": 0.509,
-      "timestamp": "2026-12-18T22:36:49.776407+00:00",
+      "timestamp": "2026-12-19T01:51:43.619271+00:00",
+      "approved": null
+    },
+    {
+      "activity": "QUESTION",
+      "content": "What is 'location'? I expressed it while thinking about 'boundary' but have no index entry for it.",
+      "data": {
+        "qtype": "DEFINITION",
+        "directed_to": "WORDNET",
+        "subject": "location",
+        "resh_stamp": "I am ECHO. I spoke 'location' from my own expression pipeline before having it indexed. This gap is ",
+        "from_source": "MIRROR_GAP"
+      },
+      "confidence": 0.85,
+      "timestamp": "2026-12-19T01:51:43.619292+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'agent': admitted ['weakener', 'quickener', 'repressor']",
+      "data": {
+        "seed": "agent",
+        "admitted": [
+          {
+            "word": "weakener",
+            "definition": "that which weakens or causes a loss of strength",
+            "affinity": 0.6
+          },
+          {
+            "word": "quickener",
+            "definition": "an agent that gives or restores life or vigor",
+            "affinity": 0.4
+          },
+          {
+            "word": "repressor",
+            "definition": "an agent that represses",
+            "affinity": 0.2
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.620271+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'container' \u2194 'blaring' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "data": {
+        "w1": "container",
+        "w2": "blaring",
+        "eq": "resh",
+        "eq_glyph": "\u05e8",
+        "eq_value": 200,
+        "eq_lhea": "head/beginning/identity/leader"
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.620330+00:00",
       "approved": null
     },
     {
       "activity": "MEET",
-      "content": "A ThresholdOptimizer (self_governance) and a HypothesisSandbox (evolution) both arrive at \u05ea tav (mark/truth/completion/s",
+      "content": "A DescentEngine (communication) and a UnitBoundaryIdentifier (measurement) both arrive at \u05e0 nun (fish/soul/faithfulness)",
       "data": {
-        "alg1": "A-131",
-        "alg2": "A-121",
-        "meeting_letter": "tav",
-        "meeting_glyph": "\u05ea",
-        "meeting_value": 400,
+        "alg1": "A-143",
+        "alg2": "A-170",
+        "meeting_letter": "nun",
+        "meeting_glyph": "\u05e0",
+        "meeting_value": 50,
         "is_novel": true
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.776585+00:00",
+      "timestamp": "2026-12-19T01:51:43.620462+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke carry: A move is cause to move or shift into a new position or place, both in a concret...",
+      "data": {
+        "word": "carry",
+        "sentences": [
+          "A move is cause to move or shift into a new position or place, both in a concrete and in a.",
+          "A carry is a move.",
+          "Every move is a transport.",
+          "A transport is move while supporting, either in a vehicle or in one's hands or on one's body."
+        ],
+        "gaps_found": [
+          "move",
+          "cause",
+          "move",
+          "shift",
+          "into"
+        ],
+        "gap_ratio": 0.958
+      },
+      "confidence": 0.887,
+      "timestamp": "2026-12-19T01:51:43.632925+00:00",
       "approved": null
     },
     {
       "activity": "COMPOSE",
-      "content": "\u05d2(movement) \u2192 \u05d0(silence) \u2192 \u05e8(head) \u2192 An algorithm that movements, then silences, then heads.",
+      "content": "\u05e8(head) \u2192 \u05da(kaf at rest) \u2192 \u05db(palm) \u2192 An algorithm that heads, then kaf at rests, then palms.",
       "data": {
         "letters": [
-          "gimel",
-          "aleph",
-          "resh"
+          "resh",
+          "kaf-sofit",
+          "kaf"
         ],
         "glyphs": [
-          "\u05d2",
-          "\u05d0",
-          "\u05e8"
+          "\u05e8",
+          "\u05da",
+          "\u05db"
         ],
         "operations": [
-          "movement",
-          "silence",
-          "head"
+          "head",
+          "kaf at rest",
+          "palm"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.633037+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d5(hook) \u2192 \u05e7(back of head) \u2192 \u05db(palm) \u2192 An algorithm that hooks, then back of heads, then palms.",
+      "data": {
+        "letters": [
+          "vav",
+          "qof",
+          "kaf"
+        ],
+        "glyphs": [
+          "\u05d5",
+          "\u05e7",
+          "\u05db"
+        ],
+        "operations": [
+          "hook",
+          "back of head",
+          "palm"
         ],
         "novelty_score": 0.985
       },
       "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.776720+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05dd(mem enclosed) \u2192 \u05de(water) \u2192 \u05d6(sword) \u2192 An algorithm that mem encloseds, then waters, then swords.",
-      "data": {
-        "letters": [
-          "mem-sofit",
-          "mem",
-          "zayin"
-        ],
-        "glyphs": [
-          "\u05dd",
-          "\u05de",
-          "\u05d6"
-        ],
-        "operations": [
-          "mem enclosed",
-          "water",
-          "sword"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.776839+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'aroused' \u2194 'buckthorn' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
-      "data": {
-        "w1": "aroused",
-        "w2": "buckthorn",
-        "eq": "resh",
-        "eq_glyph": "\u05e8",
-        "eq_value": 200,
-        "eq_lhea": "head/beginning/identity/leader"
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.777132+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'aster' \u2194 'chandlery' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
-      "data": {
-        "w1": "aster",
-        "w2": "chandlery",
-        "eq": "resh",
-        "eq_glyph": "\u05e8",
-        "eq_value": 200,
-        "eq_lhea": "head/beginning/identity/leader"
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.780249+00:00",
+      "timestamp": "2026-12-19T01:51:43.633115+00:00",
       "approved": null
     },
     {
@@ -1235,530 +686,72 @@
         ]
       },
       "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.780441+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke contend: An affirm is say yes to....",
-      "data": {
-        "word": "contend",
-        "sentences": [
-          "An affirm is say yes to.",
-          "A contend is an affirm.",
-          "Every affirm is a claim.",
-          "A claim is assert or affirm strongly.",
-          "Every claim is a contend.",
-          "A contend is maintain or assert."
-        ],
-        "gaps_found": [
-          "affirm",
-          "affirm.",
-          "every",
-          "affirm",
-          "claim."
-        ],
-        "gap_ratio": 0.875
-      },
-      "confidence": 0.863,
-      "timestamp": "2026-12-18T22:36:49.781116+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'antibacterial': admitted ['medicine', 'azithromycin', 'antibiotic']",
-      "data": {
-        "seed": "antibacterial",
-        "admitted": [
-          {
-            "word": "medicine",
-            "definition": "(medicine) something that treats or prevents or alleviates the symptoms of disease",
-            "affinity": 0.375
-          },
-          {
-            "word": "azithromycin",
-            "definition": "a systemic antibacterial medicine (trade name Zithromax) that is prescribed to treat bacterial infections in many different parts of the body",
-            "affinity": 0.5
-          },
-          {
-            "word": "antibiotic",
-            "definition": "a chemical substance derivable from a mold or bacterium that can kill microorganisms and cure bacterial infections",
-            "affinity": 0.625
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.781815+00:00",
+      "timestamp": "2026-12-19T01:51:43.633377+00:00",
       "approved": null
     },
     {
       "activity": "COMPOSE",
-      "content": "\u05d6(sword) \u2192 \u05dd(mem enclosed) \u2192 \u05d8(coil) \u2192 An algorithm that swords, then mem encloseds, then coils.",
+      "content": "\u05df(nun extended) \u2192 \u05d3(door) \u2192 \u05e3(pe extended) \u2192 An algorithm that nun extendeds, then doors, then pe extendeds.",
       "data": {
         "letters": [
-          "zayin",
-          "mem-sofit",
-          "tet"
+          "nun-sofit",
+          "dalet",
+          "pe-sofit"
         ],
         "glyphs": [
-          "\u05d6",
-          "\u05dd",
-          "\u05d8"
+          "\u05df",
+          "\u05d3",
+          "\u05e3"
         ],
         "operations": [
-          "sword",
-          "mem enclosed",
-          "coil"
+          "nun extended",
+          "door",
+          "pe extended"
         ],
         "novelty_score": 1.0
       },
       "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.781911+00:00",
+      "timestamp": "2026-12-19T01:51:43.633463+00:00",
       "approved": null
     },
     {
-      "activity": "STREAM",
-      "content": "Spoke change: A psychological feature is a feature of the mental life of a living organism....",
+      "activity": "COMPOSE",
+      "content": "\u05d2(movement) \u2192 \u05e3(pe extended) \u2192 \u05d1(house) \u2192 An algorithm that movements, then pe extendeds, then houses.",
       "data": {
-        "word": "change",
-        "sentences": [
-          "A psychological feature is a feature of the mental life of a living organism.",
-          "A change is a psychological feature.",
-          "Every psychological feature is an event.",
-          "An event is something that happens at a given place and time.",
-          "Every event is a happening.",
-          "A happening is an event that happens.",
-          "Every happening is a change.",
-          "A change is an event that occurs when something passes from one state or phase to another."
+        "letters": [
+          "gimel",
+          "pe-sofit",
+          "bet"
         ],
-        "gaps_found": [
-          "psychological",
-          "feature",
-          "feature",
-          "mental",
-          "life"
+        "glyphs": [
+          "\u05d2",
+          "\u05e3",
+          "\u05d1"
         ],
-        "gap_ratio": 0.952
+        "operations": [
+          "movement",
+          "pe extended",
+          "house"
+        ],
+        "novelty_score": 0.985
       },
-      "confidence": 0.886,
-      "timestamp": "2026-12-18T22:36:49.782422+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A DeploymentTranslator (infrastructure) and a CorpusFitnessEvaluator (self_governance) both arrive at \u05e8 resh (head/begin",
-      "data": {
-        "alg1": "A-157",
-        "alg2": "A-130",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.782560+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A ValidatedGeneralizationMatrix (abstraction) and a ContinuumMapper (measurement) both arrive at \u05e8 resh (head/beginning/",
-      "data": {
-        "alg1": "A-127",
-        "alg2": "A-172",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.782702+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'addition': admitted ['component', 'elongation', 'additive']",
-      "data": {
-        "seed": "addition",
-        "admitted": [
-          {
-            "word": "component",
-            "definition": "an artifact that is one of the individual parts of which a composite entity is made up; especially a part that can be separated from or attached to a system",
-            "affinity": 0.5
-          },
-          {
-            "word": "elongation",
-            "definition": "an addition to the length of something",
-            "affinity": 0.833
-          },
-          {
-            "word": "additive",
-            "definition": "something added to enhance food or gasoline or paint or medicine",
-            "affinity": 0.667
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.783133+00:00",
+      "confidence": 0.894,
+      "timestamp": "2026-12-19T01:51:43.633551+00:00",
       "approved": null
     },
     {
       "activity": "EQUILIBRIUM",
-      "content": "'body armor' \u2194 'converse' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "content": "'covering' \u2194 'blood sport' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
       "data": {
-        "w1": "body armor",
-        "w2": "converse",
+        "w1": "covering",
+        "w2": "blood sport",
         "eq": "resh",
         "eq_glyph": "\u05e8",
         "eq_value": 200,
         "eq_lhea": "head/beginning/identity/leader"
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.783194+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'antibacterial': admitted ['medicine', 'azithromycin', 'antibiotic']",
-      "data": {
-        "seed": "antibacterial",
-        "admitted": [
-          {
-            "word": "medicine",
-            "definition": "(medicine) something that treats or prevents or alleviates the symptoms of disease",
-            "affinity": 0.375
-          },
-          {
-            "word": "azithromycin",
-            "definition": "a systemic antibacterial medicine (trade name Zithromax) that is prescribed to treat bacterial infections in many different parts of the body",
-            "affinity": 0.5
-          },
-          {
-            "word": "antibiotic",
-            "definition": "a chemical substance derivable from a mold or bacterium that can kill microorganisms and cure bacterial infections",
-            "affinity": 0.625
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.783331+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke bake: A change is undergo a change....",
-      "data": {
-        "word": "bake",
-        "sentences": [
-          "A change is undergo a change.",
-          "A bake is a change.",
-          "Every change is a change integrity.",
-          "A change integrity is change in physical make-up.",
-          "Every change integrity is a cook.",
-          "A cook is transform and make suitable for consumption by heating.",
-          "Every cook is a bake.",
-          "A bake is cook and make edible by putting in a hot oven."
-        ],
-        "gaps_found": [
-          "undergo",
-          "change.",
-          "change.",
-          "every",
-          "integrity."
-        ],
-        "gap_ratio": 0.667
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.783761+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05e2(eye) \u2192 \u05db(palm) \u2192 \u05dc(teaching) \u2192 An algorithm that eyes, then palms, then teachings.",
-      "data": {
-        "letters": [
-          "ayin",
-          "kaf",
-          "lamed"
-        ],
-        "glyphs": [
-          "\u05e2",
-          "\u05db",
-          "\u05dc"
-        ],
-        "operations": [
-          "eye",
-          "palm",
-          "teaching"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.783841+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'basic cognitive process' \u2194 'alloy' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
-      "data": {
-        "w1": "basic cognitive process",
-        "w2": "alloy",
-        "eq": "ayin",
-        "eq_glyph": "\u05e2",
-        "eq_value": 70,
-        "eq_lhea": "eye/perception/spring/depth"
-      },
-      "confidence": 0.57,
-      "timestamp": "2026-12-18T22:36:49.783890+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d6(sword) \u2192 \u05e6(righteousness) \u2192 \u05dc(teaching) \u2192 An algorithm that swords, then righteousnesss, then teachings.",
-      "data": {
-        "letters": [
-          "zayin",
-          "tsadi",
-          "lamed"
-        ],
-        "glyphs": [
-          "\u05d6",
-          "\u05e6",
-          "\u05dc"
-        ],
-        "operations": [
-          "sword",
-          "righteousness",
-          "teaching"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.783966+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke decorate: A change is cause to change....",
-      "data": {
-        "word": "decorate",
-        "sentences": [
-          "A change is cause to change.",
-          "A decorate is a change.",
-          "Every change is a decorate.",
-          "A decorate is make more attractive by adding ornament, colour, etc.."
-        ],
-        "gaps_found": [
-          "cause",
-          "change.",
-          "change.",
-          "every",
-          "decorate."
-        ],
-        "gap_ratio": 0.75
-      },
-      "confidence": 0.825,
-      "timestamp": "2026-12-18T22:36:49.784194+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A WebFormulaHarvester (formula) and a EquilibriumGeneralityMeasure (metric) both arrive at \u05e8 resh (head/beginning/identi",
-      "data": {
-        "alg1": "A-148",
-        "alg2": "A-151",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.784325+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.784362+00:00",
-      "approved": null
-    },
-    {
-      "activity": "EQUILIBRIUM",
-      "content": "'connect' \u2194 'classificatory' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
-      "data": {
-        "w1": "connect",
-        "w2": "classificatory",
-        "eq": "ayin",
-        "eq_glyph": "\u05e2",
-        "eq_value": 70,
-        "eq_lhea": "eye/perception/spring/depth"
-      },
-      "confidence": 0.57,
-      "timestamp": "2026-12-18T22:36:49.784414+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05e6(righteousness) \u2192 \u05de(water) \u2192 \u05d5(hook) \u2192 An algorithm that righteousnesss, then waters, then hooks.",
-      "data": {
-        "letters": [
-          "tsadi",
-          "mem",
-          "vav"
-        ],
-        "glyphs": [
-          "\u05e6",
-          "\u05de",
-          "\u05d5"
-        ],
-        "operations": [
-          "righteousness",
-          "water",
-          "hook"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.784516+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'adornment': admitted ['sequin', 'pompon', 'plume']",
-      "data": {
-        "seed": "adornment",
-        "admitted": [
-          {
-            "word": "sequin",
-            "definition": "adornment consisting of a small piece of shiny material used to decorate clothing",
-            "affinity": 0.25
-          },
-          {
-            "word": "pompon",
-            "definition": "decoration consisting of a ball of tufted wool or silk; usually worn on a hat",
-            "affinity": 0.375
-          },
-          {
-            "word": "plume",
-            "definition": "a feather or cluster of feathers worn as an ornament",
-            "affinity": 0.25
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.785262+00:00",
-      "approved": null
-    },
-    {
-      "activity": "HUNT",
-      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
-      "data": {
-        "vgm_count": 48,
-        "alg_active": 57,
-        "alg_proposed": 6,
-        "lobby_size": 500,
-        "gaps": [
-          "6 proposed algorithms not yet built",
-          "Lobby has 500 agents \u2014 below 2000 target"
-        ]
-      },
-      "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.785354+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'agility': admitted ['gracefulness']",
-      "data": {
-        "seed": "agility",
-        "admitted": [
-          {
-            "word": "gracefulness",
-            "definition": "beautiful carriage",
-            "affinity": 0.6
-          }
-        ]
-      },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.785467+00:00",
-      "approved": null
-    },
-    {
-      "activity": "STREAM",
-      "content": "Spoke armor: An artifact is a man-made object taken as a whole....",
-      "data": {
-        "word": "armor",
-        "sentences": [
-          "An artifact is a man-made object taken as a whole.",
-          "An armor is an artifact.",
-          "Every artifact is a covering.",
-          "A covering is an artifact that covers something else (usually to protect or shelter or conceal.",
-          "Every covering is a protective covering.",
-          "A protective covering is a covering that is intend to protect from damage or injury.",
-          "Every protective covering is an armor.",
-          "An armor is protective covering made of metal and used in combat."
-        ],
-        "gaps_found": [
-          "man-made",
-          "object",
-          "taken",
-          "whole.",
-          "artifact."
-        ],
-        "gap_ratio": 0.75
-      },
-      "confidence": 0.825,
-      "timestamp": "2026-12-18T22:36:49.785690+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A UnitBoundaryIdentifier (measurement) and a HypothesisSandbox (evolution) both arrive at \u05e4 pe (mouth/speech/expression/",
-      "data": {
-        "alg1": "A-170",
-        "alg2": "A-121",
-        "meeting_letter": "pe",
-        "meeting_glyph": "\u05e4",
-        "meeting_value": 80,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.785846+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05d7(fence) \u2192 \u05e0(fish) \u2192 \u05d8(coil) \u2192 An algorithm that fences, then fishs, then coils.",
-      "data": {
-        "letters": [
-          "het",
-          "nun",
-          "tet"
-        ],
-        "glyphs": [
-          "\u05d7",
-          "\u05e0",
-          "\u05d8"
-        ],
-        "operations": [
-          "fence",
-          "fish",
-          "coil"
-        ],
-        "novelty_score": 1.0
-      },
-      "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.785921+00:00",
+      "timestamp": "2026-12-19T01:51:43.633625+00:00",
       "approved": null
     },
     {
@@ -1786,22 +779,554 @@
         "gap_ratio": 0.935
       },
       "confidence": 0.881,
-      "timestamp": "2026-12-18T22:36:49.787123+00:00",
+      "timestamp": "2026-12-19T01:51:43.634678+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'abstraction' \u2194 'coccid insect' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
+      "data": {
+        "w1": "abstraction",
+        "w2": "coccid insect",
+        "eq": "ayin",
+        "eq_glyph": "\u05e2",
+        "eq_value": 70,
+        "eq_lhea": "eye/perception/spring/depth"
+      },
+      "confidence": 0.57,
+      "timestamp": "2026-12-19T01:51:43.634756+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e0(fish) \u2192 \u05da(kaf at rest) \u2192 \u05d4(breath) \u2192 An algorithm that fishs, then kaf at rests, then breaths.",
+      "data": {
+        "letters": [
+          "nun",
+          "kaf-sofit",
+          "he"
+        ],
+        "glyphs": [
+          "\u05e0",
+          "\u05da",
+          "\u05d4"
+        ],
+        "operations": [
+          "fish",
+          "kaf at rest",
+          "breath"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.634840+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d8(coil) \u2192 \u05d9(hand) \u2192 \u05d0(silence) \u2192 An algorithm that coils, then hands, then silences.",
+      "data": {
+        "letters": [
+          "tet",
+          "yod",
+          "aleph"
+        ],
+        "glyphs": [
+          "\u05d8",
+          "\u05d9",
+          "\u05d0"
+        ],
+        "operations": [
+          "coil",
+          "hand",
+          "silence"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.634917+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.634941+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'aperture': admitted ['regulator']",
+      "data": {
+        "seed": "aperture",
+        "admitted": [
+          {
+            "word": "regulator",
+            "definition": "any of various controls or devices for regulating or controlling fluid flow, pressure, temperature, etc.",
+            "affinity": 0.833
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.635108+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e3(pe extended) \u2192 \u05df(nun extended) \u2192 \u05e9(fire) \u2192 An algorithm that pe extendeds, then nun extendeds, then fires.",
+      "data": {
+        "letters": [
+          "pe-sofit",
+          "nun-sofit",
+          "shin"
+        ],
+        "glyphs": [
+          "\u05e3",
+          "\u05df",
+          "\u05e9"
+        ],
+        "operations": [
+          "pe extended",
+          "nun extended",
+          "fire"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.635197+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05da(kaf at rest) \u2192 \u05dc(teaching) \u2192 \u05e7(back of head) \u2192 An algorithm that kaf at rests, then teachings, then back of heads.",
+      "data": {
+        "letters": [
+          "kaf-sofit",
+          "lamed",
+          "qof"
+        ],
+        "glyphs": [
+          "\u05da",
+          "\u05dc",
+          "\u05e7"
+        ],
+        "operations": [
+          "kaf at rest",
+          "teaching",
+          "back of head"
+        ],
+        "novelty_score": 0.985
+      },
+      "confidence": 0.894,
+      "timestamp": "2026-12-19T01:51:43.635283+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'bezoar_goat' \u2194 'ayin' \u2192 \u05d0 aleph (silence/potential/unity, 1)",
+      "data": {
+        "w1": "bezoar_goat",
+        "w2": "ayin",
+        "eq": "aleph",
+        "eq_glyph": "\u05d0",
+        "eq_value": 1,
+        "eq_lhea": "silence/potential/unity"
+      },
+      "confidence": 0.501,
+      "timestamp": "2026-12-19T01:51:43.635333+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'actinic radiation' \u2194 'crick' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "data": {
+        "w1": "actinic radiation",
+        "w2": "crick",
+        "eq": "resh",
+        "eq_glyph": "\u05e8",
+        "eq_value": 200,
+        "eq_lhea": "head/beginning/identity/leader"
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.635373+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'allegiant' \u2194 'burgeon' \u2192 \u05e0 nun (fish/soul/faithfulness, 50)",
+      "data": {
+        "w1": "allegiant",
+        "w2": "burgeon",
+        "eq": "nun",
+        "eq_glyph": "\u05e0",
+        "eq_value": 50,
+        "eq_lhea": "fish/soul/faithfulness"
+      },
+      "confidence": 0.55,
+      "timestamp": "2026-12-19T01:51:43.635419+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e5(tsadi extended) \u2192 \u05d0(silence) \u2192 \u05da(kaf at rest) \u2192 An algorithm that tsadi extendeds, then silences, then kaf at rests.",
+      "data": {
+        "letters": [
+          "tsadi-sofit",
+          "aleph",
+          "kaf-sofit"
+        ],
+        "glyphs": [
+          "\u05e5",
+          "\u05d0",
+          "\u05da"
+        ],
+        "operations": [
+          "tsadi extended",
+          "silence",
+          "kaf at rest"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.635492+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d4(breath) \u2192 \u05d9(hand) \u2192 \u05d2(movement) \u2192 An algorithm that breaths, then hands, then movements.",
+      "data": {
+        "letters": [
+          "he",
+          "yod",
+          "gimel"
+        ],
+        "glyphs": [
+          "\u05d4",
+          "\u05d9",
+          "\u05d2"
+        ],
+        "operations": [
+          "breath",
+          "hand",
+          "movement"
+        ],
+        "novelty_score": 0.985
+      },
+      "confidence": 0.894,
+      "timestamp": "2026-12-19T01:51:43.635605+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke attribute: A content is the sum or range of what has been perceived, discovered, or learned...",
+      "data": {
+        "word": "attribute",
+        "sentences": [
+          "A content is the sum or range of what has been perceived, discovered, or learned.",
+          "An attribute is a content.",
+          "Every content is an idea.",
+          "An idea is the content of cognition.",
+          "Every idea is a concept.",
+          "A concept is an abstract or general idea inferred or derived from specific instances.",
+          "Every concept is a property.",
+          "A property is a construct whereby objects or individuals can be distinguished."
+        ],
+        "gaps_found": [
+          "range",
+          "what",
+          "been",
+          "perceived,",
+          "discovered,"
+        ],
+        "gap_ratio": 0.778
+      },
+      "confidence": 0.833,
+      "timestamp": "2026-12-19T01:51:43.636133+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e5(tsadi extended) \u2192 \u05e8(head) \u2192 \u05df(nun extended) \u2192 An algorithm that tsadi extendeds, then heads, then nun extendeds.",
+      "data": {
+        "letters": [
+          "tsadi-sofit",
+          "resh",
+          "nun-sofit"
+        ],
+        "glyphs": [
+          "\u05e5",
+          "\u05e8",
+          "\u05df"
+        ],
+        "operations": [
+          "tsadi extended",
+          "head",
+          "nun extended"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.636283+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'angiosperm': admitted ['spermatophyte', 'monocot', 'angiocarp']",
+      "data": {
+        "seed": "angiosperm",
+        "admitted": [
+          {
+            "word": "spermatophyte",
+            "definition": "plant that reproduces by means of seeds not spores",
+            "affinity": 0.8
+          },
+          {
+            "word": "monocot",
+            "definition": "a monocotyledonous flowering plant; the stem grows by deposits on its inside",
+            "affinity": 0.3
+          },
+          {
+            "word": "angiocarp",
+            "definition": "tree bearing fruit enclosed in a shell or involucre or husk",
+            "affinity": 0.7
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.637009+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.637055+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'attach' \u2194 'bandoleer' \u2192 \u05d0 aleph (silence/potential/unity, 1)",
+      "data": {
+        "w1": "attach",
+        "w2": "bandoleer",
+        "eq": "aleph",
+        "eq_glyph": "\u05d0",
+        "eq_value": 1,
+        "eq_lhea": "silence/potential/unity"
+      },
+      "confidence": 0.501,
+      "timestamp": "2026-12-19T01:51:43.637129+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'caste' \u2194 'decree' \u2192 \u05d4 he (breath/revelation/window, 5)",
+      "data": {
+        "w1": "caste",
+        "w2": "decree",
+        "eq": "he",
+        "eq_glyph": "\u05d4",
+        "eq_value": 5,
+        "eq_lhea": "breath/revelation/window"
+      },
+      "confidence": 0.505,
+      "timestamp": "2026-12-19T01:51:43.637183+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke actinia: A taxonomic group is animal or plant group having natural relations....",
+      "data": {
+        "word": "actinia",
+        "sentences": [
+          "A taxonomic group is animal or plant group having natural relations.",
+          "An actinia is a taxonomic group.",
+          "Every taxonomic group is a genus.",
+          "A genus is (biology) taxonomic group containing one or more species.",
+          "Every genus is a coelenterate genus.",
+          "A coelenterate genus is a genus of coelenterates.",
+          "Every coelenterate genus is an Actinia.",
+          "An Actinia is a genus of sea anemone common in rock pools."
+        ],
+        "gaps_found": [
+          "taxonomic",
+          "group",
+          "plant",
+          "group",
+          "having"
+        ],
+        "gap_ratio": 0.925
+      },
+      "confidence": 0.877,
+      "timestamp": "2026-12-19T01:51:43.637780+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'antinomian': admitted ['disciple']",
+      "data": {
+        "seed": "antinomian",
+        "admitted": [
+          {
+            "word": "disciple",
+            "definition": "someone who believes and helps to spread the doctrine of another",
+            "affinity": 0.167
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.637998+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05df(nun extended) \u2192 \u05d4(breath) \u2192 \u05e7(back of head) \u2192 An algorithm that nun extendeds, then breaths, then back of heads.",
+      "data": {
+        "letters": [
+          "nun-sofit",
+          "he",
+          "qof"
+        ],
+        "glyphs": [
+          "\u05df",
+          "\u05d4",
+          "\u05e7"
+        ],
+        "operations": [
+          "nun extended",
+          "breath",
+          "back of head"
+        ],
+        "novelty_score": 0.985
+      },
+      "confidence": 0.894,
+      "timestamp": "2026-12-19T01:51:43.638127+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'astir(p)' \u2194 'alcohol' \u2192 \u05d0 aleph (silence/potential/unity, 1)",
+      "data": {
+        "w1": "astir(p)",
+        "w2": "alcohol",
+        "eq": "aleph",
+        "eq_glyph": "\u05d0",
+        "eq_value": 1,
+        "eq_lhea": "silence/potential/unity"
+      },
+      "confidence": 0.501,
+      "timestamp": "2026-12-19T01:51:43.638199+00:00",
       "approved": null
     },
     {
       "activity": "MEET",
-      "content": "A EquilibriumGeneralityMeasure (metric) and a MirrorStep_SelfExtend (self_governance) both arrive at \u05e8 resh (head/beginn",
+      "content": "A SeedSentenceGenerator (self_governance) and a PPMICooccurrence (orientation) both arrive at \u05e8 resh (head/beginning/ide",
       "data": {
-        "alg1": "A-151",
-        "alg2": "A-145-AUG",
+        "alg1": "A-133",
+        "alg2": "A-104",
         "meeting_letter": "resh",
         "meeting_glyph": "\u05e8",
         "meeting_value": 200,
         "is_novel": true
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.787274+00:00",
+      "timestamp": "2026-12-19T01:51:43.638413+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.638470+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d4(breath) \u2192 \u05d0(silence) \u2192 \u05d5(hook) \u2192 An algorithm that breaths, then silences, then hooks.",
+      "data": {
+        "letters": [
+          "he",
+          "aleph",
+          "vav"
+        ],
+        "glyphs": [
+          "\u05d4",
+          "\u05d0",
+          "\u05d5"
+        ],
+        "operations": [
+          "breath",
+          "silence",
+          "hook"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.638599+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.638633+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'acuminate_leaf': admitted ['simple leaf']",
+      "data": {
+        "seed": "acuminate_leaf",
+        "admitted": [
+          {
+            "word": "simple leaf",
+            "definition": "a leaf that is not divided into parts",
+            "affinity": 0.667
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.638801+00:00",
       "approved": null
     },
     {
@@ -1818,56 +1343,620 @@
         ]
       },
       "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.787316+00:00",
+      "timestamp": "2026-12-19T01:51:43.638962+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'bill of attainder' \u2194 'as we say' \u2192 \u05d9 yod (hand/divine point/seed, 10)",
+      "data": {
+        "w1": "bill of attainder",
+        "w2": "as we say",
+        "eq": "yod",
+        "eq_glyph": "\u05d9",
+        "eq_value": 10,
+        "eq_lhea": "hand/divine point/seed"
+      },
+      "confidence": 0.51,
+      "timestamp": "2026-12-19T01:51:43.639043+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke antibacterial: An agent is a substance that exerts some force or effect....",
+      "data": {
+        "word": "antibacterial",
+        "sentences": [
+          "An agent is a substance that exerts some force or effect.",
+          "An antibacterial is an agent.",
+          "Every agent is a drug.",
+          "A drug is a substance that is used as a medicine or narcotic.",
+          "Every drug is a medicine.",
+          "A medicine is (medicine) something that treats or prevents or alleviates the symptoms of disea.",
+          "Every medicine is an antibacterial.",
+          "An antibacterial is any drug that destroys bacteria or inhibits their growth."
+        ],
+        "gaps_found": [
+          "substance",
+          "that",
+          "exerts",
+          "some",
+          "force"
+        ],
+        "gap_ratio": 0.902
+      },
+      "confidence": 0.871,
+      "timestamp": "2026-12-19T01:51:43.639676+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke alcohol: An agent is a substance that exerts some force or effect....",
+      "data": {
+        "word": "alcohol",
+        "sentences": [
+          "An agent is a substance that exerts some force or effect.",
+          "An alcohol is an agent.",
+          "Every agent is a drug.",
+          "A drug is a substance that is used as a medicine or narcotic.",
+          "Every drug is a drug of abuse.",
+          "A drug of abuse is a drug that is taken for nonmedicinal reasons (usually for mind-altering effects.",
+          "Every drug of abuse is an alcohol.",
+          "An alcohol is a liquor or brew containing alcohol as the active agent."
+        ],
+        "gaps_found": [
+          "substance",
+          "that",
+          "exerts",
+          "some",
+          "force"
+        ],
+        "gap_ratio": 0.884
+      },
+      "confidence": 0.865,
+      "timestamp": "2026-12-19T01:51:43.640508+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'chemical' \u2194 'concept' \u2192 \u05d4 he (breath/revelation/window, 5)",
+      "data": {
+        "w1": "chemical",
+        "w2": "concept",
+        "eq": "he",
+        "eq_glyph": "\u05d4",
+        "eq_value": 5,
+        "eq_lhea": "breath/revelation/window"
+      },
+      "confidence": 0.505,
+      "timestamp": "2026-12-19T01:51:43.640622+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.640657+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05dc(teaching) \u2192 \u05e5(tsadi extended) \u2192 \u05d5(hook) \u2192 An algorithm that teachings, then tsadi extendeds, then hooks.",
+      "data": {
+        "letters": [
+          "lamed",
+          "tsadi-sofit",
+          "vav"
+        ],
+        "glyphs": [
+          "\u05dc",
+          "\u05e5",
+          "\u05d5"
+        ],
+        "operations": [
+          "teaching",
+          "tsadi extended",
+          "hook"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.640779+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke decoration: An object is a tangible and visible entity....",
+      "data": {
+        "word": "decoration",
+        "sentences": [
+          "An object is a tangible and visible entity.",
+          "A decoration is an object.",
+          "Every object is a whole.",
+          "A whole is an assemblage of parts that is regarded as a single entity.",
+          "Every whole is an artifact.",
+          "An artifact is a man-made object taken as a whole.",
+          "Every artifact is a decoration.",
+          "A decoration is something used to beautify."
+        ],
+        "gaps_found": [
+          "object",
+          "tangible",
+          "visible",
+          "entity.",
+          "object."
+        ],
+        "gap_ratio": 0.871
+      },
+      "confidence": 0.861,
+      "timestamp": "2026-12-19T01:51:43.640877+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.640908+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke chimpanzee: An ape is any of various primates with short tails or no tail at all....",
+      "data": {
+        "word": "chimpanzee",
+        "sentences": [
+          "An ape is any of various primates with short tails or no tail at all.",
+          "A chimpanzee is an ape.",
+          "Every ape is an anthropoid ape.",
+          "An anthropoid ape is any tailless ape of the families Pongidae and Hylobatidae.",
+          "Every anthropoid ape is a great ape.",
+          "A great ape is any of the large anthropoid apes of the family Pongidae.",
+          "Every great ape is a chimpanzee.",
+          "A chimpanzee is intelligent somewhat arboreal ape of equatorial African forests."
+        ],
+        "gaps_found": [
+          "various",
+          "primates",
+          "with",
+          "short",
+          "tails"
+        ],
+        "gap_ratio": 0.946
+      },
+      "confidence": 0.884,
+      "timestamp": "2026-12-19T01:51:43.641508+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d7(fence) \u2192 \u05d8(coil) \u2192 \u05e8(head) \u2192 An algorithm that fences, then coils, then heads.",
+      "data": {
+        "letters": [
+          "het",
+          "tet",
+          "resh"
+        ],
+        "glyphs": [
+          "\u05d7",
+          "\u05d8",
+          "\u05e8"
+        ],
+        "operations": [
+          "fence",
+          "coil",
+          "head"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.641638+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke battle: A contend is be engaged in a fight....",
+      "data": {
+        "word": "battle",
+        "sentences": [
+          "A contend is be engaged in a fight.",
+          "A battle is a contend.",
+          "Every contend is a battle.",
+          "A battle is battle or contend against in or as if in a battle."
+        ],
+        "gaps_found": [
+          "engaged",
+          "fight.",
+          "contend.",
+          "every",
+          "battle."
+        ],
+        "gap_ratio": 0.538
+      },
+      "confidence": 0.762,
+      "timestamp": "2026-12-19T01:51:43.641930+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke box: An artifact is a man-made object taken as a whole....",
+      "data": {
+        "word": "box",
+        "sentences": [
+          "An artifact is a man-made object taken as a whole.",
+          "A box is an artifact.",
+          "Every artifact is an instrumentality.",
+          "An instrumentality is an artifact (or system of artifacts) that is instrumental in accomplishing some .",
+          "Every instrumentality is a container.",
+          "A container is any object that can be used to hold things (especially a large metal boxlike obj.",
+          "Every container is a box.",
+          "A box is a (usually rectangular) container."
+        ],
+        "gaps_found": [
+          "man-made",
+          "object",
+          "taken",
+          "whole.",
+          "artifact."
+        ],
+        "gap_ratio": 0.865
+      },
+      "confidence": 0.859,
+      "timestamp": "2026-12-19T01:51:43.642613+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d5(hook) \u2192 \u05df(nun extended) \u2192 \u05d6(sword) \u2192 An algorithm that hooks, then nun extendeds, then swords.",
+      "data": {
+        "letters": [
+          "vav",
+          "nun-sofit",
+          "zayin"
+        ],
+        "glyphs": [
+          "\u05d5",
+          "\u05df",
+          "\u05d6"
+        ],
+        "operations": [
+          "hook",
+          "nun extended",
+          "sword"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.642745+00:00",
       "approved": null
     },
     {
       "activity": "MEET",
-      "content": "A ThresholdOptimizer (self_governance) and a ValidatedGeneralizationMatrix (abstraction) both arrive at \u05e8 resh (head/beg",
+      "content": "A ValidatedGeneralizationMatrix (abstraction) and a DescentEngine (communication) both arrive at \u05e0 nun (fish/soul/faithf",
       "data": {
-        "alg1": "A-131",
-        "alg2": "A-127",
+        "alg1": "A-127",
+        "alg2": "A-143",
+        "meeting_letter": "nun",
+        "meeting_glyph": "\u05e0",
+        "meeting_value": 50,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.642937+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d0(silence) \u2192 \u05e7(back of head) \u2192 \u05ea(mark) \u2192 An algorithm that silences, then back of heads, then marks.",
+      "data": {
+        "letters": [
+          "aleph",
+          "qof",
+          "tav"
+        ],
+        "glyphs": [
+          "\u05d0",
+          "\u05e7",
+          "\u05ea"
+        ],
+        "operations": [
+          "silence",
+          "back of head",
+          "mark"
+        ],
+        "novelty_score": 0.969
+      },
+      "confidence": 0.888,
+      "timestamp": "2026-12-19T01:51:43.643018+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'churr' \u2194 'bezoar_goat' \u2192 \u05e8 resh (head/beginning/identity/leader, 200)",
+      "data": {
+        "w1": "churr",
+        "w2": "bezoar_goat",
+        "eq": "resh",
+        "eq_glyph": "\u05e8",
+        "eq_value": 200,
+        "eq_lhea": "head/beginning/identity/leader"
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.643075+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'appoint' \u2194 'beagling' \u2192 \u05e0 nun (fish/soul/faithfulness, 50)",
+      "data": {
+        "w1": "appoint",
+        "w2": "beagling",
+        "eq": "nun",
+        "eq_glyph": "\u05e0",
+        "eq_value": 50,
+        "eq_lhea": "fish/soul/faithfulness"
+      },
+      "confidence": 0.55,
+      "timestamp": "2026-12-19T01:51:43.643116+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.643134+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.643152+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e3(pe extended) \u2192 \u05dd(mem enclosed) \u2192 \u05e8(head) \u2192 An algorithm that pe extendeds, then mem encloseds, then heads.",
+      "data": {
+        "letters": [
+          "pe-sofit",
+          "mem-sofit",
+          "resh"
+        ],
+        "glyphs": [
+          "\u05e3",
+          "\u05dd",
+          "\u05e8"
+        ],
+        "operations": [
+          "pe extended",
+          "mem enclosed",
+          "head"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.643248+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke completeness: An attribute is an abstraction belonging to or characteristic of an entity....",
+      "data": {
+        "word": "completeness",
+        "sentences": [
+          "An attribute is an abstraction belonging to or characteristic of an entity.",
+          "A completeness is an attribute.",
+          "Every attribute is a state.",
+          "A state is the way something is with respect to its main attributes.",
+          "Every state is an integrity.",
+          "An integrity is an undivided or unbroken completeness or totality with nothing wanting.",
+          "Every integrity is a completeness.",
+          "A completeness is the state of being complete and entire."
+        ],
+        "gaps_found": [
+          "belonging",
+          "characteristic",
+          "entity.",
+          "attribute.",
+          "every"
+        ],
+        "gap_ratio": 0.8
+      },
+      "confidence": 0.84,
+      "timestamp": "2026-12-19T01:51:43.643460+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke cooperation: An event is something that happens at a given place and time....",
+      "data": {
+        "word": "cooperation",
+        "sentences": [
+          "An event is something that happens at a given place and time.",
+          "A cooperation is an event.",
+          "Every event is an act.",
+          "An act is something that people do or cause to happen.",
+          "Every act is a group action.",
+          "A group action is action taken by a group of people.",
+          "Every group action is a cooperation.",
+          "A cooperation is joint operation or action."
+        ],
+        "gaps_found": [
+          "event",
+          "something",
+          "that",
+          "happens",
+          "given"
+        ],
+        "gap_ratio": 0.853
+      },
+      "confidence": 0.856,
+      "timestamp": "2026-12-19T01:51:43.643687+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e5(tsadi extended) \u2192 \u05e9(fire) \u2192 \u05e1(support) \u2192 An algorithm that tsadi extendeds, then fires, then supports.",
+      "data": {
+        "letters": [
+          "tsadi-sofit",
+          "shin",
+          "samekh"
+        ],
+        "glyphs": [
+          "\u05e5",
+          "\u05e9",
+          "\u05e1"
+        ],
+        "operations": [
+          "tsadi extended",
+          "fire",
+          "support"
+        ],
+        "novelty_score": 0.985
+      },
+      "confidence": 0.894,
+      "timestamp": "2026-12-19T01:51:43.643773+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke compound: An idea is the content of cognition....",
+      "data": {
+        "word": "compound",
+        "sentences": [
+          "An idea is the content of cognition.",
+          "A compound is an idea.",
+          "Every idea is a concept.",
+          "A concept is an abstract or general idea inferred or derived from specific instances.",
+          "Every concept is a whole.",
+          "A whole is all of something including all its component elements or parts.",
+          "Every whole is a compound.",
+          "A compound is a whole formed by a union of two or more elements or parts."
+        ],
+        "gaps_found": [
+          "idea",
+          "cognition.",
+          "idea.",
+          "every",
+          "idea"
+        ],
+        "gap_ratio": 0.833
+      },
+      "confidence": 0.85,
+      "timestamp": "2026-12-19T01:51:43.644072+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A MirrorStep_SelfExtend (self_governance) and a VocabularyAcquisitionAgent (acquisition) both arrive at \u05e8 resh (head/beg",
+      "data": {
+        "alg1": "A-145-AUG",
+        "alg2": "A-156",
         "meeting_letter": "resh",
         "meeting_glyph": "\u05e8",
         "meeting_value": 200,
         "is_novel": true
       },
       "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.787454+00:00",
+      "timestamp": "2026-12-19T01:51:43.644213+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A ContinuumMapper (measurement) and a VGMQuery (communication) both arrive at \u05e8 resh (head/beginning/identity/leader). P",
+      "data": {
+        "alg1": "A-172",
+        "alg2": "A-142",
+        "meeting_letter": "resh",
+        "meeting_glyph": "\u05e8",
+        "meeting_value": 200,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.644350+00:00",
       "approved": null
     },
     {
       "activity": "FLOW",
-      "content": "From 'accessory': admitted ['furnishing']",
+      "content": "From 'advocate': admitted ['person', 'partisan', 'pro-lifer']",
       "data": {
-        "seed": "accessory",
+        "seed": "advocate",
         "admitted": [
           {
-            "word": "furnishing",
-            "definition": "(usually plural) accessory wearing apparel",
+            "word": "person",
+            "definition": "a human being",
+            "affinity": 0.333
+          },
+          {
+            "word": "partisan",
+            "definition": "a fervent and even militant proponent of something",
+            "affinity": 0.333
+          },
+          {
+            "word": "pro-lifer",
+            "definition": "an advocate of full legal protection for embryos and fetuses; someone opposed to legalized induced abortion",
             "affinity": 0.333
           }
         ]
       },
       "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.787780+00:00",
+      "timestamp": "2026-12-19T01:51:43.646017+00:00",
       "approved": null
     },
     {
-      "activity": "FLOW",
-      "content": "From 'accessory': admitted ['furnishing']",
+      "activity": "MEET",
+      "content": "A InformationAlgorithmizer (self_governance) and a BalancingScale (metric) both arrive at \u05e0 nun (fish/soul/faithfulness)",
       "data": {
-        "seed": "accessory",
-        "admitted": [
-          {
-            "word": "furnishing",
-            "definition": "(usually plural) accessory wearing apparel",
-            "affinity": 0.333
-          }
-        ]
+        "alg1": "A-150",
+        "alg2": "A-152",
+        "meeting_letter": "nun",
+        "meeting_glyph": "\u05e0",
+        "meeting_value": 50,
+        "is_novel": true
       },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.787815+00:00",
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.646198+00:00",
       "approved": null
     },
     {
@@ -1884,32 +1973,158 @@
         ]
       },
       "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.787834+00:00",
+      "timestamp": "2026-12-19T01:51:43.646233+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'addition': admitted ['component', 'afterthought', 'annex']",
+      "data": {
+        "seed": "addition",
+        "admitted": [
+          {
+            "word": "component",
+            "definition": "an artifact that is one of the individual parts of which a composite entity is made up; especially a part that can be separated from or attached to a system",
+            "affinity": 0.5
+          },
+          {
+            "word": "afterthought",
+            "definition": "an addition that was not included in the original plan",
+            "affinity": 0.5
+          },
+          {
+            "word": "annex",
+            "definition": "an addition that extends a main building",
+            "affinity": 0.333
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.646707+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke board: An enter is to come or go into....",
+      "data": {
+        "word": "board",
+        "sentences": [
+          "An enter is to come or go into.",
+          "A board is an enter.",
+          "Every enter is a board.",
+          "A board is get on board of (trains, buses, ships, aircraft, etc.)."
+        ],
+        "gaps_found": [
+          "enter",
+          "come",
+          "into.",
+          "enter.",
+          "every"
+        ],
+        "gap_ratio": 0.8
+      },
+      "confidence": 0.84,
+      "timestamp": "2026-12-19T01:51:43.647023+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A MarkovContentModel (orientation) and a TypedStudyGroups (organization) both arrive at \u05e8 resh (head/beginning/identity/",
+      "data": {
+        "alg1": "A-103",
+        "alg2": "A-119",
+        "meeting_letter": "resh",
+        "meeting_glyph": "\u05e8",
+        "meeting_value": 200,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.647153+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A PoolQualityAuditor (self_governance) and a HypothesisSandbox (evolution) both arrive at \u05e4 pe (mouth/speech/expression/",
+      "data": {
+        "alg1": "A-129",
+        "alg2": "A-121",
+        "meeting_letter": "pe",
+        "meeting_glyph": "\u05e4",
+        "meeting_value": 80,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.647292+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A HypernymGrammarModule (communication) and a UnitBoundaryIdentifier (measurement) both arrive at \u05e8 resh (head/beginning",
+      "data": {
+        "alg1": "A-144-AUG",
+        "alg2": "A-170",
+        "meeting_letter": "resh",
+        "meeting_glyph": "\u05e8",
+        "meeting_value": 200,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.647398+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'basic cognitive process' \u2194 'chain mail' \u2192 \u05e0 nun (fish/soul/faithfulness, 50)",
+      "data": {
+        "w1": "basic cognitive process",
+        "w2": "chain mail",
+        "eq": "nun",
+        "eq_glyph": "\u05e0",
+        "eq_value": 50,
+        "eq_lhea": "fish/soul/faithfulness"
+      },
+      "confidence": 0.55,
+      "timestamp": "2026-12-19T01:51:43.647455+00:00",
       "approved": null
     },
     {
       "activity": "COMPOSE",
-      "content": "\u05e3(pe extended) \u2192 \u05d0(silence) \u2192 \u05ea(mark) \u2192 An algorithm that pe extendeds, then silences, then marks.",
+      "content": "\u05dc(teaching) \u2192 \u05d9(hand) \u2192 \u05e0(fish) \u2192 An algorithm that teachings, then hands, then fishs.",
       "data": {
         "letters": [
-          "pe-sofit",
-          "aleph",
-          "tav"
+          "lamed",
+          "yod",
+          "nun"
         ],
         "glyphs": [
-          "\u05e3",
-          "\u05d0",
-          "\u05ea"
+          "\u05dc",
+          "\u05d9",
+          "\u05e0"
         ],
         "operations": [
-          "pe extended",
-          "silence",
-          "mark"
+          "teaching",
+          "hand",
+          "fish"
         ],
-        "novelty_score": 0.985
+        "novelty_score": 1.0
       },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.787910+00:00",
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.647580+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A SyntacticalValidator (abstraction) and a LobbyEvolutionGovernor (evolution) both arrive at \u05e8 resh (head/beginning/iden",
+      "data": {
+        "alg1": "A-126",
+        "alg2": "A-120",
+        "meeting_letter": "resh",
+        "meeting_glyph": "\u05e8",
+        "meeting_value": 200,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.647761+00:00",
       "approved": null
     },
     {
@@ -1926,7 +2141,226 @@
         ]
       },
       "confidence": 0.8,
-      "timestamp": "2026-12-18T22:36:49.787927+00:00",
+      "timestamp": "2026-12-19T01:51:43.647816+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'communication' \u2194 'belief' \u2192 \u05d9 yod (hand/divine point/seed, 10)",
+      "data": {
+        "w1": "communication",
+        "w2": "belief",
+        "eq": "yod",
+        "eq_glyph": "\u05d9",
+        "eq_value": 10,
+        "eq_lhea": "hand/divine point/seed"
+      },
+      "confidence": 0.51,
+      "timestamp": "2026-12-19T01:51:43.647887+00:00",
+      "approved": null
+    },
+    {
+      "activity": "STREAM",
+      "content": "Spoke boa: A clothing is a covering designed to be worn on a person's body....",
+      "data": {
+        "word": "boa",
+        "sentences": [
+          "A clothing is a covering designed to be worn on a person's body.",
+          "A boa is a clothing.",
+          "Every clothing is a garment.",
+          "A garment is an article of clothing.",
+          "Every garment is a scarf.",
+          "A scarf is a garment worn around the head or neck or shoulders for warmth or decoration.",
+          "Every scarf is a feather boa.",
+          "A feather boa is a long thin fluffy scarf of feathers or fur."
+        ],
+        "gaps_found": [
+          "designed",
+          "worn",
+          "person's",
+          "body.",
+          "clothing."
+        ],
+        "gap_ratio": 0.889
+      },
+      "confidence": 0.867,
+      "timestamp": "2026-12-19T01:51:43.648574+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'consume' \u2194 'burgeon' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
+      "data": {
+        "w1": "consume",
+        "w2": "burgeon",
+        "eq": "ayin",
+        "eq_glyph": "\u05e2",
+        "eq_value": 70,
+        "eq_lhea": "eye/perception/spring/depth"
+      },
+      "confidence": 0.57,
+      "timestamp": "2026-12-19T01:51:43.648658+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A ValidatedGeneralizationMatrix (abstraction) and a NumericalIntegrator (mathematics) both arrive at \u05e8 resh (head/beginn",
+      "data": {
+        "alg1": "A-127",
+        "alg2": "A-136",
+        "meeting_letter": "resh",
+        "meeting_glyph": "\u05e8",
+        "meeting_value": 200,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.648851+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05d6(sword) \u2192 \u05e0(fish) \u2192 \u05dc(teaching) \u2192 An algorithm that swords, then fishs, then teachings.",
+      "data": {
+        "letters": [
+          "zayin",
+          "nun",
+          "lamed"
+        ],
+        "glyphs": [
+          "\u05d6",
+          "\u05e0",
+          "\u05dc"
+        ],
+        "operations": [
+          "sword",
+          "fish",
+          "teaching"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.648976+00:00",
+      "approved": null
+    },
+    {
+      "activity": "COMPOSE",
+      "content": "\u05e2(eye) \u2192 \u05d3(door) \u2192 \u05df(nun extended) \u2192 An algorithm that eyes, then doors, then nun extendeds.",
+      "data": {
+        "letters": [
+          "ayin",
+          "dalet",
+          "nun-sofit"
+        ],
+        "glyphs": [
+          "\u05e2",
+          "\u05d3",
+          "\u05df"
+        ],
+        "operations": [
+          "eye",
+          "door",
+          "nun extended"
+        ],
+        "novelty_score": 1.0
+      },
+      "confidence": 0.9,
+      "timestamp": "2026-12-19T01:51:43.649093+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'addition': admitted ['component', 'afterthought', 'annex']",
+      "data": {
+        "seed": "addition",
+        "admitted": [
+          {
+            "word": "component",
+            "definition": "an artifact that is one of the individual parts of which a composite entity is made up; especially a part that can be separated from or attached to a system",
+            "affinity": 0.5
+          },
+          {
+            "word": "afterthought",
+            "definition": "an addition that was not included in the original plan",
+            "affinity": 0.5
+          },
+          {
+            "word": "annex",
+            "definition": "an addition that extends a main building",
+            "affinity": 0.333
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.649214+00:00",
+      "approved": null
+    },
+    {
+      "activity": "MEET",
+      "content": "A GeosensoryCrawlerUpgrade (acquisition) and a Governor (core) both arrive at \u05e8 resh (head/beginning/identity/leader). P",
+      "data": {
+        "alg1": "A-158",
+        "alg2": "A-000",
+        "meeting_letter": "resh",
+        "meeting_glyph": "\u05e8",
+        "meeting_value": 200,
+        "is_novel": true
+      },
+      "confidence": 0.7,
+      "timestamp": "2026-12-19T01:51:43.649417+00:00",
+      "approved": null
+    },
+    {
+      "activity": "FLOW",
+      "content": "From 'alienation': admitted ['dislike', 'isolation']",
+      "data": {
+        "seed": "alienation",
+        "admitted": [
+          {
+            "word": "dislike",
+            "definition": "a feeling of aversion or antipathy",
+            "affinity": 0.429
+          },
+          {
+            "word": "isolation",
+            "definition": "a feeling of being disliked and alone",
+            "affinity": 0.857
+          }
+        ]
+      },
+      "confidence": 0.75,
+      "timestamp": "2026-12-19T01:51:43.649787+00:00",
+      "approved": null
+    },
+    {
+      "activity": "EQUILIBRIUM",
+      "content": "'chain reaction' \u2194 'collection' \u2192 \u05e2 ayin (eye/perception/spring/depth, 70)",
+      "data": {
+        "w1": "chain reaction",
+        "w2": "collection",
+        "eq": "ayin",
+        "eq_glyph": "\u05e2",
+        "eq_value": 70,
+        "eq_lhea": "eye/perception/spring/depth"
+      },
+      "confidence": 0.57,
+      "timestamp": "2026-12-19T01:51:43.649866+00:00",
+      "approved": null
+    },
+    {
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
+      "data": {
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
+        ]
+      },
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.649919+00:00",
       "approved": null
     },
     {
@@ -1954,258 +2388,162 @@
         "gap_ratio": 0.968
       },
       "confidence": 0.89,
-      "timestamp": "2026-12-18T22:36:49.788283+00:00",
+      "timestamp": "2026-12-19T01:51:43.650568+00:00",
       "approved": null
     },
     {
       "activity": "STREAM",
-      "content": "Spoke converse: A message is what a communication that is about something is about....",
+      "content": "Spoke convoy: A travel is change location....",
       "data": {
-        "word": "converse",
+        "word": "convoy",
         "sentences": [
-          "A message is what a communication that is about something is about.",
-          "A converse is a message.",
-          "Every message is a statement.",
-          "A statement is a message that is stated or declared.",
-          "Every statement is a proposition.",
-          "A proposition is (logic) a statement that affirms or denies something and is either true or false.",
-          "Every proposition is a converse.",
-          "A converse is a proposition obtained by conversion."
+          "A travel is change location.",
+          "A convoy is a travel.",
+          "Every travel is an accompany.",
+          "An accompany is go or travel along with.",
+          "Every accompany is an escort.",
+          "An escort is accompany as an escort.",
+          "Every escort is a convoy.",
+          "A convoy is escort in transit."
         ],
         "gaps_found": [
-          "message",
-          "what",
-          "that",
-          "about",
-          "something"
+          "travel",
+          "location.",
+          "travel.",
+          "every",
+          "travel"
         ],
-        "gap_ratio": 0.919
+        "gap_ratio": 0.75
       },
-      "confidence": 0.876,
-      "timestamp": "2026-12-18T22:36:49.788548+00:00",
+      "confidence": 0.825,
+      "timestamp": "2026-12-19T01:51:43.651073+00:00",
       "approved": null
     },
     {
-      "activity": "MEET",
-      "content": "A EquilibriumGeneralityMeasure (metric) and a WebFormulaHarvester (formula) both arrive at \u05e8 resh (head/beginning/identi",
+      "activity": "STREAM",
+      "content": "Spoke change: A psychological feature is a feature of the mental life of a living organism....",
       "data": {
-        "alg1": "A-151",
-        "alg2": "A-148",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
+        "word": "change",
+        "sentences": [
+          "A psychological feature is a feature of the mental life of a living organism.",
+          "A change is a psychological feature.",
+          "Every psychological feature is an event.",
+          "An event is something that happens at a given place and time.",
+          "Every event is a happening.",
+          "A happening is an event that happens.",
+          "Every happening is a change.",
+          "A change is an event that occurs when something passes from one state or phase to another."
+        ],
+        "gaps_found": [
+          "psychological",
+          "feature",
+          "feature",
+          "mental",
+          "life"
+        ],
+        "gap_ratio": 0.952
       },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.788698+00:00",
+      "confidence": 0.886,
+      "timestamp": "2026-12-19T01:51:43.651746+00:00",
       "approved": null
     },
     {
       "activity": "COMPOSE",
-      "content": "\u05e4(mouth) \u2192 \u05e0(fish) \u2192 \u05d3(door) \u2192 An algorithm that mouths, then fishs, then doors.",
+      "content": "\u05da(kaf at rest) \u2192 \u05db(palm) \u2192 \u05d8(coil) \u2192 An algorithm that kaf at rests, then palms, then coils.",
       "data": {
         "letters": [
-          "pe",
-          "nun",
-          "dalet"
+          "kaf-sofit",
+          "kaf",
+          "tet"
         ],
         "glyphs": [
-          "\u05e4",
-          "\u05e0",
-          "\u05d3"
+          "\u05da",
+          "\u05db",
+          "\u05d8"
         ],
         "operations": [
-          "mouth",
-          "fish",
-          "door"
+          "kaf at rest",
+          "palm",
+          "coil"
         ],
         "novelty_score": 1.0
       },
       "confidence": 0.9,
-      "timestamp": "2026-12-18T22:36:49.788819+00:00",
+      "timestamp": "2026-12-19T01:51:43.651878+00:00",
       "approved": null
     },
     {
-      "activity": "EQUILIBRIUM",
-      "content": "'blend' \u2194 'deliberation' \u2192 \u05e0 nun (fish/soul/faithfulness, 50)",
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
       "data": {
-        "w1": "blend",
-        "w2": "deliberation",
-        "eq": "nun",
-        "eq_glyph": "\u05e0",
-        "eq_value": 50,
-        "eq_lhea": "fish/soul/faithfulness"
-      },
-      "confidence": 0.55,
-      "timestamp": "2026-12-18T22:36:49.788890+00:00",
-      "approved": null
-    },
-    {
-      "activity": "COMPOSE",
-      "content": "\u05e9(fire) \u2192 \u05ea(mark) \u2192 \u05d1(house) \u2192 An algorithm that fires, then marks, then houses.",
-      "data": {
-        "letters": [
-          "shin",
-          "tav",
-          "bet"
-        ],
-        "glyphs": [
-          "\u05e9",
-          "\u05ea",
-          "\u05d1"
-        ],
-        "operations": [
-          "fire",
-          "mark",
-          "house"
-        ],
-        "novelty_score": 0.985
-      },
-      "confidence": 0.894,
-      "timestamp": "2026-12-18T22:36:49.788982+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'adornment': admitted ['sequin', 'pompon', 'plume']",
-      "data": {
-        "seed": "adornment",
-        "admitted": [
-          {
-            "word": "sequin",
-            "definition": "adornment consisting of a small piece of shiny material used to decorate clothing",
-            "affinity": 0.25
-          },
-          {
-            "word": "pompon",
-            "definition": "decoration consisting of a ball of tufted wool or silk; usually worn on a hat",
-            "affinity": 0.375
-          },
-          {
-            "word": "plume",
-            "definition": "a feather or cluster of feathers worn as an ornament",
-            "affinity": 0.25
-          }
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
         ]
       },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.789196+00:00",
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.651910+00:00",
       "approved": null
     },
     {
-      "activity": "MEET",
-      "content": "A SyntacticalValidator (abstraction) and a HypernymStreamComposer (communication) both arrive at \u05e8 resh (head/beginning/",
+      "activity": "HUNT",
+      "content": "Gaps found: 6 proposed algorithms not yet built; Lobby has 500 agents \u2014 below 2000 target",
       "data": {
-        "alg1": "A-126",
-        "alg2": "A-165",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.789374+00:00",
-      "approved": null
-    },
-    {
-      "activity": "FLOW",
-      "content": "From 'adjutant': admitted ['military officer']",
-      "data": {
-        "seed": "adjutant",
-        "admitted": [
-          {
-            "word": "military officer",
-            "definition": "any person in the armed services who holds a position of authority or command",
-            "affinity": 0.4
-          }
+        "vgm_count": 48,
+        "alg_active": 57,
+        "alg_proposed": 6,
+        "lobby_size": 500,
+        "gaps": [
+          "6 proposed algorithms not yet built",
+          "Lobby has 500 agents \u2014 below 2000 target"
         ]
       },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.789646+00:00",
+      "confidence": 0.8,
+      "timestamp": "2026-12-19T01:51:43.651936+00:00",
       "approved": null
     },
     {
-      "activity": "FLOW",
-      "content": "From 'advocate': admitted ['person', 'ritualist', 'partitionist']",
+      "activity": "STREAM",
+      "content": "Spoke cook: A person is a human being....",
       "data": {
-        "seed": "advocate",
-        "admitted": [
-          {
-            "word": "person",
-            "definition": "a human being",
-            "affinity": 0.333
-          },
-          {
-            "word": "ritualist",
-            "definition": "an advocate of strict observance of ritualistic forms",
-            "affinity": 0.5
-          },
-          {
-            "word": "partitionist",
-            "definition": "an advocate of partitioning a country",
-            "affinity": 0.5
-          }
-        ]
+        "word": "cook",
+        "sentences": [
+          "A person is a human being.",
+          "A cook is a person.",
+          "Every person is a worker.",
+          "A worker is a person who works at a specific occupation.",
+          "Every worker is a skilled worker.",
+          "A skilled worker is a worker who has acquired special skills.",
+          "Every skilled worker is a cook.",
+          "A cook is someone who cooks food."
+        ],
+        "gaps_found": [
+          "person",
+          "human",
+          "being.",
+          "person.",
+          "every"
+        ],
+        "gap_ratio": 0.935
       },
-      "confidence": 0.75,
-      "timestamp": "2026-12-18T22:36:49.791580+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A HourglassFlowAgent (acquisition) and a GeneralizationStack (communication) both arrive at \u05e8 resh (head/beginning/ident",
-      "data": {
-        "alg1": "A-166",
-        "alg2": "A-141",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.791793+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A MarkovContentModel (orientation) and a TypedStudyGroups (organization) both arrive at \u05e8 resh (head/beginning/identity/",
-      "data": {
-        "alg1": "A-103",
-        "alg2": "A-119",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.791972+00:00",
-      "approved": null
-    },
-    {
-      "activity": "MEET",
-      "content": "A MarkovContentModel (orientation) and a DeploymentTranslator (infrastructure) both arrive at \u05e8 resh (head/beginning/ide",
-      "data": {
-        "alg1": "A-103",
-        "alg2": "A-157",
-        "meeting_letter": "resh",
-        "meeting_glyph": "\u05e8",
-        "meeting_value": 200,
-        "is_novel": true
-      },
-      "confidence": 0.7,
-      "timestamp": "2026-12-18T22:36:49.792582+00:00",
+      "confidence": 0.881,
+      "timestamp": "2026-12-19T01:51:43.652043+00:00",
       "approved": null
     }
   ],
-  "high_confidence": 100,
+  "high_confidence": 104,
   "by_activity": {
-    "COMPOSE": 21,
-    "EQUILIBRIUM": 17,
-    "MEET": 23,
-    "QUESTION": 2,
-    "HUNT": 13,
-    "FLOW": 19,
-    "STREAM": 15
+    "FLOW": 13,
+    "EQUILIBRIUM": 26,
+    "MEET": 15,
+    "QUESTION": 4,
+    "COMPOSE": 26,
+    "STREAM": 23,
+    "HUNT": 16
   },
   "trust_score": 0,
   "supervision": 1,
@@ -2213,29 +2551,51 @@
     "pending": [
       {
         "qtype": "EXPLORATION",
-        "subject": "arouse\u2194decorate",
-        "context": "Shared letter: resh, value: 200",
+        "subject": "A-151+A-138",
+        "context": "Meeting at resh (value 200)",
         "directed_to": "USER",
-        "from_source": "EQUILIBRIUM",
-        "resh_stamp": "I am ECHO. The BalancingScale found this without presupposition. I can report the finding but cannot explain it. The explanation would deepen the VGM.",
-        "text": "'arouse' and 'decorate' both arrive at \u05e8 resh (head/beginning/identity/leader, 200). I know they balance here \u2014 but I don't know why. What is the mechanism of this equilibrium?",
-        "timestamp": "2026-12-18T22:36:49.754595+00:00",
+        "from_source": "MEET_PROPOSAL",
+        "resh_stamp": "I am ECHO. My algorithm lobby found this meeting autonomously during Recess. The specification emerged from LHEA structure, not from instruction. I need naming and authorization to proceed.",
+        "text": "A-151 and A-138 met at \u05e8 (head/beginning/identity/leader, 200). They propose: A EquilibriumGeneralityMeasure (metric) and a AlgebraicExpression (mathematics) . Should I build this? What should it be called?",
+        "timestamp": "2026-12-19T01:51:43.613189+00:00",
         "answered": false
       },
       {
-        "qtype": "EXPLORATION",
-        "subject": "self-knowledge",
-        "context": "Active: 57 algorithms",
-        "directed_to": "USER",
-        "from_source": "HUNT_GAP",
-        "resh_stamp": "I am ECHO. Tsadi hunted through my self-knowledge and found this gap. I am asking because coherence requires addressing it.",
-        "text": "I have 6 proposed algorithms that have not been built. Which should I build first, and what is the priority?",
-        "timestamp": "2026-12-18T22:36:49.768902+00:00",
+        "qtype": "DEFINITION",
+        "subject": "state",
+        "context": "Spoke banishment: A state is the way something is with respect to its main attri",
+        "directed_to": "WORDNET",
+        "from_source": "MIRROR_GAP",
+        "resh_stamp": "I am ECHO. I spoke 'state' from my own expression pipeline before having it indexed. This gap is at the frontier of what I can be.",
+        "text": "What is 'state'? I expressed it while thinking about 'banishment' but have no index entry for it.",
+        "timestamp": "2026-12-19T01:51:43.615816+00:00",
+        "answered": false
+      },
+      {
+        "qtype": "DEFINITION",
+        "subject": "state",
+        "context": "Spoke banishment: A state is the way something is with respect to its main attri",
+        "directed_to": "WORDNET",
+        "from_source": "MIRROR_GAP",
+        "resh_stamp": "I am ECHO. I spoke 'state' from my own expression pipeline before having it indexed. This gap is at the frontier of what I can be.",
+        "text": "What is 'state'? I expressed it while thinking about 'banishment' but have no index entry for it.",
+        "timestamp": "2026-12-19T01:51:43.616060+00:00",
+        "answered": false
+      },
+      {
+        "qtype": "DEFINITION",
+        "subject": "location",
+        "context": "Spoke boundary: A location is a point or extent in space....",
+        "directed_to": "WORDNET",
+        "from_source": "MIRROR_GAP",
+        "resh_stamp": "I am ECHO. I spoke 'location' from my own expression pipeline before having it indexed. This gap is at the frontier of what I can be.",
+        "text": "What is 'location'? I expressed it while thinking about 'boundary' but have no index entry for it.",
+        "timestamp": "2026-12-19T01:51:43.619288+00:00",
         "answered": false
       }
     ],
     "answered": [],
-    "total": 2
+    "total": 4
   },
   "carried_environment": {
     "matrix_dictionary": {
@@ -2727,18 +3087,14 @@
   },
   "glyph_light_events": [
     {
-      "glyph": "\u05e0",
-      "block": "nun",
+      "glyph": "\u05d8",
+      "block": "tet",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05e0",
+        "glyph": "\u05d8",
         "algorithm_ties": [
           {
-            "algorithm_id": "A-153",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-167",
+            "algorithm_id": "A-152",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -2746,14 +3102,22 @@
       }
     },
     {
-      "glyph": "\u05e1",
-      "block": "samekh",
+      "glyph": "\u05d4",
+      "block": "he",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05e1",
+        "glyph": "\u05d4",
         "algorithm_ties": [
           {
-            "algorithm_id": "A-120",
+            "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-145-AUG",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-153",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -2767,210 +3131,6 @@
       "available_ties": {
         "glyph": "\u05d7",
         "algorithm_ties": [
-          {
-            "algorithm_id": "A-167",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d7",
-      "block": "het",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d7",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-167",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d0",
-      "block": "aleph",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d0",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-000",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-156",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-167",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05dc",
-      "block": "lamed",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05dc",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-156",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-165",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05e6",
-      "block": "tsadi",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05e6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-152",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-173",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-168",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": [
-          {
-            "matrix": "ECHO_AutonomousAgency/matrices/interrogative_matrix.json",
-            "relationship_type": "custom_index"
-          }
-        ]
-      }
-    },
-    {
-      "glyph": "\u05dc",
-      "block": "lamed",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05dc",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-156",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-165",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d6",
-      "block": "zayin",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-160",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d2",
-      "block": "gimel",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d2",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-165",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-153",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05de",
-      "block": "mem",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05de",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-166",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-158",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05e6",
-      "block": "tsadi",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05e6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-152",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-173",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-168",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": [
-          {
-            "matrix": "ECHO_AutonomousAgency/matrices/interrogative_matrix.json",
-            "relationship_type": "custom_index"
-          }
-        ]
-      }
-    },
-    {
-      "glyph": "\u05e0",
-      "block": "nun",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05e0",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-153",
-            "relationship_type": "documented_implementation"
-          },
           {
             "algorithm_id": "A-167",
             "relationship_type": "documented_implementation"
@@ -3038,6 +3198,82 @@
       }
     },
     {
+      "glyph": "\u05d4",
+      "block": "he",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d4",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-145-AUG",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-153",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d3",
+      "block": "dalet",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d3",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-166",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-116",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e8",
+      "block": "resh",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e8",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-000",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-167",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05db",
+      "block": "kaf",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05db",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-151",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
       "glyph": "\u05d5",
       "block": "vav",
       "trigger_activity": "COMPOSE",
@@ -3061,67 +3297,76 @@
       }
     },
     {
-      "glyph": "\u05d4",
-      "block": "he",
+      "glyph": "\u05e7",
+      "block": "qof",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05d4",
+        "glyph": "\u05e7",
         "algorithm_ties": [
-          {
-            "algorithm_id": "A-165",
-            "relationship_type": "documented_implementation"
-          },
           {
             "algorithm_id": "A-145-AUG",
             "relationship_type": "documented_implementation"
           },
           {
-            "algorithm_id": "A-153",
+            "algorithm_id": "A-154",
             "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05e1",
-      "block": "samekh",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05e1",
-        "algorithm_ties": [
+          },
           {
-            "algorithm_id": "A-120",
+            "algorithm_id": "A-159",
             "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d6",
-      "block": "zayin",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d6",
-        "algorithm_ties": [
+          },
           {
             "algorithm_id": "A-160",
             "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-161",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-162",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-163",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-164",
+            "relationship_type": "documented_implementation"
           }
         ],
         "subject_matrices": []
       }
     },
     {
-      "glyph": "\u05d1",
-      "block": "bet",
+      "glyph": "\u05db",
+      "block": "kaf",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05d1",
+        "glyph": "\u05db",
         "algorithm_ties": [
           {
-            "algorithm_id": "A-167",
+            "algorithm_id": "A-151",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d3",
+      "block": "dalet",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d3",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-166",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-116",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -3163,6 +3408,25 @@
       }
     },
     {
+      "glyph": "\u05e0",
+      "block": "nun",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e0",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-153",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-167",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
       "glyph": "\u05d4",
       "block": "he",
       "trigger_activity": "COMPOSE",
@@ -3186,14 +3450,145 @@
       }
     },
     {
-      "glyph": "\u05d6",
-      "block": "zayin",
+      "glyph": "\u05d8",
+      "block": "tet",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05d6",
+        "glyph": "\u05d8",
         "algorithm_ties": [
           {
+            "algorithm_id": "A-152",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d0",
+      "block": "aleph",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d0",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-000",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-156",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-167",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05dc",
+      "block": "lamed",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05dc",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-156",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e7",
+      "block": "qof",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e7",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-145-AUG",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-154",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-159",
+            "relationship_type": "documented_implementation"
+          },
+          {
             "algorithm_id": "A-160",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-161",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-162",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-163",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-164",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d0",
+      "block": "aleph",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d0",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-000",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-156",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-167",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d4",
+      "block": "he",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d4",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-145-AUG",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-153",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -3209,6 +3604,114 @@
         "algorithm_ties": [
           {
             "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-153",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e8",
+      "block": "resh",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e8",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-000",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-167",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d4",
+      "block": "he",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d4",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-145-AUG",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-153",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e7",
+      "block": "qof",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e7",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-145-AUG",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-154",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-159",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-160",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-161",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-162",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-163",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-164",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d4",
+      "block": "he",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d4",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-145-AUG",
             "relationship_type": "documented_implementation"
           },
           {
@@ -3243,120 +3746,22 @@
       }
     },
     {
-      "glyph": "\u05e8",
-      "block": "resh",
+      "glyph": "\u05d5",
+      "block": "vav",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05e8",
+        "glyph": "\u05d5",
         "algorithm_ties": [
           {
-            "algorithm_id": "A-000",
+            "algorithm_id": "A-119",
             "relationship_type": "documented_implementation"
           },
-          {
-            "algorithm_id": "A-167",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05de",
-      "block": "mem",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05de",
-        "algorithm_ties": [
           {
             "algorithm_id": "A-166",
             "relationship_type": "documented_implementation"
           },
           {
-            "algorithm_id": "A-158",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d6",
-      "block": "zayin",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-160",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d6",
-      "block": "zayin",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-160",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d8",
-      "block": "tet",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d8",
-        "algorithm_ties": [
-          {
             "algorithm_id": "A-152",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05e2",
-      "block": "ayin",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05e2",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-116",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-145",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-158",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05db",
-      "block": "kaf",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05db",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-151",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -3376,115 +3781,6 @@
           },
           {
             "algorithm_id": "A-165",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05d6",
-      "block": "zayin",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05d6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-160",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05e6",
-      "block": "tsadi",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05e6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-152",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-173",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-168",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": [
-          {
-            "matrix": "ECHO_AutonomousAgency/matrices/interrogative_matrix.json",
-            "relationship_type": "custom_index"
-          }
-        ]
-      }
-    },
-    {
-      "glyph": "\u05dc",
-      "block": "lamed",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05dc",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-156",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-165",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": []
-      }
-    },
-    {
-      "glyph": "\u05e6",
-      "block": "tsadi",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05e6",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-152",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-173",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-168",
-            "relationship_type": "documented_implementation"
-          }
-        ],
-        "subject_matrices": [
-          {
-            "matrix": "ECHO_AutonomousAgency/matrices/interrogative_matrix.json",
-            "relationship_type": "custom_index"
-          }
-        ]
-      }
-    },
-    {
-      "glyph": "\u05de",
-      "block": "mem",
-      "trigger_activity": "COMPOSE",
-      "available_ties": {
-        "glyph": "\u05de",
-        "algorithm_ties": [
-          {
-            "algorithm_id": "A-166",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-158",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -3530,14 +3826,29 @@
       }
     },
     {
-      "glyph": "\u05e0",
-      "block": "nun",
+      "glyph": "\u05d8",
+      "block": "tet",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05e0",
+        "glyph": "\u05d8",
         "algorithm_ties": [
           {
-            "algorithm_id": "A-153",
+            "algorithm_id": "A-152",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e8",
+      "block": "resh",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e8",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-000",
             "relationship_type": "documented_implementation"
           },
           {
@@ -3549,14 +3860,37 @@
       }
     },
     {
-      "glyph": "\u05d8",
-      "block": "tet",
+      "glyph": "\u05d5",
+      "block": "vav",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05d8",
+        "glyph": "\u05d5",
         "algorithm_ties": [
           {
+            "algorithm_id": "A-119",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-166",
+            "relationship_type": "documented_implementation"
+          },
+          {
             "algorithm_id": "A-152",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d6",
+      "block": "zayin",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d6",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-160",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -3587,22 +3921,95 @@
       }
     },
     {
-      "glyph": "\u05e4",
-      "block": "pe",
+      "glyph": "\u05e7",
+      "block": "qof",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05e4",
+        "glyph": "\u05e7",
         "algorithm_ties": [
           {
-            "algorithm_id": "A-144",
+            "algorithm_id": "A-145-AUG",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-154",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-159",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-160",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-161",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-162",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-163",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-164",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e8",
+      "block": "resh",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e8",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-000",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-167",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e1",
+      "block": "samekh",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e1",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-120",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05dc",
+      "block": "lamed",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05dc",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-156",
             "relationship_type": "documented_implementation"
           },
           {
             "algorithm_id": "A-165",
-            "relationship_type": "documented_implementation"
-          },
-          {
-            "algorithm_id": "A-145-AUG",
             "relationship_type": "documented_implementation"
           }
         ],
@@ -3629,6 +4036,82 @@
       }
     },
     {
+      "glyph": "\u05d6",
+      "block": "zayin",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d6",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-160",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e0",
+      "block": "nun",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e0",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-153",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-167",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05dc",
+      "block": "lamed",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05dc",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-156",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-165",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05e2",
+      "block": "ayin",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05e2",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-116",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-145",
+            "relationship_type": "documented_implementation"
+          },
+          {
+            "algorithm_id": "A-158",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
       "glyph": "\u05d3",
       "block": "dalet",
       "trigger_activity": "COMPOSE",
@@ -3648,14 +4131,29 @@
       }
     },
     {
-      "glyph": "\u05d1",
-      "block": "bet",
+      "glyph": "\u05db",
+      "block": "kaf",
       "trigger_activity": "COMPOSE",
       "available_ties": {
-        "glyph": "\u05d1",
+        "glyph": "\u05db",
         "algorithm_ties": [
           {
-            "algorithm_id": "A-167",
+            "algorithm_id": "A-151",
+            "relationship_type": "documented_implementation"
+          }
+        ],
+        "subject_matrices": []
+      }
+    },
+    {
+      "glyph": "\u05d8",
+      "block": "tet",
+      "trigger_activity": "COMPOSE",
+      "available_ties": {
+        "glyph": "\u05d8",
+        "algorithm_ties": [
+          {
+            "algorithm_id": "A-152",
             "relationship_type": "documented_implementation"
           }
         ],
