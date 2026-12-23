@@ -1,0 +1,2141 @@
+{
+ "id": "huggingface:CompVis/myriad-physics",
+ "title": "CompVis/myriad-physics",
+ "url": "https://huggingface.co/datasets/CompVis/myriad-physics",
+ "doi": null,
+ "description": "\n\t\n\t\t\n\t\n\t\n\t\tMYRIAD-Physics\n\t\n\n\n\n\n\n\n\nMYRIAD-Physics extends Physics-IQ and Physion with motion annotations and object tracks for evaluating probabilistic future trajectory forecasting under physical interactions. It was presented in the paper Envisioning the Future, One Step at a Time.\n\n\t\n\t\t\n\t\n\t\n\t\tAbstract\n\t\n\nMYRIAD-Physics extends Physics-IQ and Physion with motion annotations and object tracks (following the same approach proposed in CompVis/owm-95) for evaluating probabilistic future… See the full description on the dataset page: https://huggingface.co/datasets/CompVis/myriad-physics.",
+ "found_by_keywords": [
+  "physics"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://huggingface.co/datasets/CompVis/myriad-physics",
+   "status": "unverified"
+  },
+  "version": {
+   "value": "082d223981b11edd7cd62a4cf63e25a6caa9b9df",
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-04-13T15:52:33.000Z",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc-by-nc-sa-4.0",
+   "normalized": "cc-by-nc",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (huggingface) for 'physics'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:d492595f6633bac5b058fbcda5cce73d8e66783a61c66c4e860bf8a4d4bc67eb",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-23T10:31:42+00:00",
+ "files": [
+  {
+   "name": ".gitattributes",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/.gitattributes",
+   "declared_size": 2504,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "README.md",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/README.md",
+   "declared_size": 2944,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/annotations.json",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/annotations.json",
+   "declared_size": 76625,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0001_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-and-block-fall_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0001_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-and-block-fall_tapnext.npz",
+   "declared_size": 6574,
+   "declared_checksum": "sha256:ae4b152da91e86f53ff6b1e5e1d29e10b41f3172149d543fab0dfc4a19d9b95d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0002_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-and-block-fall_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0002_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-and-block-fall_tapnext.npz",
+   "declared_size": 6602,
+   "declared_checksum": "sha256:96892783aea99f255608bcbff7931b3f97287374b69e97ce406844a9f6d31a10",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0003_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-and-block-fall_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0003_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-and-block-fall_tapnext.npz",
+   "declared_size": 6514,
+   "declared_checksum": "sha256:865d183d6b5a9815fcdaedcf3e5a907b9442d23bd4b70c5d02dab896add10972",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0007_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-hits-duck_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0007_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-hits-duck_tapnext.npz",
+   "declared_size": 6675,
+   "declared_checksum": "sha256:cd95ae1dab8fc91781b4e05563faf8b71cc7531fa7b1296036041bffac044fef",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0008_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-hits-duck_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0008_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-hits-duck_tapnext.npz",
+   "declared_size": 4177,
+   "declared_checksum": "sha256:c84da399a0663636b8e851920b721162d3f3c3fca146b0e1d17e6b172c356160",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0009_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-hits-duck_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0009_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-hits-duck_tapnext.npz",
+   "declared_size": 4305,
+   "declared_checksum": "sha256:55518cb19f2719a51d2e0ed748ea20bf79109befec5593cc022e448772bb2477",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0010_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-hits-nothing_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0010_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-hits-nothing_tapnext.npz",
+   "declared_size": 5389,
+   "declared_checksum": "sha256:511a6790777134c53019894b69fb917efa6a7f6aa512ba681a93bf9cb1e6d8b6",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0011_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-hits-nothing_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0011_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-hits-nothing_tapnext.npz",
+   "declared_size": 3835,
+   "declared_checksum": "sha256:89d1303a1f49720e74b531e899686946cd22cb4a8c2d8ae69158cfce2fde2efd",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0012_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-hits-nothing_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0012_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-hits-nothing_tapnext.npz",
+   "declared_size": 3938,
+   "declared_checksum": "sha256:d85cc8ed980010cffbe49d12e05e255b5b6e470e92b13a05a730bc6a0ca8872c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0013_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-in-basket_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0013_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-in-basket_tapnext.npz",
+   "declared_size": 6980,
+   "declared_checksum": "sha256:35ac596df2d3fe6099b25f0f629976e0bf7c059ecf1533d80e94a17b125901db",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0014_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-in-basket_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0014_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-in-basket_tapnext.npz",
+   "declared_size": 7140,
+   "declared_checksum": "sha256:2e773704b741e89fccb6f5c492a974fbd0ea9255dc8bc338a447d219095bc08b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0015_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-in-basket_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0015_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-in-basket_tapnext.npz",
+   "declared_size": 8487,
+   "declared_checksum": "sha256:51c9c6b12d9f48b5b818036563cb84743612dc8e7fcae87299776edbbcfea1bd",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0016_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-in-sand_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0016_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-in-sand_tapnext.npz",
+   "declared_size": 6365,
+   "declared_checksum": "sha256:70798d260c128dc8ef95d599af92574860753adfc9e64705fbc747735d7493e7",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0017_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-in-sand_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0017_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-in-sand_tapnext.npz",
+   "declared_size": 6702,
+   "declared_checksum": "sha256:40e808f80248c0bbd43eb6aa72d88b07f540b58aaa2116e974f5217feb895670",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0018_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-in-sand_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0018_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-in-sand_tapnext.npz",
+   "declared_size": 6903,
+   "declared_checksum": "sha256:b24bd739f00f78fbef89c80c87cecedea5576fedb6b1e541fc2def684071a265",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0019_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-ramp_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0019_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-ramp_tapnext.npz",
+   "declared_size": 6534,
+   "declared_checksum": "sha256:feeb77cebc5809f2d0086c9f84d59f364807844dff96fdd02063aa283583a3cc",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0020_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-ramp_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0020_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-ramp_tapnext.npz",
+   "declared_size": 7816,
+   "declared_checksum": "sha256:a55c66e0a21cd1aadcbd4727484c8f08f936c7e6bd37c589b7912b2095bb6e54",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0021_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-ramp_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0021_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-ramp_tapnext.npz",
+   "declared_size": 6556,
+   "declared_checksum": "sha256:1d5000204cfb0b04c785219d6832da58d0997b0710b0810abe17d2288cff34ba",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0022_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-rolls-off_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0022_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-rolls-off_tapnext.npz",
+   "declared_size": 5413,
+   "declared_checksum": "sha256:94487584fd5f0bf3b645655a099b29c0fb9eb8875a30b9c44c77060744b645f5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0023_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-rolls-off_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0023_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-rolls-off_tapnext.npz",
+   "declared_size": 3732,
+   "declared_checksum": "sha256:8411e7ec561a1e6f6e383682e08935fdffb2c5393efc87ab7f9aa4fedbb4d1b4",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0024_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-rolls-off_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0024_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-rolls-off_tapnext.npz",
+   "declared_size": 4204,
+   "declared_checksum": "sha256:440d185774f1d48ac2d10c072f93172dbd04c8e38db46e5c4df58f46a8e36bfc",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0025_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-rolls-on-glass_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0025_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-rolls-on-glass_tapnext.npz",
+   "declared_size": 8538,
+   "declared_checksum": "sha256:d37cf5afc5b7423ff82e4450a1d0d881d00d4d8edd479c1f363fa7e737fc65c3",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0026_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-rolls-on-glass_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0026_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-rolls-on-glass_tapnext.npz",
+   "declared_size": 6775,
+   "declared_checksum": "sha256:0b731aef1df14a4c33fb607d966628aec2478413c49940e4b233aafb0176011a",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0027_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-rolls-on-glass_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0027_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-rolls-on-glass_tapnext.npz",
+   "declared_size": 5590,
+   "declared_checksum": "sha256:2ab839d0d2a70bac8efdd0ebd82057ee2f7993af31d4c2205c16fc93a527dcc5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0028_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-train_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0028_conditioning-videos_16FPS_perspective-left_take-1_trimmed-ball-train_tapnext.npz",
+   "declared_size": 5421,
+   "declared_checksum": "sha256:444ea7ca57b4ca1104d9210ff401d635cc2333ccb3bb819b9d692fe3e22317ec",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0029_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-train_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0029_conditioning-videos_16FPS_perspective-center_take-1_trimmed-ball-train_tapnext.npz",
+   "declared_size": 7045,
+   "declared_checksum": "sha256:62b1fd7fe1ddf6612c2b82cae4ac5e09437d8badd49b1459ef2816d017fe3e52",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0030_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-train_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0030_conditioning-videos_16FPS_perspective-right_take-1_trimmed-ball-train_tapnext.npz",
+   "declared_size": 6887,
+   "declared_checksum": "sha256:83d8bcbc9388551f621d072fc8f5ca03ec867ae7d716dc2c5850dc4e0dc6f0e9",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0031_conditioning-videos_16FPS_perspective-left_take-1_trimmed-balls-collide_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0031_conditioning-videos_16FPS_perspective-left_take-1_trimmed-balls-collide_tapnext.npz",
+   "declared_size": 7720,
+   "declared_checksum": "sha256:ddcaa56349f2e58203cbcaa208ae861834e30bacfc74c3f921e61ec08b60f88f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0032_conditioning-videos_16FPS_perspective-center_take-1_trimmed-balls-collide_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0032_conditioning-videos_16FPS_perspective-center_take-1_trimmed-balls-collide_tapnext.npz",
+   "declared_size": 6039,
+   "declared_checksum": "sha256:a30df19dc79ea5702a8b7f22027d1b0687d994394833273c097a0a45f8f3c033",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0033_conditioning-videos_16FPS_perspective-right_take-1_trimmed-balls-collide_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0033_conditioning-videos_16FPS_perspective-right_take-1_trimmed-balls-collide_tapnext.npz",
+   "declared_size": 6887,
+   "declared_checksum": "sha256:ee63c40c501830ff1ffb34bd3b8e573a3e585446c9704a5a6a1e47d9d46e0fd6",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0034_conditioning-videos_16FPS_perspective-left_take-1_trimmed-block-domino_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0034_conditioning-videos_16FPS_perspective-left_take-1_trimmed-block-domino_tapnext.npz",
+   "declared_size": 10434,
+   "declared_checksum": "sha256:014ef018ff5d366f29050f3987eaaf850fa12463ee817874668f079fb0682047",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0035_conditioning-videos_16FPS_perspective-center_take-1_trimmed-block-domino_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0035_conditioning-videos_16FPS_perspective-center_take-1_trimmed-block-domino_tapnext.npz",
+   "declared_size": 11773,
+   "declared_checksum": "sha256:09a68d7b906313b05f810215ae90976af0732e1f38042ff4b9e54cf40a146ceb",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0036_conditioning-videos_16FPS_perspective-right_take-1_trimmed-block-domino_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0036_conditioning-videos_16FPS_perspective-right_take-1_trimmed-block-domino_tapnext.npz",
+   "declared_size": 11497,
+   "declared_checksum": "sha256:17b7068ca018b93cf331f341c8569a4d326daf830bdf8c64fb33d912fd2b7c2e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0037_conditioning-videos_16FPS_perspective-left_take-1_trimmed-blow-balloon_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0037_conditioning-videos_16FPS_perspective-left_take-1_trimmed-blow-balloon_tapnext.npz",
+   "declared_size": 6482,
+   "declared_checksum": "sha256:b4eeddff3c25c1af2bd3ba603d690f341079faa9c52819089e050b16d49677a0",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0038_conditioning-videos_16FPS_perspective-center_take-1_trimmed-blow-balloon_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0038_conditioning-videos_16FPS_perspective-center_take-1_trimmed-blow-balloon_tapnext.npz",
+   "declared_size": 6703,
+   "declared_checksum": "sha256:527041e6497af9135ff333de5be7b09934acd32187c84f4ae6554084365843f0",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0039_conditioning-videos_16FPS_perspective-right_take-1_trimmed-blow-balloon_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0039_conditioning-videos_16FPS_perspective-right_take-1_trimmed-blow-balloon_tapnext.npz",
+   "declared_size": 6471,
+   "declared_checksum": "sha256:ea9b479dc1366f29d61d90d10cfe08cdb2de5150f4d051392e46c54f51b18de4",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0040_conditioning-videos_16FPS_perspective-left_take-1_trimmed-cut-orange_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0040_conditioning-videos_16FPS_perspective-left_take-1_trimmed-cut-orange_tapnext.npz",
+   "declared_size": 7525,
+   "declared_checksum": "sha256:579d266dda9dc3c4f9b6147c412b0eaad2205ef4140b6b6252478c7a33044bd0",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0041_conditioning-videos_16FPS_perspective-center_take-1_trimmed-cut-orange_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0041_conditioning-videos_16FPS_perspective-center_take-1_trimmed-cut-orange_tapnext.npz",
+   "declared_size": 7973,
+   "declared_checksum": "sha256:d831431132ddf3240b61c244043529bb772db25a49f62e6e7cc27a371929b132",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0042_conditioning-videos_16FPS_perspective-right_take-1_trimmed-cut-orange_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0042_conditioning-videos_16FPS_perspective-right_take-1_trimmed-cut-orange_tapnext.npz",
+   "declared_size": 7466,
+   "declared_checksum": "sha256:c77335189e14750a14ba1eab0ec5f9bdb4d211fe7d384f7c9e1ddcb92465d4a1",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0043_conditioning-videos_16FPS_perspective-left_take-1_trimmed-cut-paper_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0043_conditioning-videos_16FPS_perspective-left_take-1_trimmed-cut-paper_tapnext.npz",
+   "declared_size": 8846,
+   "declared_checksum": "sha256:f2a99aaac675fb5dfd424c14ae7dd1b441597453b95b7ddbf7c86c0d41641eea",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0044_conditioning-videos_16FPS_perspective-center_take-1_trimmed-cut-paper_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0044_conditioning-videos_16FPS_perspective-center_take-1_trimmed-cut-paper_tapnext.npz",
+   "declared_size": 9700,
+   "declared_checksum": "sha256:fa59c98a8ae9656c7a41ce886a055654fa06fdea6d02e8357a7f8ffd919f8a05",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0045_conditioning-videos_16FPS_perspective-right_take-1_trimmed-cut-paper_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0045_conditioning-videos_16FPS_perspective-right_take-1_trimmed-cut-paper_tapnext.npz",
+   "declared_size": 10278,
+   "declared_checksum": "sha256:79b1dcf3c68ce85882c8c1375e8d2a143f4e13dfde743aebf7f74dd5e94f3361",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0049_conditioning-videos_16FPS_perspective-left_take-1_trimmed-dominos-with-space_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0049_conditioning-videos_16FPS_perspective-left_take-1_trimmed-dominos-with-space_tapnext.npz",
+   "declared_size": 10208,
+   "declared_checksum": "sha256:416333f9f7c4593ddfe761d7564d0bf028f0ea25ab77d0996b1b331de8e0cc44",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0050_conditioning-videos_16FPS_perspective-center_take-1_trimmed-dominos-with-space_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0050_conditioning-videos_16FPS_perspective-center_take-1_trimmed-dominos-with-space_tapnext.npz",
+   "declared_size": 10095,
+   "declared_checksum": "sha256:bb47524270e7a5f52959c9fa6b0da60164335262066beeffeaab9753d719b3f4",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0051_conditioning-videos_16FPS_perspective-right_take-1_trimmed-dominos-with-space_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0051_conditioning-videos_16FPS_perspective-right_take-1_trimmed-dominos-with-space_tapnext.npz",
+   "declared_size": 10409,
+   "declared_checksum": "sha256:4f75c9ad6b9933e6a5b0fb34901c5167d374fa7a839530d062a0eef7ea2f15ff",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0052_conditioning-videos_16FPS_perspective-left_take-1_trimmed-double-cradle_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0052_conditioning-videos_16FPS_perspective-left_take-1_trimmed-double-cradle_tapnext.npz",
+   "declared_size": 7962,
+   "declared_checksum": "sha256:4afaef12efbbf5842f087137c99a1c8330599f5a61b60a6021c89f72acfec551",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0053_conditioning-videos_16FPS_perspective-center_take-1_trimmed-double-cradle_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0053_conditioning-videos_16FPS_perspective-center_take-1_trimmed-double-cradle_tapnext.npz",
+   "declared_size": 7136,
+   "declared_checksum": "sha256:4e5dc089c9bf0c0dce98adb31120f950efb52414ffa328b8e788533ee441ba1f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0054_conditioning-videos_16FPS_perspective-right_take-1_trimmed-double-cradle_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0054_conditioning-videos_16FPS_perspective-right_take-1_trimmed-double-cradle_tapnext.npz",
+   "declared_size": 7032,
+   "declared_checksum": "sha256:1ecd171ddac4801d2bf3b5b1c4ac2d8b9b0c652a5eec27d316b9adf2ae8cbfde",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0055_conditioning-videos_16FPS_perspective-left_take-1_trimmed-duck-and-dominos_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0055_conditioning-videos_16FPS_perspective-left_take-1_trimmed-duck-and-dominos_tapnext.npz",
+   "declared_size": 10614,
+   "declared_checksum": "sha256:2f2e44572025684b05148d4c0302be1156e4d47e5623b51d653232fa9fe4fbfb",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0056_conditioning-videos_16FPS_perspective-center_take-1_trimmed-duck-and-dominos_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0056_conditioning-videos_16FPS_perspective-center_take-1_trimmed-duck-and-dominos_tapnext.npz",
+   "declared_size": 11450,
+   "declared_checksum": "sha256:c24911d19a38209c13011211a1fafe59d3510644306c399f906fcff4eb2d81c5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0057_conditioning-videos_16FPS_perspective-right_take-1_trimmed-duck-and-dominos_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0057_conditioning-videos_16FPS_perspective-right_take-1_trimmed-duck-and-dominos_tapnext.npz",
+   "declared_size": 10348,
+   "declared_checksum": "sha256:4b66f97e7ec175b8c75380db91ccd36391998650ff5e93197e224add4e263d9e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0061_conditioning-videos_16FPS_perspective-left_take-1_trimmed-duck-static_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0061_conditioning-videos_16FPS_perspective-left_take-1_trimmed-duck-static_tapnext.npz",
+   "declared_size": 4560,
+   "declared_checksum": "sha256:91e5f9d80b25da38859b1fb7ffab821990aaea12b05de6277a927edb40033de5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0062_conditioning-videos_16FPS_perspective-center_take-1_trimmed-duck-static_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0062_conditioning-videos_16FPS_perspective-center_take-1_trimmed-duck-static_tapnext.npz",
+   "declared_size": 4549,
+   "declared_checksum": "sha256:02b06daf948a012e32ce37a4c110a02ea12e8fdcc663d220ae53a2c718282196",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0063_conditioning-videos_16FPS_perspective-right_take-1_trimmed-duck-static_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0063_conditioning-videos_16FPS_perspective-right_take-1_trimmed-duck-static_tapnext.npz",
+   "declared_size": 4359,
+   "declared_checksum": "sha256:03870054185d19acab998e7a0652ce125fabb4fce0feaee7ceb1151aa2f43226",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0103_conditioning-videos_16FPS_perspective-left_take-1_trimmed-marble-run-x_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0103_conditioning-videos_16FPS_perspective-left_take-1_trimmed-marble-run-x_tapnext.npz",
+   "declared_size": 4321,
+   "declared_checksum": "sha256:c818d5c97ae62d0fda811d3ba5c7b87516239852e385182e0a185623f56e51de",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0104_conditioning-videos_16FPS_perspective-center_take-1_trimmed-marble-run-x_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0104_conditioning-videos_16FPS_perspective-center_take-1_trimmed-marble-run-x_tapnext.npz",
+   "declared_size": 3947,
+   "declared_checksum": "sha256:5cfa3c80569469262eabd3c9286cfee334970f47453980cb512e5d10445c9e49",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0105_conditioning-videos_16FPS_perspective-right_take-1_trimmed-marble-run-x_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0105_conditioning-videos_16FPS_perspective-right_take-1_trimmed-marble-run-x_tapnext.npz",
+   "declared_size": 3888,
+   "declared_checksum": "sha256:88b57d98cd88d3fb826b21817328c87428757c34035b52942d609871ef6b6c42",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0106_conditioning-videos_16FPS_perspective-left_take-1_trimmed-marble-run-y_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0106_conditioning-videos_16FPS_perspective-left_take-1_trimmed-marble-run-y_tapnext.npz",
+   "declared_size": 4295,
+   "declared_checksum": "sha256:11a9705aa3a091536a215c9eb4a75ccc4c4b2b086d423bfb66159fc824b6a655",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0107_conditioning-videos_16FPS_perspective-center_take-1_trimmed-marble-run-y_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0107_conditioning-videos_16FPS_perspective-center_take-1_trimmed-marble-run-y_tapnext.npz",
+   "declared_size": 3707,
+   "declared_checksum": "sha256:a4d78a8dbc514400aad7744cd846f69ed8de5f84b1df2f3b19d8ff9c8b2e4ac3",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0108_conditioning-videos_16FPS_perspective-right_take-1_trimmed-marble-run-y_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0108_conditioning-videos_16FPS_perspective-right_take-1_trimmed-marble-run-y_tapnext.npz",
+   "declared_size": 4033,
+   "declared_checksum": "sha256:cc0441ab661b1c12075d0d6677754c3bb89bbd3792701c8c2a0ce0e2cf019c26",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0124_conditioning-videos_16FPS_perspective-left_take-1_trimmed-mug-breaks_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0124_conditioning-videos_16FPS_perspective-left_take-1_trimmed-mug-breaks_tapnext.npz",
+   "declared_size": 8049,
+   "declared_checksum": "sha256:c73b166d76932fb82a2f0be100a5ffce65951a97548031f2409363dd97cd62c3",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0125_conditioning-videos_16FPS_perspective-center_take-1_trimmed-mug-breaks_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0125_conditioning-videos_16FPS_perspective-center_take-1_trimmed-mug-breaks_tapnext.npz",
+   "declared_size": 7293,
+   "declared_checksum": "sha256:1a340b1d3448f434e7d4ac089842a70ed5160b64deff69805524f1f29a43204c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0126_conditioning-videos_16FPS_perspective-right_take-1_trimmed-mug-breaks_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0126_conditioning-videos_16FPS_perspective-right_take-1_trimmed-mug-breaks_tapnext.npz",
+   "declared_size": 7915,
+   "declared_checksum": "sha256:34af28a4ac5439eb9128424b18ab7ae76e4735f1a4e3e4ac54381bdecff11e08",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0145_conditioning-videos_16FPS_perspective-left_take-1_trimmed-roll-behind-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0145_conditioning-videos_16FPS_perspective-left_take-1_trimmed-roll-behind-box_tapnext.npz",
+   "declared_size": 4318,
+   "declared_checksum": "sha256:fe75f226e8c1bb7d16c75547c24088dcb224740146c6706f65469608e45d12be",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0146_conditioning-videos_16FPS_perspective-center_take-1_trimmed-roll-behind-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0146_conditioning-videos_16FPS_perspective-center_take-1_trimmed-roll-behind-box_tapnext.npz",
+   "declared_size": 3981,
+   "declared_checksum": "sha256:25c9d9f12b2c95397397b66b04322430b3a08bc1ab14030a961b485e5c7a5b27",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0147_conditioning-videos_16FPS_perspective-right_take-1_trimmed-roll-behind-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0147_conditioning-videos_16FPS_perspective-right_take-1_trimmed-roll-behind-box_tapnext.npz",
+   "declared_size": 3565,
+   "declared_checksum": "sha256:72d8d1799cdde33e732dcebd34a7f984da490b36519ae3633bd9484b9956f969",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0148_conditioning-videos_16FPS_perspective-left_take-1_trimmed-roll-front-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0148_conditioning-videos_16FPS_perspective-left_take-1_trimmed-roll-front-box_tapnext.npz",
+   "declared_size": 5364,
+   "declared_checksum": "sha256:62f5f8e076a7559716362be2cde11e785fa2f8f53f6ee2cdc2d78d989c763806",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0149_conditioning-videos_16FPS_perspective-center_take-1_trimmed-roll-front-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0149_conditioning-videos_16FPS_perspective-center_take-1_trimmed-roll-front-box_tapnext.npz",
+   "declared_size": 6836,
+   "declared_checksum": "sha256:47557291c9fdcccac2ed400ae699205257b508e1f54dde68e1d112166d263b64",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0150_conditioning-videos_16FPS_perspective-right_take-1_trimmed-roll-front-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0150_conditioning-videos_16FPS_perspective-right_take-1_trimmed-roll-front-box_tapnext.npz",
+   "declared_size": 5422,
+   "declared_checksum": "sha256:6c6442d8df7c1d423059380e4f513bb6e412e427c7052ad20a3860dbc129041d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0151_conditioning-videos_16FPS_perspective-left_take-1_trimmed-roll-in-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0151_conditioning-videos_16FPS_perspective-left_take-1_trimmed-roll-in-box_tapnext.npz",
+   "declared_size": 8354,
+   "declared_checksum": "sha256:918e8f99bc818022d338a3dafbff98f27e048d8d4ae7b156a06ea8d8b59d75f3",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0152_conditioning-videos_16FPS_perspective-center_take-1_trimmed-roll-in-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0152_conditioning-videos_16FPS_perspective-center_take-1_trimmed-roll-in-box_tapnext.npz",
+   "declared_size": 8062,
+   "declared_checksum": "sha256:b7221a8b0d748dabb7265a4e1b57a37147e0216475d3f817276af8f89bb3d72d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0153_conditioning-videos_16FPS_perspective-right_take-1_trimmed-roll-in-box_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0153_conditioning-videos_16FPS_perspective-right_take-1_trimmed-roll-in-box_tapnext.npz",
+   "declared_size": 6611,
+   "declared_checksum": "sha256:9c239231bb46f75520a868166fb98b61139e0183cf74fe62734d930d796afb5b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0160_conditioning-videos_16FPS_perspective-left_take-1_trimmed-single-cradle_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0160_conditioning-videos_16FPS_perspective-left_take-1_trimmed-single-cradle_tapnext.npz",
+   "declared_size": 7758,
+   "declared_checksum": "sha256:d3d05c7221e6ac411a3cfd199ccedbbb808a74b5f10f47ee6130c797efa1d450",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0161_conditioning-videos_16FPS_perspective-center_take-1_trimmed-single-cradle_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0161_conditioning-videos_16FPS_perspective-center_take-1_trimmed-single-cradle_tapnext.npz",
+   "declared_size": 7512,
+   "declared_checksum": "sha256:f8b2ab4e0496d6644f3a8548c112bbdcd66e3e209a4077e1bc259dcafb16a91c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0162_conditioning-videos_16FPS_perspective-right_take-1_trimmed-single-cradle_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0162_conditioning-videos_16FPS_perspective-right_take-1_trimmed-single-cradle_tapnext.npz",
+   "declared_size": 7267,
+   "declared_checksum": "sha256:a4757911d9d0f1d3ba1a4c8819a8f6c838a7f73d39f0a45e7fad18abb7d0b33b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0166_conditioning-videos_16FPS_perspective-left_take-1_trimmed-smiley-ball-rotates_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0166_conditioning-videos_16FPS_perspective-left_take-1_trimmed-smiley-ball-rotates_tapnext.npz",
+   "declared_size": 7634,
+   "declared_checksum": "sha256:abcb9b8830e5cab35875041ac931a7b41328d75eeb824fe5cd731d6fb4ce7aca",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0172_conditioning-videos_16FPS_perspective-left_take-1_trimmed-stable-blocks_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0172_conditioning-videos_16FPS_perspective-left_take-1_trimmed-stable-blocks_tapnext.npz",
+   "declared_size": 5237,
+   "declared_checksum": "sha256:00a75a67b451a46ad719cb85df98cdea6201ec4686973dd4b1b90a7a8f16451e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0173_conditioning-videos_16FPS_perspective-center_take-1_trimmed-stable-blocks_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0173_conditioning-videos_16FPS_perspective-center_take-1_trimmed-stable-blocks_tapnext.npz",
+   "declared_size": 7013,
+   "declared_checksum": "sha256:5a213670c4a18ec745321dd1a7115f731b40c618d337d3de73ae8e9e6ef49fe8",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0174_conditioning-videos_16FPS_perspective-right_take-1_trimmed-stable-blocks_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0174_conditioning-videos_16FPS_perspective-right_take-1_trimmed-stable-blocks_tapnext.npz",
+   "declared_size": 7377,
+   "declared_checksum": "sha256:90e9d901dd147ad0588cf4a64a4fcfcc993f7f8de9f4d47ec2d184a164040438",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0178_conditioning-videos_16FPS_perspective-left_take-1_trimmed-two-balls-pass_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0178_conditioning-videos_16FPS_perspective-left_take-1_trimmed-two-balls-pass_tapnext.npz",
+   "declared_size": 4725,
+   "declared_checksum": "sha256:ab3582bd61b4e8756125bb0740dd71ee3b7c9fec70b374f5edf7e4c40ef93938",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0179_conditioning-videos_16FPS_perspective-center_take-1_trimmed-two-balls-pass_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0179_conditioning-videos_16FPS_perspective-center_take-1_trimmed-two-balls-pass_tapnext.npz",
+   "declared_size": 6052,
+   "declared_checksum": "sha256:a1a4604580803390992faf73b08f48837b47dae1e06ae8d7ff1f5df266615ec4",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0180_conditioning-videos_16FPS_perspective-right_take-1_trimmed-two-balls-pass_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0180_conditioning-videos_16FPS_perspective-right_take-1_trimmed-two-balls-pass_tapnext.npz",
+   "declared_size": 5110,
+   "declared_checksum": "sha256:5f386a21b72d0c6ca607dd0481b1569cd661f7ae0ae8718198c920e4897744e6",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0181_conditioning-videos_16FPS_perspective-left_take-1_trimmed-unstable-block-stack_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0181_conditioning-videos_16FPS_perspective-left_take-1_trimmed-unstable-block-stack_tapnext.npz",
+   "declared_size": 6461,
+   "declared_checksum": "sha256:558d94cdca68491e56b1efb2913e67088534ce4f11096275dd5f1f54eacff1c9",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0182_conditioning-videos_16FPS_perspective-center_take-1_trimmed-unstable-block-stack_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0182_conditioning-videos_16FPS_perspective-center_take-1_trimmed-unstable-block-stack_tapnext.npz",
+   "declared_size": 7967,
+   "declared_checksum": "sha256:17e9ee428a07819142065126c0920cc8154fd6eb5dc6cc3112a44ee4c2b1b5f1",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0183_conditioning-videos_16FPS_perspective-right_take-1_trimmed-unstable-block-stack_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0183_conditioning-videos_16FPS_perspective-right_take-1_trimmed-unstable-block-stack_tapnext.npz",
+   "declared_size": 8067,
+   "declared_checksum": "sha256:28a0361c1912ecf81f08fc55ffd1780b5abf47388cb1dcb9db9b1c70a6206abd",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0187_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-on-ceramic_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0187_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-on-ceramic_tapnext.npz",
+   "declared_size": 6442,
+   "declared_checksum": "sha256:7262ce2fbb553aacfa24783c13d8e124f832000296a6a21c86a5ae2f66f9673e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0188_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-on-ceramic_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0188_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-on-ceramic_tapnext.npz",
+   "declared_size": 6515,
+   "declared_checksum": "sha256:b5271f09366e47b6a3bb188020e52bd6142f604835ca3dfe918e4ae813a8bf73",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0189_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-on-ceramic_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0189_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-on-ceramic_tapnext.npz",
+   "declared_size": 6211,
+   "declared_checksum": "sha256:e87eceb45fa3fc38bf5931928dd120498e2ef151918f25426bacf67acc17e12b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0190_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-on-paper_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0190_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-on-paper_tapnext.npz",
+   "declared_size": 6866,
+   "declared_checksum": "sha256:ba4a9958dcf9f9a09305b83ce133b8719cf6adc0a1a8458f47a685d96dd9b0d4",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0191_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-on-paper_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0191_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-on-paper_tapnext.npz",
+   "declared_size": 6991,
+   "declared_checksum": "sha256:fed8fc75c0dab36dec0690567679a7c25edb61067acc4fa3ca97acefd902783b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0192_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-on-paper_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0192_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-on-paper_tapnext.npz",
+   "declared_size": 6056,
+   "declared_checksum": "sha256:ffde10868bf4ea077dc98257ad73d0caf95238b80a97ba42e758a9f5a97554d6",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0193_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-on-pillow_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0193_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-on-pillow_tapnext.npz",
+   "declared_size": 9318,
+   "declared_checksum": "sha256:2d8d89b5cb0b04ab8dfd1c3842ba5b8a747766ad3627754f01d66ed414747b4a",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0194_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-on-pillow_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0194_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-on-pillow_tapnext.npz",
+   "declared_size": 9428,
+   "declared_checksum": "sha256:50a95710fc77d0e81abe1925c200dc6ce68c1b7e953a6a2e0d834d593da1aa13",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0195_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-on-pillow_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0195_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-on-pillow_tapnext.npz",
+   "declared_size": 8668,
+   "declared_checksum": "sha256:deb9a801c81bd4e8dd4edc84cc484716d43bc58221afb9e208b494a40e29d46f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0196_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-protects-duck_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0196_conditioning-videos_16FPS_perspective-left_take-1_trimmed-weight-protects-duck_tapnext.npz",
+   "declared_size": 5243,
+   "declared_checksum": "sha256:8395828f36d5e31051c2a449667dc2ef87aff264c3da2e5430a67284c2f03ea2",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0197_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-protects-duck_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0197_conditioning-videos_16FPS_perspective-center_take-1_trimmed-weight-protects-duck_tapnext.npz",
+   "declared_size": 7909,
+   "declared_checksum": "sha256:0fd93284ec4039d9ece7b94a69a012c17f96232c0e2336437ddee9a035e259a3",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physics-iq/tapnext/0198_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-protects-duck_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physics-iq/tapnext/0198_conditioning-videos_16FPS_perspective-right_take-1_trimmed-weight-protects-duck_tapnext.npz",
+   "declared_size": 4635,
+   "declared_checksum": "sha256:bb89362cec55f7f1d86d1a509b756bd425e6a416b37abca683554407bd21dd34",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/annotations.json",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/annotations.json",
+   "declared_size": 95327,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-bowl-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-bowl-redyellow_0001_img_tapnext.npz",
+   "declared_size": 7774,
+   "declared_checksum": "sha256:93b9c1a222371f6d34e9d98b132481588fca482b296a84951b53b1ae185bf2e5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-bowl-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-bowl-redyellow_0008_img_tapnext.npz",
+   "declared_size": 8409,
+   "declared_checksum": "sha256:c93f0905633ec3e625d07f8b51271b53280dc90381cd918aa57b5cda41814d79",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-bowl-redyellow_0014_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-bowl-redyellow_0014_img_tapnext.npz",
+   "declared_size": 9325,
+   "declared_checksum": "sha256:8b26445305a8336a9ee25467fb2fce7f5b10af0bd6ea1fb1238999ef6d4c1f36",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-box-redyellow_0024_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-box-redyellow_0024_img_tapnext.npz",
+   "declared_size": 9049,
+   "declared_checksum": "sha256:20455cd990c581ed52468ebe7b1a94136b59ebcc04937aaee6a17615a10eb65c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-cone-plate-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-cone-plate-redyellow_0005_img_tapnext.npz",
+   "declared_size": 8656,
+   "declared_checksum": "sha256:6cbeef83c5ae80922a6d4baa10f90c5942bfbb555cced19c56f5d1a1648e5d69",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-cone-plate-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-cone-plate-redyellow_0007_img_tapnext.npz",
+   "declared_size": 7943,
+   "declared_checksum": "sha256:fa79b07566256c2224ce8b3ea0153a27f1263c077a8236f7b7a9f93e61e00ceb",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-cylinder-bowl-redyellow_0006_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-cylinder-bowl-redyellow_0006_img_tapnext.npz",
+   "declared_size": 8869,
+   "declared_checksum": "sha256:65472d93783676163959d8cca44a2b8b6faf1550c5192c117521e146379c0426",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-cylinder-bowl-redyellow_0011_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-cylinder-bowl-redyellow_0011_img_tapnext.npz",
+   "declared_size": 8052,
+   "declared_checksum": "sha256:7fc99f2c754c977389be65ab2440f9a07faadf1a1dbbfc21a2f100e8c519b452",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-multi-bowl-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-multi-bowl-redyellow_0000_img_tapnext.npz",
+   "declared_size": 8558,
+   "declared_checksum": "sha256:44d4fa2d221b275a6a3899b04f7c3cf3da941b96db53d1685ad538a9e98e7620",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-multi-bowl-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-multi-bowl-redyellow_0007_img_tapnext.npz",
+   "declared_size": 7789,
+   "declared_checksum": "sha256:e9b026e81182297ad1702d01b68631667adfcce99c574975f4be60533e2ae10a",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-multi-bowl-redyellow_0012_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-multi-bowl-redyellow_0012_img_tapnext.npz",
+   "declared_size": 8590,
+   "declared_checksum": "sha256:8e945558129239fbff4121a0c002860eead1ac7ee914e4357c8c3ecc8c3fbf08",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-multi-bowl-redyellow_0014_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-multi-bowl-redyellow_0014_img_tapnext.npz",
+   "declared_size": 6237,
+   "declared_checksum": "sha256:b83578869abce97a00d713efed7bcbfbd5abe0d69978127712348c9f394aeba3",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-multi-bowl-redyellow_0020_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-multi-bowl-redyellow_0020_img_tapnext.npz",
+   "declared_size": 8226,
+   "declared_checksum": "sha256:02d5727d9e0f9e2f1cd5a97324277affd9c7ef76cb78d65144bdd1464306948e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-multi-bowl-redyellow_0021_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-multi-bowl-redyellow_0021_img_tapnext.npz",
+   "declared_size": 9837,
+   "declared_checksum": "sha256:0106e7f68cbfd8f3a12a6cf28b96d1cbfb52082c7aa2cc0d45e04654132ac6f5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-torus-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-torus-redyellow_0008_img_tapnext.npz",
+   "declared_size": 7996,
+   "declared_checksum": "sha256:9647df7df9ec7a03939a64e4811815d48ed83f2af4a6dc96756c6619f6a72cec",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-torus-redyellow_0015_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-torus-redyellow_0015_img_tapnext.npz",
+   "declared_size": 8063,
+   "declared_checksum": "sha256:d5d152d60a5e8ab3765fc4451055d5fc29a8b0b9da40cc3abb6f05e102232af2",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-torus-redyellow_0020_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-torus-redyellow_0020_img_tapnext.npz",
+   "declared_size": 8900,
+   "declared_checksum": "sha256:10c3a5b61aab63862f1266816ccc6d171f15aa27633258960a8e418047c3c01c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-vase-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-vase-redyellow_0003_img_tapnext.npz",
+   "declared_size": 8070,
+   "declared_checksum": "sha256:ec7c1d9c28acb8eb4e71f6951e7e3bde0c11ed0a15ca9f27c9fad027fe160085",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-vase-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-vase-redyellow_0005_img_tapnext.npz",
+   "declared_size": 10039,
+   "declared_checksum": "sha256:939aa3bcf32799ae756fa441c7da487b564520c260326377abe68fa0e601b3b2",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot-containment-vase-redyellow_0022_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot-containment-vase-redyellow_0022_img_tapnext.npz",
+   "declared_size": 8996,
+   "declared_checksum": "sha256:0261ed9bbac98396e330baefa4857eaffd74ee58969d293dd063141baa9bc946",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_1mid_J025R45_boxroom-redyellow_0025_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_1mid_J025R45_boxroom-redyellow_0025_img_tapnext.npz",
+   "declared_size": 7325,
+   "declared_checksum": "sha256:d630b360f103a8e7fa49183aadb675e2fcb5028d4dcd29dca30541b31db05e8a",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0003_img_tapnext.npz",
+   "declared_size": 7509,
+   "declared_checksum": "sha256:56b5603edda627603ef9cd310e9c8686376e961e81993052bfb9a8740d6c765b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0009_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0009_img_tapnext.npz",
+   "declared_size": 5090,
+   "declared_checksum": "sha256:8fd3ab9c30d4241e05f7b613959616ff94a42be2edf5327d5a82550fd7fe6138",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0023_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0023_img_tapnext.npz",
+   "declared_size": 5621,
+   "declared_checksum": "sha256:72858928cba948b6cf3d825e82a2b747f55eb7846ca75d62400efb7bd7568368",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0028_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_1mid_J025R45_o1full_tdwroom-redyellow_0028_img_tapnext.npz",
+   "declared_size": 6425,
+   "declared_checksum": "sha256:83132d7343e5ab40659fdb8ec1b8a6d8b20eca0eacef4ce1ab7ed2adea3f3c05",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom-redyellow_0000_img_tapnext.npz",
+   "declared_size": 7298,
+   "declared_checksum": "sha256:6f4b89e8f10655c02298a930174b07956c53c0a64f3ecbc99287cb4c3b20712d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom-redyellow_0008_img_tapnext.npz",
+   "declared_size": 5262,
+   "declared_checksum": "sha256:7666bfb61b17c7c09454c2fb542d62a322a029e389094587e36bacb10b95e5a5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom-redyellow_0024_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom-redyellow_0024_img_tapnext.npz",
+   "declared_size": 5548,
+   "declared_checksum": "sha256:a7828995e804aa860f6b2e4862401924e897a106a7335a527d5b79db76d0551f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0008_img_tapnext.npz",
+   "declared_size": 6037,
+   "declared_checksum": "sha256:52d411bc924ea0f5b7fa46e8e374fd66f31f1fe13742b3c119c8ce9989a76b85",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0017_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0017_img_tapnext.npz",
+   "declared_size": 5199,
+   "declared_checksum": "sha256:8370994d3795e955da917b23ca7798adc9d26baf1dc9f7822dbd6522b6fb4b6b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0020_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0020_img_tapnext.npz",
+   "declared_size": 6550,
+   "declared_checksum": "sha256:7cf4dca56301c4e39104aa45399e767e9e9b0a1f925f6819652a4af6982ac49b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0026_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0026_img_tapnext.npz",
+   "declared_size": 6787,
+   "declared_checksum": "sha256:72058db7832269b8eef464648f5c059c8a61678d4707b326b2dfca07508ca41b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0029_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J020R15_d3chairs_o1plants_tdwroom_2-redyellow_0029_img_tapnext.npz",
+   "declared_size": 7958,
+   "declared_checksum": "sha256:72fa0186d425a4babdf41b314462b7725a5fa1a4c30ff0120c5a5c0188c5c7b2",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J025R30_tdwroom-redyellow_0016_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J025R30_tdwroom-redyellow_0016_img_tapnext.npz",
+   "declared_size": 7795,
+   "declared_checksum": "sha256:52c68d340a2e057666a642b10eb32f18902e3654eade6576035f2bac25c0b645",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J025R30_tdwroom-redyellow_0022_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J025R30_tdwroom-redyellow_0022_img_tapnext.npz",
+   "declared_size": 5163,
+   "declared_checksum": "sha256:6559f82dab8295e8d52a1812c18f4262c04459a6d5af8aefe23bab20ed7fc823",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_2mid_J025R30_tdwroom-redyellow_0027_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_2mid_J025R30_tdwroom-redyellow_0027_img_tapnext.npz",
+   "declared_size": 7630,
+   "declared_checksum": "sha256:7a72fa6fa11f4591cbd0c3731c01feecfd79b4867df148b0720be268d0878794",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_4mid_boxroom-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_4mid_boxroom-redyellow_0002_img_tapnext.npz",
+   "declared_size": 7880,
+   "declared_checksum": "sha256:0b858ccea2682b25d116ccb1aa01dd75c6d9cd64018991ac1b3dfa2b4d66a138",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_4mid_boxroom_2-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_4mid_boxroom_2-redyellow_0003_img_tapnext.npz",
+   "declared_size": 8111,
+   "declared_checksum": "sha256:76d70c1c21f2223b0f0f7c8264d98c87ad6cac742b9b9891ee79e87a3bbdf2ff",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_SJ020_d3chairs_o1plants_tdwroom-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_SJ020_d3chairs_o1plants_tdwroom-redyellow_0002_img_tapnext.npz",
+   "declared_size": 6450,
+   "declared_checksum": "sha256:3ab33f72394a332ecdbd8c1e5d6b23e89cd81be01fa96c418e8c979fd2700888",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_SJ020_d3chairs_o1plants_tdwroom-redyellow_0010_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_SJ020_d3chairs_o1plants_tdwroom-redyellow_0010_img_tapnext.npz",
+   "declared_size": 8292,
+   "declared_checksum": "sha256:79e72d9fb3ea73182be3474554cd785de8daa3f2beca03ef59615982844f35b1",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_dominoes_SJ020_d3chairs_o1plants_tdwroom-redyellow_0028_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_dominoes_SJ020_d3chairs_o1plants_tdwroom-redyellow_0028_img_tapnext.npz",
+   "declared_size": 5421,
+   "declared_checksum": "sha256:6b30f413166c499ed16da1ae079b922d9347375f193bfbb4717ee1935119cc20",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_assorted_targets_box-redyellow_0009_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_assorted_targets_box-redyellow_0009_img_tapnext.npz",
+   "declared_size": 5654,
+   "declared_checksum": "sha256:9f8d258cc0094944d6a1360d04c12a257ccade2bb0824e0737fa3ff51547df7f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_assorted_targets_box_1_dis_1_occ-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_assorted_targets_box_1_dis_1_occ-redyellow_0002_img_tapnext.npz",
+   "declared_size": 4380,
+   "declared_checksum": "sha256:ff7d1a4f17640c6493d4fa23175a807e6e03f4b61f8caa9c2da435b6748b387b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_assorted_targets_tdw_2_dis_2_occ-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_assorted_targets_tdw_2_dis_2_occ-redyellow_0002_img_tapnext.npz",
+   "declared_size": 5659,
+   "declared_checksum": "sha256:cf1ad31244b1e800ed48a0611cc91e11e4323c92edef9e060e39097db204e607",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_non-sphere_box-redyellow_0004_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_non-sphere_box-redyellow_0004_img_tapnext.npz",
+   "declared_size": 4460,
+   "declared_checksum": "sha256:3f03878dde0b7fac8a5f460339a2f59be6d641e0b882c4efc88408130a18102e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_non-sphere_box-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_non-sphere_box-redyellow_0005_img_tapnext.npz",
+   "declared_size": 5389,
+   "declared_checksum": "sha256:8d7fcbfc1aee7eab7b0837be3d50bd2c9e5b48b3440401daade66068fc9a800e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_non-sphere_box_2_dis_2_occ-redyellow_0004_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_non-sphere_box_2_dis_2_occ-redyellow_0004_img_tapnext.npz",
+   "declared_size": 5128,
+   "declared_checksum": "sha256:a4d82936a4046b508414e099d2b7e5aeb7fb6ca5b83ca7e7e43cc0f0b681778c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_non-sphere_tdw_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_non-sphere_tdw_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "declared_size": 7484,
+   "declared_checksum": "sha256:601b7e5dfeaab95fe15c6a7b2483389067f0f10ea3f2e6f9adea23570e5ba15a",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_simple_box_1_dis_1_occ-redyellow_0006_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_simple_box_1_dis_1_occ-redyellow_0006_img_tapnext.npz",
+   "declared_size": 5028,
+   "declared_checksum": "sha256:d6568440371a0794d2db439eae5b2b7f39dc0f9a51a2e061556c1f1533d28e62",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_simple_box_2_dis_2_occ-redyellow_0009_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_simple_box_2_dis_2_occ-redyellow_0009_img_tapnext.npz",
+   "declared_size": 6636,
+   "declared_checksum": "sha256:3204bdaef3dd6164e9374c6c03701637f53ba0c9e7ebaa73f2da422a856a97ea",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_tiny_ball_box-redyellow_0006_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_tiny_ball_box-redyellow_0006_img_tapnext.npz",
+   "declared_size": 5370,
+   "declared_checksum": "sha256:53699840b6853fe390fb4d678d4014d312cba0cd1299858719004314317e505d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_tiny_ball_box_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_tiny_ball_box_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "declared_size": 5470,
+   "declared_checksum": "sha256:a93ba31b72e68d9d1eb8ea415f4abde6682eab00764564859e11aa5c9caee668",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_tiny_ball_box_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_tiny_ball_box_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "declared_size": 4699,
+   "declared_checksum": "sha256:2f8fb43a1acce9013e7411f88b65534f7ce6642519f637abf42354f4144841cb",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_tiny_ball_box_1_dis_1_occ-redyellow_0004_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_tiny_ball_box_1_dis_1_occ-redyellow_0004_img_tapnext.npz",
+   "declared_size": 5225,
+   "declared_checksum": "sha256:ccf959d6475da38d8c4a75eb3122239821ace070b9642b438d490c1e5b8889c4",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_tiny_ball_box_2_dis_2_occ-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_tiny_ball_box_2_dis_2_occ-redyellow_0005_img_tapnext.npz",
+   "declared_size": 4202,
+   "declared_checksum": "sha256:43fc7957069e297d717c22630879b965aadf20a3cf20e1a4df4ca69e22b6325d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_tiny_ball_tdw_1_dis_1_occ-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_tiny_ball_tdw_1_dis_1_occ-redyellow_0008_img_tapnext.npz",
+   "declared_size": 5661,
+   "declared_checksum": "sha256:2270b77a38bc98968d481d8f3fb4af94cb4cf714e056f688736214b8450f29b7",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_tiny_ball_tdw_2_dis_2_occ-redyellow_0004_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_tiny_ball_tdw_2_dis_2_occ-redyellow_0004_img_tapnext.npz",
+   "declared_size": 4469,
+   "declared_checksum": "sha256:2d9835a2c6be67f0667ee1aaf065708129093923e84e423503d0aba91aa89e2b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_yeet_box-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_yeet_box-redyellow_0000_img_tapnext.npz",
+   "declared_size": 5775,
+   "declared_checksum": "sha256:7f77e65e1cbcf95e43c8f721c508d42fb6488333683fefacd4490a5c7d38e0d2",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_yeet_box_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_yeet_box_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "declared_size": 4328,
+   "declared_checksum": "sha256:9888a942874b3368690693eff88162171a2de67ed2f39b05fee7ac7882f72dbb",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_collision_yeet_tdw_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_collision_yeet_tdw_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "declared_size": 4093,
+   "declared_checksum": "sha256:35357b07f920e37be2cabbdad6a0bf22c6d16386c8989cb2194bd9bae537c3a5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_all_bowls_box_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_all_bowls_box_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "declared_size": 5341,
+   "declared_checksum": "sha256:bf0759cd329ee66bb9970a11be63387b666c9068d587301dbde97aa8a8bc1e12",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_all_bowls_box_1_dis_1_occ-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_all_bowls_box_1_dis_1_occ-redyellow_0002_img_tapnext.npz",
+   "declared_size": 5589,
+   "declared_checksum": "sha256:cffd212d59dd4cea93ab7f0755103da7ad6358fde5ff5e5b5bda0a72485ba060",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_all_bowls_box_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_all_bowls_box_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "declared_size": 5866,
+   "declared_checksum": "sha256:1c68d192049e34d74ccdf318a88e2a9e3fc67acb74f8974c81625ac5e1ca5b56",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_all_bowls_tdw_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_all_bowls_tdw_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "declared_size": 5347,
+   "declared_checksum": "sha256:df4f0ebaff3abb876a19be0c3da4242cd8b980e2c4e4014cadc3f0eb083490fe",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_all_bowls_tdw_2_dis_2_occ-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_all_bowls_tdw_2_dis_2_occ-redyellow_0001_img_tapnext.npz",
+   "declared_size": 5128,
+   "declared_checksum": "sha256:2880fb7659122f8efd56249f1e738d8535d8293c96d61d845e402f31eb8281af",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_all_bowls_tdw_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_all_bowls_tdw_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "declared_size": 5212,
+   "declared_checksum": "sha256:244c221bfdc855a49d14f575aa1a48add62ff964e570e85c94911f2ea653135d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sidezone_box_2_dis_2_occ-redyellow_0006_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sidezone_box_2_dis_2_occ-redyellow_0006_img_tapnext.npz",
+   "declared_size": 5363,
+   "declared_checksum": "sha256:714930a5490a1ef2f75d904cc04cd7b3068d16b78c30a7fe841a8fba02e3bab1",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sidezone_box_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sidezone_box_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "declared_size": 6145,
+   "declared_checksum": "sha256:614a0d626fb9175c5b8211d91db9e8b0db823831f822bcc3c3cfbb779cadbb88",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sidezone_tdw_2_dis_2_occ-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sidezone_tdw_2_dis_2_occ-redyellow_0002_img_tapnext.npz",
+   "declared_size": 5379,
+   "declared_checksum": "sha256:7a8334b057987ebdad2cf5e91d12877ab39d5b68d0108ad809a034ba8df4b5ac",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sidezone_tdw_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sidezone_tdw_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "declared_size": 5051,
+   "declared_checksum": "sha256:adb57a0a2cce45810d7f0efa784f384f918800c11a7c1e73547229f46d683409",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_simple_box_1_dis_1_occ-redyellow_0009_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_simple_box_1_dis_1_occ-redyellow_0009_img_tapnext.npz",
+   "declared_size": 4667,
+   "declared_checksum": "sha256:3fb7e13dec6a5f830daf9cd83c13a11eecf2389921265f5a01da74a3f38d0b2c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_simple_box_2_dis_2_occ-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_simple_box_2_dis_2_occ-redyellow_0005_img_tapnext.npz",
+   "declared_size": 4471,
+   "declared_checksum": "sha256:52546e1f6607bd0aac09338421d40cc25b5bbe3ad7bfc7ea5ce1de26c0e236ba",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_simple_tdw_2_dis_2_occ-redyellow_0006_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_simple_tdw_2_dis_2_occ-redyellow_0006_img_tapnext.npz",
+   "declared_size": 4192,
+   "declared_checksum": "sha256:79acbff47b737c960fd137ad053d2884c3cb4e63f66cc1ecc19e56b400716284",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_simple_tdw_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_simple_tdw_2_dis_2_occ-redyellow_0007_img_tapnext.npz",
+   "declared_size": 5436,
+   "declared_checksum": "sha256:b5fab27e4a35f807ac8ab37e0c28b9aa0a2f854185e7931a06e6e9d23952d84f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sizes_box_2_dis_2_occ-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sizes_box_2_dis_2_occ-redyellow_0002_img_tapnext.npz",
+   "declared_size": 5855,
+   "declared_checksum": "sha256:ad085727c4cb204c856b5bf0be29ad6f44b7b0dd237c2e6677a0b63e3500d10b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sizes_box_2_dis_2_occ-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sizes_box_2_dis_2_occ-redyellow_0008_img_tapnext.npz",
+   "declared_size": 5263,
+   "declared_checksum": "sha256:0c284c8374129d07534d10178dbf46a7d3eca65effb1803103fdb3730ee7c10e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sizes_tdw_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sizes_tdw_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "declared_size": 6349,
+   "declared_checksum": "sha256:bfb807c819a408ac7d600619ed1229ee5c5fb1b0adcb8bbecac2debb464eab7f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sizes_tdw_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sizes_tdw_1_dis_1_occ-redyellow_0001_img_tapnext.npz",
+   "declared_size": 7629,
+   "declared_checksum": "sha256:7b4f6e7bf8bf498012694656b4d9751691da92feac060114819f1ef15e7257cc",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sizes_tdw_1_dis_1_occ-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sizes_tdw_1_dis_1_occ-redyellow_0005_img_tapnext.npz",
+   "declared_size": 4567,
+   "declared_checksum": "sha256:796a13b8d1327a44bc4e1e963e81e4d40b71b7c348a4564291cd7f3b25fb1b01",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_drop_sizes_tdw_2_dis_2_occ-redyellow_0009_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_drop_sizes_tdw_2_dis_2_occ-redyellow_0009_img_tapnext.npz",
+   "declared_size": 4644,
+   "declared_checksum": "sha256:fd30e22fe952316509bfcddf541acfbf7c28d619e711d99f8c679720855d5ab6",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ledge_tdw_2_dis_2_occ-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ledge_tdw_2_dis_2_occ-redyellow_0008_img_tapnext.npz",
+   "declared_size": 5353,
+   "declared_checksum": "sha256:5a73688cb6b975b171ad0a9dc7a8d5a6b141e24c6c2760372382524f9d2949a2",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0000_img_tapnext.npz",
+   "declared_size": 4320,
+   "declared_checksum": "sha256:f26014d773a065afcc6412625021ff4d050a8675bd3371723eb6df426c8a1c17",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0002_img_tapnext.npz",
+   "declared_size": 4403,
+   "declared_checksum": "sha256:f6c3cd66bc9b6959961776655e92d5a225bc9a675c6a84b11cd95e5aeb8b42a9",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0003_img_tapnext.npz",
+   "declared_size": 3771,
+   "declared_checksum": "sha256:110831069144971510ab69ae2c3e927468e696a167e174ebc8753e31c18d129a",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0007_img_tapnext.npz",
+   "declared_size": 4932,
+   "declared_checksum": "sha256:ce91f822ad82a3bd1b0c210dc9770f2ed2bfdc16de7625c564021f89dba4f065",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0008_img_tapnext.npz",
+   "declared_size": 4441,
+   "declared_checksum": "sha256:769abdc6243592f239f26365d8a92ece9770fe4b1f8ec97f80f63655fe9d3376",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0010_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_1_dis_1_occ-redyellow_0010_img_tapnext.npz",
+   "declared_size": 4715,
+   "declared_checksum": "sha256:a88f282d6a4ed5a6cbe2803b48dc2d453bef1ddff41bd7b5d4469bceefffbe79",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0001_img_tapnext.npz",
+   "declared_size": 4238,
+   "declared_checksum": "sha256:5a0425879d75fcc0019e307b9b0b38d83132f2d56dd0ee1a9a0621be501490ef",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0003_img_tapnext.npz",
+   "declared_size": 4113,
+   "declared_checksum": "sha256:d0a506fcb2a2503df6cab040045890bac942ae9f47a9f118b288a95fa346e655",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0005_img_tapnext.npz",
+   "declared_size": 3620,
+   "declared_checksum": "sha256:564f285007eadbbae4215a899352fcc271a7efcdaffe26ef13536ad1815bf1af",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0010_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0010_img_tapnext.npz",
+   "declared_size": 4508,
+   "declared_checksum": "sha256:0971aa5e73a2598f39a8541a925d1da2173fdf441b094775557dd4001c1877bd",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0011_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0011_img_tapnext.npz",
+   "declared_size": 4259,
+   "declared_checksum": "sha256:dd22d17f2ee59064411c65dcd2bae66f0c1a0e142db021fbb5ac44a84f970af9",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0012_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_box_2_dis_2_occ-redyellow_0012_img_tapnext.npz",
+   "declared_size": 4861,
+   "declared_checksum": "sha256:80b00424b5e2f574a5e816addd84904b2668c1989a16e8d0e4ee5f21be02050e",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_it2_rollingSliding_simple_ramp_tdw_1_dis_1_occ-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_it2_rollingSliding_simple_ramp_tdw_1_dis_1_occ-redyellow_0007_img_tapnext.npz",
+   "declared_size": 4446,
+   "declared_checksum": "sha256:90e7856c544cea49103e7eb267d7a74700db49a2ecb2956374b1bee9dfcd968f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0012_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0012_img_tapnext.npz",
+   "declared_size": 8761,
+   "declared_checksum": "sha256:79817dbba2b5d74d6b6015a6c600a03620b730d609a791099db55b06827a5449",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0013_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0013_img_tapnext.npz",
+   "declared_size": 6952,
+   "declared_checksum": "sha256:d2f2e887c1db94b48b924ae0e9f72cc33a652d7559354fe5157044a68148f64c",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0017_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0017_img_tapnext.npz",
+   "declared_size": 7435,
+   "declared_checksum": "sha256:b882b231aff9ed2469e41afecdab410036e97a9dca390a898a587de4215bf6ef",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0019_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0019_img_tapnext.npz",
+   "declared_size": 11189,
+   "declared_checksum": "sha256:9817661690a07980e52161caf58627b08e61a69f77809b1665c658fd5adfd64b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0021_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-6_ms03-7_aCylcap_bCyl_tdwroom-redyellow_0021_img_tapnext.npz",
+   "declared_size": 7919,
+   "declared_checksum": "sha256:f37b1645be149d0a760fc864a3de9c73b4162103fb165552b361534917231eb8",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-8_mg000_aCylcap_bCyl_tdwroom-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-8_mg000_aCylcap_bCyl_tdwroom-redyellow_0000_img_tapnext.npz",
+   "declared_size": 8456,
+   "declared_checksum": "sha256:186edd36771275c720a4726f2fe4e026d79b2a66946c2205bc0ac2991dd503d1",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-8_mg000_aCylcap_bCyl_tdwroom-redyellow_0007_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-8_mg000_aCylcap_bCyl_tdwroom-redyellow_0007_img_tapnext.npz",
+   "declared_size": 9452,
+   "declared_checksum": "sha256:c4570165c1346958d50efef627a6f56826c6b6c34d2035b93840e0d7a25b13be",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl1-8_mg000_aCylcap_bCyl_tdwroom-redyellow_0017_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl1-8_mg000_aCylcap_bCyl_tdwroom-redyellow_0017_img_tapnext.npz",
+   "declared_size": 8756,
+   "declared_checksum": "sha256:a43f0498809ea9b96c8309ada6787588e451877604e81abaf283e0b039c07a8b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl2-3_mg01_aCone_bCyl_boxroom-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl2-3_mg01_aCone_bCyl_boxroom-redyellow_0003_img_tapnext.npz",
+   "declared_size": 10758,
+   "declared_checksum": "sha256:b7a7b2e460487164008c9a18de066fbd10710ac6c538f3c718d439b856d70926",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0005_img_tapnext.npz",
+   "declared_size": 9678,
+   "declared_checksum": "sha256:58f1b8c8b9356eb7dc727b8c3b5f8d1eb19820bdecf4b3afb3f8f27f58a91a23",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0016_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0016_img_tapnext.npz",
+   "declared_size": 10994,
+   "declared_checksum": "sha256:86ac68ab954da6085b6e04f824c161d2c843ab236bd89b53af502cc97a719a80",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0025_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0025_img_tapnext.npz",
+   "declared_size": 8782,
+   "declared_checksum": "sha256:e56bdd86e9fbd2961ed97b5d69a0fadf8b3ebac5899f2704310f959c46b6a32f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0027_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0027_img_tapnext.npz",
+   "declared_size": 12488,
+   "declared_checksum": "sha256:c7140382004bf2ce2f3ad8396f690d5b79a69ce1482ae17f715fab2693f1df34",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0033_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl4-8_mg-005_aCyl_bCyl_occ1_dis1_tdwroom-redyellow_0033_img_tapnext.npz",
+   "declared_size": 9317,
+   "declared_checksum": "sha256:06a679a628ab58322ec6aad074fc5de33f8d7ec35a38de02afb3caf42810e3b6",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0001_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0001_img_tapnext.npz",
+   "declared_size": 9644,
+   "declared_checksum": "sha256:94506ab851fa6e150acd539eb57651f6f202c9fd1a74fce1335eb952853fd465",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0003_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0003_img_tapnext.npz",
+   "declared_size": 10057,
+   "declared_checksum": "sha256:ca0e11bc91775bc9c00a737a52856a57bc6f75945e16e2f84677ac01e6357182",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0012_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0012_img_tapnext.npz",
+   "declared_size": 8806,
+   "declared_checksum": "sha256:749299c4a70c824d4e4882976d367fd1a9a8d07b0bd214130a4f39aa0f9840b5",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0017_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0017_img_tapnext.npz",
+   "declared_size": 9183,
+   "declared_checksum": "sha256:3a7309cff9b4fc5582dafcc3de3a1de0326fc365a1a65f0cdb8377d9ef7bbf54",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0020_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0020_img_tapnext.npz",
+   "declared_size": 8408,
+   "declared_checksum": "sha256:1e954ab3fff2e5cffa6ed01e1d6e0789986015b4ed6626a733ac17ae1839237f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0024_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_linking_nl6_aCyl_bCube_occ1_dis1_boxroom-redyellow_0024_img_tapnext.npz",
+   "declared_size": 7616,
+   "declared_checksum": "sha256:c2a73b5f05219f4ff4e2fc9a9e98741fcd28058a2f24569a0a61d0d1db6a28aa",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb2_fr015_SJ010_mono0_dis0_occ0_tdwroom-redyellow_0016_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb2_fr015_SJ010_mono0_dis0_occ0_tdwroom-redyellow_0016_img_tapnext.npz",
+   "declared_size": 7454,
+   "declared_checksum": "sha256:4dc593161c64fb554212bbf6f17b80e8adb3b0426fd437da8881842c67528470",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb2_fr015_SJ010_mono1_dis1_occ1_tdwroom-redyellow_0011_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb2_fr015_SJ010_mono1_dis1_occ1_tdwroom-redyellow_0011_img_tapnext.npz",
+   "declared_size": 8107,
+   "declared_checksum": "sha256:f856109ccac953246b6cdb47f14da5b8b1768a7f52da5d3c08ca65967199abbf",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb3_fr015_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0010_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb3_fr015_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0010_img_tapnext.npz",
+   "declared_size": 10971,
+   "declared_checksum": "sha256:e6df6b83e1adad43ce11e306a2cdf053312e54b962c1f25c86f80f0b4c1762f8",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb3_fr015_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0012_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb3_fr015_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0012_img_tapnext.npz",
+   "declared_size": 8656,
+   "declared_checksum": "sha256:c0142befe61a81a6c380d73948b3374db1621d567f07afee2b179ec03aba7ebc",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0000_img_tapnext.npz",
+   "declared_size": 9016,
+   "declared_checksum": "sha256:7ccf4f399246734ff409036467fc9c1854e1480ad5d2703425388a8d84cb922f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0013_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0013_img_tapnext.npz",
+   "declared_size": 10552,
+   "declared_checksum": "sha256:e69e3febb83b52f967310d8561c57b39ce633f59d80f1619e4d00983de290b4b",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0014_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0014_img_tapnext.npz",
+   "declared_size": 8669,
+   "declared_checksum": "sha256:a609908cfb2e12119ef0a169b680d44a4358356bba15d6fee8481b750dd50028",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0019_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_SJ025_mono1_dis0_occ0_tdwroom-redyellow_0019_img_tapnext.npz",
+   "declared_size": 12197,
+   "declared_checksum": "sha256:ca5a6620c06091af26d7381b7dec8d585c3aa042ca945b2bf70dce86e19ebcb9",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr-01_mono1_dis1_occ1_boxroom-redyellow_0000_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr-01_mono1_dis1_occ1_boxroom-redyellow_0000_img_tapnext.npz",
+   "declared_size": 10474,
+   "declared_checksum": "sha256:cba2e114d6ff73ec1cdfb3a9ab9ba47f3477d9da23dbb828bcbf54915f0debcb",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr-01_mono1_dis1_occ1_boxroom-redyellow_0013_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr-01_mono1_dis1_occ1_boxroom-redyellow_0013_img_tapnext.npz",
+   "declared_size": 12036,
+   "declared_checksum": "sha256:c80c64c1a219a6a27454d1340ac630539ab816889a8f11e95bf6db4f0616284f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr015sph_mono1_dis0_occ0_tdwroom-redyellow_0002_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr015sph_mono1_dis0_occ0_tdwroom-redyellow_0002_img_tapnext.npz",
+   "declared_size": 6009,
+   "declared_checksum": "sha256:f976e60723c3a7b66cadc1a78bc3455bbbbb64e7d60dd5383a2583258bc0b9bf",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr015sph_mono1_dis0_occ0_tdwroom-redyellow_0006_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr015sph_mono1_dis0_occ0_tdwroom-redyellow_0006_img_tapnext.npz",
+   "declared_size": 7752,
+   "declared_checksum": "sha256:69c4b082fe209f2a62d10b5638b65a16b8ad610aa8235a266b5beb73806e4aee",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono0_dis1_occ1_tdwroom-redyellow_0016_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono0_dis1_occ1_tdwroom-redyellow_0016_img_tapnext.npz",
+   "declared_size": 8216,
+   "declared_checksum": "sha256:0b8ca1ea802b2d8c5ed2ab12a2cf062c895c0d340b386a89b940e919bf31a564",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0005_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0005_img_tapnext.npz",
+   "declared_size": 6502,
+   "declared_checksum": "sha256:9e03ab1ca9388f8dd8d37e0c870ff187a7e4436abf9394eda5e4b045adba614d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0006_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0006_img_tapnext.npz",
+   "declared_size": 10260,
+   "declared_checksum": "sha256:5c92c2b29c762ebce3f295252b0f73e4f8157e0ae3ff03fa7a8d0dc286f5587a",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0011_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0011_img_tapnext.npz",
+   "declared_size": 7253,
+   "declared_checksum": "sha256:e637946cfd093cb26464f64aacf96f6db0f05beec93dcc4d563eca3833ef41ce",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0018_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb4_fr015_SJ000_gr01_mono1_dis0_occ0_boxroom-redyellow_0018_img_tapnext.npz",
+   "declared_size": 8883,
+   "declared_checksum": "sha256:f886c34430728ca8ff3b1e6299392c381b77e87b5c1928654d232ec240cec2e0",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "physion/tapnext/pilot_towers_nb5_fr015_SJ030_mono0_dis0_occ0_boxroom-redyellow_0008_img_tapnext.npz",
+   "url": "https://huggingface.co/datasets/CompVis/myriad-physics/resolve/082d223981b11edd7cd62a4cf63e25a6caa9b9df/physion/tapnext/pilot_towers_nb5_fr015_SJ030_mono0_dis0_occ0_boxroom-redyellow_0008_img_tapnext.npz",
+   "declared_size": 10420,
+   "declared_checksum": "sha256:10f2611cd16fef8f9f416684101750f4284af4d718db9ea4126b665d1751365f",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
