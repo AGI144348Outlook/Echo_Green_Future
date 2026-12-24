@@ -1,0 +1,629 @@
+{
+ "id": "huggingface:RewindScience/Foresight-Science",
+ "title": "RewindScience/Foresight-Science",
+ "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science",
+ "doi": null,
+ "description": "\n\n\t\n\t\t\n\t\n\t\n\t\tForesight-Science-Bench (FSB)\n\t\n\nGitHub · Research blog · Results · All 50 tasks · Load the dataset\nForesight-Science-Bench (FSB) tests whether language models can predict scientific outcomes in a single attempt. It covers 50 tasks across 7 scientific domains and 31 subdomains.\nFor each task, the model sees only the prompt and submits one Python program without using tools or receiving execution feedback. The evaluator runs the same program on two independent studies, A and B.… See the full description on the dataset page: https://huggingface.co/datasets/RewindScience/Foresight-Science.",
+ "found_by_keywords": [
+  "science"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://huggingface.co/datasets/RewindScience/Foresight-Science",
+   "status": "unverified"
+  },
+  "version": {
+   "value": "c60775e74e1ae167d5c6fef3d122b471b8d7ddb1",
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-12-24T09:07:26.000Z",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc-by-4.0",
+   "normalized": "cc-by",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (huggingface) for 'science'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:faec0c1afddb40981ec205151479b5cbf394ecaffff387dc3212e4a48f79c7ea",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-24T11:45:12+00:00",
+ "files": [
+  {
+   "name": ".gitattributes",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/.gitattributes",
+   "declared_size": 2716,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "README.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/README.md",
+   "declared_size": 31419,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "SHA256SUMS",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/SHA256SUMS",
+   "declared_size": 5202,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "assets/benchmark-overview.png",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/assets/benchmark-overview.png",
+   "declared_size": 570817,
+   "declared_checksum": "sha256:11e075724f1f529758c14613e2ad4d29d34f662b07bf4e6ecbeba3d643b0a5ec",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "assets/foresight-science-cover.webp",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/assets/foresight-science-cover.webp",
+   "declared_size": 368178,
+   "declared_checksum": "sha256:e31716975cae616dd0d7a26f9eeed6c80457f37dc1817d81906c9b1bde82ffb2",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "assets/model-results.png",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/assets/model-results.png",
+   "declared_size": 292493,
+   "declared_checksum": "sha256:7b063da1d0f5801f839dd84cf34eca72878c041bd8744c82981a48bc312c3ce2",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "assets/output-tokens.png",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/assets/output-tokens.png",
+   "declared_size": 305268,
+   "declared_checksum": "sha256:c36c5a1986513f65c7092a8b36547ee3c4b85f480bb4410fb850404629ac84ff",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "eval.yaml",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/eval.yaml",
+   "declared_size": 4197,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "foresight-science-1.0.0-evaluation.zip",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/foresight-science-1.0.0-evaluation.zip",
+   "declared_size": 52591007,
+   "declared_checksum": "sha256:1173e6e93c6f5504a498bf99797964e2d286aa4184c9f9c0c5588aac4df05ac8",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "metadata/reference_times.json",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/metadata/reference_times.json",
+   "declared_size": 1537,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "metadata/tasks.json",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/metadata/tasks.json",
+   "declared_size": 30044,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "prompts.jsonl",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/prompts.jsonl",
+   "declared_size": 305559,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "task-viewer.html",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/task-viewer.html",
+   "declared_size": 340422,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "task_cards.parquet",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/task_cards.parquet",
+   "declared_size": 128510,
+   "declared_checksum": "sha256:e9146e17667ae7079a4be52f249b64f1ed48d8e3821bd65bd0eac7cc6a528651",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "task_index.parquet",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/task_index.parquet",
+   "declared_size": 9301,
+   "declared_checksum": "sha256:ede33a703237831b94d5eb5023fd516e8f7c6b1411333afd833bf21023f8f6e3",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-01.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-01.md",
+   "declared_size": 3999,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-02.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-02.md",
+   "declared_size": 4076,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-03.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-03.md",
+   "declared_size": 6510,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-04.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-04.md",
+   "declared_size": 6353,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-05.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-05.md",
+   "declared_size": 7976,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-06.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-06.md",
+   "declared_size": 4438,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-07.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-07.md",
+   "declared_size": 9090,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-08.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-08.md",
+   "declared_size": 4650,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-09.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-09.md",
+   "declared_size": 4322,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-10.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-10.md",
+   "declared_size": 5681,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-11.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-11.md",
+   "declared_size": 4024,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-12.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-12.md",
+   "declared_size": 3330,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-13.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-13.md",
+   "declared_size": 4437,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-14.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-14.md",
+   "declared_size": 5814,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-15.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-15.md",
+   "declared_size": 5427,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-16.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-16.md",
+   "declared_size": 4718,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-17.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-17.md",
+   "declared_size": 5164,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-18.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-18.md",
+   "declared_size": 5078,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-19.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-19.md",
+   "declared_size": 5583,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-20.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-20.md",
+   "declared_size": 4620,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-21.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-21.md",
+   "declared_size": 3851,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-22.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-22.md",
+   "declared_size": 4385,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-23.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-23.md",
+   "declared_size": 3682,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-24.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-24.md",
+   "declared_size": 2968,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-25.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-25.md",
+   "declared_size": 3434,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-26.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-26.md",
+   "declared_size": 5564,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-27.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-27.md",
+   "declared_size": 3368,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-28.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-28.md",
+   "declared_size": 6413,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-29.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-29.md",
+   "declared_size": 7054,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-30.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-30.md",
+   "declared_size": 9958,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-31.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-31.md",
+   "declared_size": 10175,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-32.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-32.md",
+   "declared_size": 11179,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-33.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-33.md",
+   "declared_size": 10454,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-34.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-34.md",
+   "declared_size": 5541,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-35.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-35.md",
+   "declared_size": 5832,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-36.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-36.md",
+   "declared_size": 5536,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-37.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-37.md",
+   "declared_size": 6603,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-38.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-38.md",
+   "declared_size": 6970,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-39.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-39.md",
+   "declared_size": 5189,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-40.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-40.md",
+   "declared_size": 6729,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-41.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-41.md",
+   "declared_size": 6382,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-42.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-42.md",
+   "declared_size": 9258,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-43.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-43.md",
+   "declared_size": 3394,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-44.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-44.md",
+   "declared_size": 5361,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-45.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-45.md",
+   "declared_size": 6152,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-46.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-46.md",
+   "declared_size": 6528,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-47.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-47.md",
+   "declared_size": 7468,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-48.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-48.md",
+   "declared_size": 5705,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-49.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-49.md",
+   "declared_size": 6489,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "tasks/fs-50.md",
+   "url": "https://huggingface.co/datasets/RewindScience/Foresight-Science/resolve/c60775e74e1ae167d5c6fef3d122b471b8d7ddb1/tasks/fs-50.md",
+   "declared_size": 5993,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
