@@ -1,0 +1,125 @@
+{
+ "id": "huggingface:bridgeconn/sign-dictionary-isl",
+ "title": "bridgeconn/sign-dictionary-isl",
+ "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl",
+ "doi": null,
+ "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Sign Dictionary Dataset\n\t\n\nThis dataset contains Indian sign language videos with one gloss per video. There are 3077 seperate lex items or glosses included.\nThe dataset is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0).\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Details\n\t\n\nThere is a total of 2.5 hours of sign videos.\n\n\t\n\t\t\n\t\n\t\n\t\tHow to use\n\t\n\nimport webdataset as wds\nimport numpy as np\nimport json\nimport tempfile\nimport os\nimport cv2… See the full description on the dataset page: https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl.",
+ "found_by_keywords": [
+  "dictionary"
+ ],
+ "topic_section": "my keywords",
+ "provenance": {
+  "source": {
+   "value": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl",
+   "status": "unverified"
+  },
+  "version": {
+   "value": "aa6f00a8352bbc56230242a920012a219a840d76",
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2025-11-11T08:52:07.000Z",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc-by-sa-4.0",
+   "normalized": "cc-by-sa",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (huggingface) for 'dictionary'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:3b83564ef8af2800a4410be63d81e2bbddb9b9f9c60c2835f2e99d732b461767",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-28T11:59:02+00:00",
+ "files": [
+  {
+   "name": ".gitattributes",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/.gitattributes",
+   "declared_size": 2461,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "README.md",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/README.md",
+   "declared_size": 4051,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "shard_00001-train.tar",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/shard_00001-train.tar",
+   "declared_size": 1075251200,
+   "declared_checksum": "sha256:dff511daebd4dd64e79917305e82a37d2f68c93b3adbd4bf9a46018c9ea26732",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "shard_00002-train.tar",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/shard_00002-train.tar",
+   "declared_size": 1075896320,
+   "declared_checksum": "sha256:7af28f12e72ac3afadaed7cac2c7f9c65658172dfec2dbaf81b15ff8b4870435",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "shard_00003-train.tar",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/shard_00003-train.tar",
+   "declared_size": 1074472960,
+   "declared_checksum": "sha256:85176c18399382d09eb41c70c00416b2329842dd842fa9c17d836fe683b63daf",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "shard_00004-train.tar",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/shard_00004-train.tar",
+   "declared_size": 1075701760,
+   "declared_checksum": "sha256:fe61d9745a31313d2aba4b901413e8e6c8051f5a40d22e5ce85b2996c6b0e32e",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "shard_00005-train.tar",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/shard_00005-train.tar",
+   "declared_size": 1076162560,
+   "declared_checksum": "sha256:f5f75e4db19d9de4ed32e726a18f5a5290d4130a9e09ef27a998c71c446839c9",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "shard_00006-train.tar",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/shard_00006-train.tar",
+   "declared_size": 1074851840,
+   "declared_checksum": "sha256:618dc8e5eb00724504bd3f61fb00b14fff95789e0d08f932fbf496c63153a888",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "shard_00007-train.tar",
+   "url": "https://huggingface.co/datasets/bridgeconn/sign-dictionary-isl/resolve/aa6f00a8352bbc56230242a920012a219a840d76/shard_00007-train.tar",
+   "declared_size": 661934080,
+   "declared_checksum": "sha256:e16ec7b6cc447e9f4f4b2c48c2633fd6ad8bba2e66da4431d36f1517ab0202b5",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}

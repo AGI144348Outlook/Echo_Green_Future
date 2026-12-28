@@ -3,7 +3,7 @@
  "title": "TerryJCZhang/OpenSciReasoning-Physics-20K",
  "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K",
  "doi": null,
- "description": "\n\t\n\t\t\n\t\n\t\n\t\tOpenSciReasoning-Physics-20K\n\t\n\nThree-domain release derived from nvidia/OpenScienceReasoning-2 for\ndomain-specific reasoner training and cross-domain transfer experiments.\nEach row preserves the stable source_row_id and has exactly one mutually\nexclusive domain value: PHYSICS. Domain acceptance was checked from the\nquestion and choices with two independent question-only verifiers; answer and\nsource-ID gates were also replayed.\nThe audit records list any remaining source-output… See the full description on the dataset page: https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K.",
+ "description": "\n\t\n\t\t\n\t\n\t\n\t\tOpenSciReasoning — Physics\n\t\n\nThis repository contains 19,268 multiple-choice questions in one train split. The historical 20K repository name is retained for compatibility and is not the current row count.\nThe underlying source is NVIDIA's synthetic OpenScienceReasoning-2, pinned to revision 174b02c9cdf231f220765b2a1d5ece4550921894. Upstream questions and explanations were generated with language models. This subset includes subsequent corrections and documented source-based… See the full description on the dataset page: https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K.",
  "found_by_keywords": [
   "physics"
  ],
@@ -14,11 +14,11 @@
    "status": "unverified"
   },
   "version": {
-   "value": "f4a5957255362b900a53279407132810876d44eb",
+   "value": "4f160acaaabc6ebae25fe0113918f20eca99de67",
    "status": "unverified"
   },
   "date": {
-   "value": "2026-08-10T02:00:21.000Z",
+   "value": "2026-11-17T00:19:30.000Z",
    "status": "unverified"
   },
   "license": {
@@ -31,17 +31,17 @@
    "status": "unverified"
   },
   "checksum": {
-   "value": "sha256:8689b7c892f4b69797eae42a22b47b36ec878dccb0762e01aff1c99a86bf53a4",
+   "value": "sha256:8d3b4ebecb681e501dfbc97833f6b79d4522eb817c37dd8b82b11577f90532d5",
    "of": "record.raw.json.gz (uncompressed)",
    "status": "unverified"
   }
  },
- "fetched_at": "2026-11-07T15:47:53+00:00",
+ "fetched_at": "2026-12-28T12:01:33+00:00",
  "files": [
   {
    "name": ".gitattributes",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/.gitattributes",
-   "declared_size": 2625,
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/.gitattributes",
+   "declared_size": 2760,
    "declared_checksum": null,
    "format": null,
    "stored": null,
@@ -49,8 +49,26 @@
   },
   {
    "name": "README.md",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/README.md",
-   "declared_size": 934,
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/README.md",
+   "declared_size": 16969,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/additions.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/additions.jsonl",
+   "declared_size": 250781,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/adjudicate_review3.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/adjudicate_review3.py",
+   "declared_size": 13459,
    "declared_checksum": null,
    "format": null,
    "stored": null,
@@ -58,8 +76,44 @@
   },
   {
    "name": "audit/all_domain_release_audit.json",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/audit/all_domain_release_audit.json",
-   "declared_size": 957,
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/all_domain_release_audit.json",
+   "declared_size": 2824,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/baseline_verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/baseline_verification.json",
+   "declared_size": 545,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/build_review3.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/build_review3.py",
+   "declared_size": 6633,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/candidate_gate.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/candidate_gate.py",
+   "declared_size": 3314,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/changes.jsonl",
+   "declared_size": 206104,
    "declared_checksum": null,
    "format": null,
    "stored": null,
@@ -67,8 +121,209 @@
   },
   {
    "name": "audit/content_membership_audit.json",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/audit/content_membership_audit.json",
-   "declared_size": 957,
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/content_membership_audit.json",
+   "declared_size": 2824,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/deleted_rows.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/deleted_rows.jsonl",
+   "declared_size": 139482,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/excluded_candidates.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/excluded_candidates.json",
+   "declared_size": 17224,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/README.md",
+   "declared_size": 413,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8130,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14704,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/changes.jsonl",
+   "declared_size": 5069,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2.incomplete_info.lock",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2.incomplete_info.lock",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_fast_scan_batch13_json_default-9d3b15a111e7bbe0_0.0.0_d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2/dataset_info.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2/dataset_info.json",
+   "declared_size": 3363,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2/json-train.arrow",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2/json-train.arrow",
+   "declared_size": 290877456,
+   "declared_checksum": "sha256:90338b3ddf4d5cc9577939931eff1d8ea73bcdef42c83ee13a8e768a9ff4a974",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2_builder.lock",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/json/default-9d3b15a111e7bbe0/0.0.0/d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2_builder.lock",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_fast_scan_batch13_json_default-9d3b15a111e7bbe0_0.0.0_d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/fast_scan_batch13/local_validation_cache_.._json_default-9d3b15a111e7bbe0_0.0.0_d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2.lock",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/local_validation_cache_.._json_default-9d3b15a111e7bbe0_0.0.0_d78d59350287f412d1b9bba3fc43382481557d01d4e6863b77495a979d96b0d2.lock",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_fast_scan_batch13_local_validation_cache_.._json_default-9d3b15a111e7bbe0_0.0.0_d78d59350287f412d1b9bba3fc43382481",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/fast_scan_batch13/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_fast_scan_batch13_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/fast_scan_batch13/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/summary.json",
+   "declared_size": 592,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/validate_release.py",
+   "declared_size": 7042,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/fast_scan_batch13/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/fast_scan_batch13/verification.json",
+   "declared_size": 1214,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/finalize_candidates.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/finalize_candidates.py",
+   "declared_size": 5028,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/followup_repairs.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/followup_repairs.json",
+   "declared_size": 6427,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/followup_repairs.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/followup_repairs.py",
+   "declared_size": 18831,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/followup_review.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/followup_review.json",
+   "declared_size": 1403,
    "declared_checksum": null,
    "format": null,
    "stored": null,
@@ -76,7 +331,7 @@
   },
   {
    "name": "audit/format_issues.jsonl",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/audit/format_issues.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/format_issues.jsonl",
    "declared_size": 0,
    "declared_checksum": null,
    "format": null,
@@ -87,31 +342,3298 @@
    "provenance_checksum_status": "unverified"
   },
   {
-   "name": "audit/release_audit.json",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/audit/release_audit.json",
-   "declared_size": 809,
+   "name": "audit/full_review_batch01/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/README.md",
+   "declared_size": 1167,
    "declared_checksum": null,
    "format": null,
    "stored": null,
    "skipped": "repository file budget (300 MB) reached"
   },
   {
-   "name": "manifest.json",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/manifest.json",
-   "declared_size": 1284,
+   "name": "audit/full_review_batch01/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/changes.jsonl",
+   "declared_size": 2292,
    "declared_checksum": null,
    "format": null,
    "stored": null,
    "skipped": "repository file budget (300 MB) reached"
   },
   {
-   "name": "physics_20000.jsonl",
-   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/f4a5957255362b900a53279407132810876d44eb/physics_20000.jsonl",
-   "declared_size": 339656626,
-   "declared_checksum": "sha256:7bb9d8fab0f727f84ccfd7f1824681521d8d75ac82510f66fccf9a51139b33b7",
+   "name": "audit/full_review_batch01/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/decisions.json",
+   "declared_size": 5338,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch01/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch01/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch01/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch01/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch01_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch01/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/reviews.json",
+   "declared_size": 11119,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch01/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch01/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/summary.json",
+   "declared_size": 622,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch01/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch01/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/README.md",
+   "declared_size": 1178,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/changes.jsonl",
+   "declared_size": 3828,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/decisions.json",
+   "declared_size": 8466,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch02_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch02/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/reviews.json",
+   "declared_size": 19131,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/summary.json",
+   "declared_size": 623,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch02/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch02/verification.json",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/README.md",
+   "declared_size": 1179,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/changes.jsonl",
+   "declared_size": 5295,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/decisions.json",
+   "declared_size": 10621,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch03_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch03/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/reviews.json",
+   "declared_size": 27816,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/summary.json",
+   "declared_size": 625,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch03/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch03/verification.json",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/README.md",
+   "declared_size": 1179,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/changes.jsonl",
+   "declared_size": 6753,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/decisions.json",
+   "declared_size": 12776,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch04_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch04/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/reviews.json",
+   "declared_size": 36571,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/summary.json",
+   "declared_size": 626,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch04/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch04/verification.json",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/changes.jsonl",
+   "declared_size": 7683,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/decisions.json",
+   "declared_size": 14294,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch05_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch05/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/reviews.json",
+   "declared_size": 44441,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/summary.json",
+   "declared_size": 626,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch05/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch05/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/changes.jsonl",
+   "declared_size": 7683,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/decisions.json",
+   "declared_size": 14294,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch06_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch06/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/reviews.json",
+   "declared_size": 50417,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/summary.json",
+   "declared_size": 631,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch06/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch06/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/changes.jsonl",
+   "declared_size": 8536,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/decisions.json",
+   "declared_size": 15355,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch07_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch07/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/reviews.json",
+   "declared_size": 57454,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/summary.json",
+   "declared_size": 632,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch07/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch07/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/changes.jsonl",
+   "declared_size": 8536,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/decisions.json",
+   "declared_size": 15355,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch08_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch08/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/reviews.json",
+   "declared_size": 62559,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/summary.json",
+   "declared_size": 630,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch08/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch08/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/changes.jsonl",
+   "declared_size": 8536,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/decisions.json",
+   "declared_size": 15355,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch09_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch09/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/reviews.json",
+   "declared_size": 67730,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/summary.json",
+   "declared_size": 630,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch09/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch09/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/changes.jsonl",
+   "declared_size": 8536,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/decisions.json",
+   "declared_size": 15355,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch10_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch10/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/reviews.json",
+   "declared_size": 78085,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/summary.json",
+   "declared_size": 630,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch10/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch10/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/changes.jsonl",
+   "declared_size": 8536,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/decisions.json",
+   "declared_size": 15355,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch11_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch11/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/reviews.json",
+   "declared_size": 88747,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/summary.json",
+   "declared_size": 629,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch11/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch11/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/README.md",
+   "declared_size": 1180,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/__pycache__/deeper_scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/__pycache__/deeper_scan.cpython-312.pyc",
+   "declared_size": 8132,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/__pycache__/scan.cpython-312.pyc",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/__pycache__/scan.cpython-312.pyc",
+   "declared_size": 14706,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/changes.jsonl",
+   "declared_size": 8536,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/decisions.json",
+   "declared_size": 15355,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/previous_dataset_card.md",
+   "declared_size": 11150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/previous_manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/previous_manifest.json",
+   "declared_size": 38123,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch12_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch12/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/reviews.json",
+   "declared_size": 98057,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/summary.json",
+   "declared_size": 625,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/validate_release.py",
+   "declared_size": 7325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch12/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch12/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch14/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch14/README.md",
+   "declared_size": 470,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch14/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch14/changes.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch14_changes.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch14/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch14/decisions.json",
+   "declared_size": 3,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch14_decisions.json",
+   "bytes": 3,
+   "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch14/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch14/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch14_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch14/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch14/reviews.json",
+   "declared_size": 10725,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch14/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch14/summary.json",
+   "declared_size": 591,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch14/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch14/verification.json",
+   "declared_size": 396,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch15/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch15/README.md",
+   "declared_size": 457,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch15/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch15/changes.jsonl",
+   "declared_size": 411,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch15/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch15/decisions.json",
+   "declared_size": 1416,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch15/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch15/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch15_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch15/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch15/reviews.json",
+   "declared_size": 12206,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch15/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch15/summary.json",
+   "declared_size": 605,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch15/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch15/verification.json",
+   "declared_size": 401,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch16/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch16/README.md",
+   "declared_size": 459,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch16/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch16/changes.jsonl",
+   "declared_size": 838,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch16/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch16/decisions.json",
+   "declared_size": 2370,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch16/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch16/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch16_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch16/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch16/reviews.json",
+   "declared_size": 10927,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch16/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch16/summary.json",
+   "declared_size": 609,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch16/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch16/verification.json",
+   "declared_size": 401,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch17/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch17/README.md",
+   "declared_size": 476,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch17/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch17/changes.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch17_changes.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch17/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch17/decisions.json",
+   "declared_size": 3,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch17_decisions.json",
+   "bytes": 3,
+   "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch17/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch17/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch17_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch17/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch17/reviews.json",
+   "declared_size": 10272,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch17/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch17/summary.json",
+   "declared_size": 568,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch17/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch17/verification.json",
+   "declared_size": 382,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch18/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch18/README.md",
+   "declared_size": 478,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch18/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch18/changes.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch18_changes.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch18/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch18/decisions.json",
+   "declared_size": 3,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch18_decisions.json",
+   "bytes": 3,
+   "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch18/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch18/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch18_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch18/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch18/reviews.json",
+   "declared_size": 10149,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch18/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch18/summary.json",
+   "declared_size": 570,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch18/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch18/verification.json",
+   "declared_size": 382,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch19/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch19/README.md",
+   "declared_size": 445,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch19/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch19/changes.jsonl",
+   "declared_size": 427,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch19/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch19/decisions.json",
+   "declared_size": 1791,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch19/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch19/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch19_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch19/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch19/reviews.json",
+   "declared_size": 11913,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch19/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch19/summary.json",
+   "declared_size": 620,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch19/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch19/verification.json",
+   "declared_size": 468,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch20/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch20/README.md",
+   "declared_size": 433,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch20/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch20/changes.jsonl",
+   "declared_size": 840,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch20/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch20/decisions.json",
+   "declared_size": 3159,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch20/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch20/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_batch20_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_batch20/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch20/reviews.json",
+   "declared_size": 13608,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch20/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch20/summary.json",
+   "declared_size": 614,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_batch20/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_batch20/verification.json",
+   "declared_size": 468,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_complete_58087/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_complete_58087/README.md",
+   "declared_size": 419,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_complete_58087/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_complete_58087/changes.jsonl",
+   "declared_size": 367873,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_complete_58087/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_complete_58087/decisions.json",
+   "declared_size": 2069837,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_complete_58087/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_complete_58087/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_complete_58087_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_complete_58087/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_complete_58087/reviews.json",
+   "declared_size": 92147895,
+   "declared_checksum": "sha256:37d11d410538422bf89d4ce118f133c626afd08040677d7967fee246f6fffa24",
    "format": null,
    "stored": null,
    "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "audit/full_review_complete_58087/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_complete_58087/summary.json",
+   "declared_size": 964,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_complete_58087/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_complete_58087/verification.json",
+   "declared_size": 549,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_longrun_1000/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_longrun_1000/README.md",
+   "declared_size": 480,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_longrun_1000/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_longrun_1000/changes.jsonl",
+   "declared_size": 8031,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_longrun_1000/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_longrun_1000/decisions.json",
+   "declared_size": 24325,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_longrun_1000/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_longrun_1000/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_full_review_longrun_1000_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/full_review_longrun_1000/reviews.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_longrun_1000/reviews.json",
+   "declared_size": 330633,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_longrun_1000/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_longrun_1000/summary.json",
+   "declared_size": 665,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/full_review_longrun_1000/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/full_review_longrun_1000/verification.json",
+   "declared_size": 470,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/manual_repairs.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/manual_repairs.py",
+   "declared_size": 27350,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/option_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/option_scan.py",
+   "declared_size": 3270,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/package_review3.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/package_review3.py",
+   "declared_size": 4069,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/proof_candidates.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/proof_candidates.py",
+   "declared_size": 28910,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/release_audit.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/release_audit.json",
+   "declared_size": 1187,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/repair_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/repair_release.py",
+   "declared_size": 14958,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/replenish_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/replenish_release.py",
+   "declared_size": 10094,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/requirements.txt",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/requirements.txt",
+   "declared_size": 59,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_adjudications.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_adjudications.json",
+   "declared_size": 93563,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_backups.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_backups.json",
+   "declared_size": 406,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_before.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_before.jsonl",
+   "declared_size": 1930332,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_changes.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_changes.json",
+   "declared_size": 43173,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_decisions.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_decisions.py",
+   "declared_size": 45362,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_math_timeout_resolution.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_math_timeout_resolution.json",
+   "declared_size": 736,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_numeric.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_numeric.py",
+   "declared_size": 3145,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_parallel_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_parallel_scan.py",
+   "declared_size": 6597,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_references.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_references.json",
+   "declared_size": 602,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_scan_summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_scan_summary.json",
+   "declared_size": 190,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_scientific_checks.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_scientific_checks.json",
+   "declared_size": 2474,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review3_summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review3_summary.json",
+   "declared_size": 4199,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/boxed_review.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/boxed_review.json",
+   "declared_size": 1186137,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/build_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/build_release.py",
+   "declared_size": 13549,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/candidate_dispositions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/candidate_dispositions.json",
+   "declared_size": 22534,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/changes.jsonl",
+   "declared_size": 2357100,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/manual_fixes.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/manual_fixes.py",
+   "declared_size": 40184,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/original_revisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/original_revisions.json",
+   "declared_size": 6568,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/previous_dataset_card.md",
+   "declared_size": 5717,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_review4_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/review4/references.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/references.json",
+   "declared_size": 2382,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/requirements-review4.txt",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/requirements-review4.txt",
+   "declared_size": 69,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/science_checks.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/science_checks.py",
+   "declared_size": 6774,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/scientific_checks.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/scientific_checks.json",
+   "declared_size": 6531,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/summary.json",
+   "declared_size": 375,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/validate_release.py",
+   "declared_size": 6134,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review4/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review4/verification.json",
+   "declared_size": 1183,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/README.md",
+   "declared_size": 3237,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/broad_true_candidates.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/broad_true_candidates.json",
+   "declared_size": 246732,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/build_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/build_release.py",
+   "declared_size": 10930,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/changes.jsonl",
+   "declared_size": 53781,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/cross_repository_verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/cross_repository_verification.json",
+   "declared_size": 784,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/decisions.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/decisions.py",
+   "declared_size": 38579,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/equivalence_dispositions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/equivalence_dispositions.json",
+   "declared_size": 9187,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/input_revisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/input_revisions.json",
+   "declared_size": 1599,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/option_repairs.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/option_repairs.json",
+   "declared_size": 62595,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/package_audit.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/package_audit.py",
+   "declared_size": 9952,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/prepare_option_repairs.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/prepare_option_repairs.py",
+   "declared_size": 1735,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/previous_dataset_card.md",
+   "declared_size": 6359,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/quarantined.jsonl",
+   "declared_size": 105884,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/references.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/references.json",
+   "declared_size": 2150,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/requirements.txt",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/requirements.txt",
+   "declared_size": 100,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/retained_counterexamples.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/retained_counterexamples.json",
+   "declared_size": 581,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/scan_equivalents.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/scan_equivalents.py",
+   "declared_size": 3857,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/scan_uncertainty.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/scan_uncertainty.py",
+   "declared_size": 4332,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/scientific_checks.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/scientific_checks.json",
+   "declared_size": 4360,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/scientific_checks.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/scientific_checks.py",
+   "declared_size": 8113,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/screening_counts.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/screening_counts.json",
+   "declared_size": 732,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/screening_dispositions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/screening_dispositions.json",
+   "declared_size": 236354,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/summary.json",
+   "declared_size": 370,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/validate_release.py",
+   "declared_size": 7127,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review5/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review5/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/README.md",
+   "declared_size": 3649,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/build_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/build_release.py",
+   "declared_size": 6487,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/changes.jsonl",
+   "declared_size": 38415,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/cross_repository_verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/cross_repository_verification.json",
+   "declared_size": 952,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/decisions.json",
+   "declared_size": 232961,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/input_revisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/input_revisions.json",
+   "declared_size": 568,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/numerical_specs.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/numerical_specs.json",
+   "declared_size": 18155,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/package_audit.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/package_audit.py",
+   "declared_size": 9996,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/prepare_decisions.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/prepare_decisions.py",
+   "declared_size": 21628,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/previous_dataset_card.md",
+   "declared_size": 8164,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_review6_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/review6/references.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/references.json",
+   "declared_size": 3039,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/requirements.txt",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/requirements.txt",
+   "declared_size": 69,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/scientific_checks.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/scientific_checks.json",
+   "declared_size": 9611,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/scientific_checks.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/scientific_checks.py",
+   "declared_size": 6268,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/screen.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/screen.py",
+   "declared_size": 5374,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/screening_counts.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/screening_counts.json",
+   "declared_size": 470,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/screening_dispositions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/screening_dispositions.json",
+   "declared_size": 63967,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/semantic_decisions.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/semantic_decisions.py",
+   "declared_size": 46254,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/summary.json",
+   "declared_size": 370,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/validate_release.py",
+   "declared_size": 7229,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review6/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review6/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/README.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/README.md",
+   "declared_size": 5097,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/build_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/build_release.py",
+   "declared_size": 6676,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/changes.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/changes.jsonl",
+   "declared_size": 25622,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/cross_repository_verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/cross_repository_verification.json",
+   "declared_size": 28111,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/decisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/decisions.json",
+   "declared_size": 137085,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/decisions_biology.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/decisions_biology.py",
+   "declared_size": 18816,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/decisions_chemistry.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/decisions_chemistry.py",
+   "declared_size": 22873,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/decisions_physics.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/decisions_physics.py",
+   "declared_size": 13812,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/decisions_secondary.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/decisions_secondary.py",
+   "declared_size": 38060,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/deeper_scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/deeper_scan.py",
+   "declared_size": 4034,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/input_revisions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/input_revisions.json",
+   "declared_size": 568,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/package_audit.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/package_audit.py",
+   "declared_size": 10823,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/prepare_decisions.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/prepare_decisions.py",
+   "declared_size": 1472,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/previous_dataset_card.md",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/previous_dataset_card.md",
+   "declared_size": 9563,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/quarantined.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/quarantined.jsonl",
+   "declared_size": 0,
+   "declared_checksum": null,
+   "format": null,
+   "stored": "files/huggingface/TerryJCZhang_OpenSciReasoning-Physics-20K/audit_review7_quarantined.jsonl",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "checksum_check": "no checksum published by source",
+   "provenance_checksum_status": "unverified"
+  },
+  {
+   "name": "audit/review7/references.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/references.json",
+   "declared_size": 8152,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/requirements.txt",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/requirements.txt",
+   "declared_size": 69,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/retained_adjudications.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/retained_adjudications.json",
+   "declared_size": 397,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/scan.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/scan.py",
+   "declared_size": 8458,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/scientific_checks.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/scientific_checks.json",
+   "declared_size": 2652,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/scientific_checks.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/scientific_checks.py",
+   "declared_size": 9829,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/screen.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/screen.py",
+   "declared_size": 3042,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/screening_counts.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/screening_counts.json",
+   "declared_size": 445,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/screening_dispositions.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/screening_dispositions.json",
+   "declared_size": 1828728,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/secondary_candidates.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/secondary_candidates.json",
+   "declared_size": 88908,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/secondary_screen.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/secondary_screen.py",
+   "declared_size": 3965,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/secondary_verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/secondary_verification.json",
+   "declared_size": 25973,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/summary.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/summary.json",
+   "declared_size": 370,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/validate_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/validate_release.py",
+   "declared_size": 7229,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review7/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review7/verification.json",
+   "declared_size": 1181,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/review_notes.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/review_notes.json",
+   "declared_size": 1112,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/symbolic_recheck.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/symbolic_recheck.json",
+   "declared_size": 85,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/trig_recheck.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/trig_recheck.json",
+   "declared_size": 92,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/trig_review.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/trig_review.py",
+   "declared_size": 1496,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/verification.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/verification.json",
+   "declared_size": 1157,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/verify_final_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/verify_final_release.py",
+   "declared_size": 5151,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/verify_proofs.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/verify_proofs.py",
+   "declared_size": 4166,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/verify_release.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/verify_release.py",
+   "declared_size": 4433,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/verify_review3.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/verify_review3.py",
+   "declared_size": 5151,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "audit/verify_review3_science.py",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/audit/verify_review3_science.py",
+   "declared_size": 2683,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "data/train.jsonl",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/data/train.jsonl",
+   "declared_size": 309325802,
+   "declared_checksum": "sha256:f23dd9f42b069563d1712848afdcd7ea68705763b56327d9ce4551b3459cd750",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "manifest.json",
+   "url": "https://huggingface.co/datasets/TerryJCZhang/OpenSciReasoning-Physics-20K/resolve/4f160acaaabc6ebae25fe0113918f20eca99de67/manifest.json",
+   "declared_size": 46077,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
   }
  ],
  "skip_reason": null,
