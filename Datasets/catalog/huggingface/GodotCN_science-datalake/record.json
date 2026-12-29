@@ -1,0 +1,1511 @@
+{
+ "id": "huggingface:GodotCN/science-datalake",
+ "title": "GodotCN/science-datalake",
+ "url": "https://huggingface.co/datasets/GodotCN/science-datalake",
+ "doi": null,
+ "description": "\n  \n\n\n\n  \n  \n  \n  \n  \n  \n\n\n\n\t\n\t\t\n\t\n\t\n\t\tScience Data Lake\n\t\n\nA unified, portable science data lake integrating 7 scholarly datasets (~525 GB Parquet) with cross-dataset DOI normalization, 13 scientific ontologies (1.3M terms), and a reproducible ETL pipeline.\n\nNote: One additional source (Semantic Scholar S2AG) is supported by the pipeline but is not redistributed here due to its API terms of service. See Not Included in This Upload below.\n\n\n\t\n\t\t\n\t\n\t\n\t\tWhat's Unique\n\t\n\nThis dataset enables… See the full description on the dataset page: https://huggingface.co/datasets/GodotCN/science-datalake.",
+ "found_by_keywords": [
+  "science"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://huggingface.co/datasets/GodotCN/science-datalake",
+   "status": "unverified"
+  },
+  "version": {
+   "value": "8897a7aecbc2fc01fbf99e4f835935e1fad81d50",
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-04-07T05:29:01.000Z",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc0-1.0",
+   "normalized": "cc0-1.0",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (huggingface) for 'science'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:d021e9fb61f47bde4638b06bab551f05f42d3aabd7e9701c02e5fd904df9d6e0",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2026-12-29T13:46:05+00:00",
+ "files": [
+  {
+   "name": ".gitattributes",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/.gitattributes",
+   "declared_size": 2556,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "README.md",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/README.md",
+   "declared_size": 13396,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "datalake.duckdb",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/datalake.duckdb",
+   "declared_size": 274432,
+   "declared_checksum": "sha256:4b748b0a21c396a4d0058dfb4ba535bf299974e4975a01c3e54e5eba6c5035c3",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/agrovoc_hierarchy/agrovoc_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/agrovoc_hierarchy/agrovoc_hierarchy.parquet",
+   "declared_size": 329108,
+   "declared_checksum": "sha256:14eb9dfac0c29bf8370eec2f055c748ae5b56031368e30c5b5a91359be9cbe21",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/agrovoc_terms/agrovoc_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/agrovoc_terms/agrovoc_terms.parquet",
+   "declared_size": 375552,
+   "declared_checksum": "sha256:c275924b8e41625f1979cc131edfbddb0ad0a841a52863041cd5f95adb7c6edd",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/agrovoc_xrefs/agrovoc_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/agrovoc_xrefs/agrovoc_xrefs.parquet",
+   "declared_size": 588231,
+   "declared_checksum": "sha256:4ec15640984a1e59d8228f6b383fc0217b575ca85f592a9426e5945541002107",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/chebi_hierarchy/chebi_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/chebi_hierarchy/chebi_hierarchy.parquet",
+   "declared_size": 1261053,
+   "declared_checksum": "sha256:a65eeb5f464bc64cf5fbba855d0d442fc47e4fcb4b3cd1acf2c1b8ff01d3f9c7",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/chebi_terms/chebi_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/chebi_terms/chebi_terms.parquet",
+   "declared_size": 11267095,
+   "declared_checksum": "sha256:3879ddab6d265fd3533c7d71b894dc3519733a2668002a23f80419eb8abbbb40",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "ontologies/chebi_xrefs/chebi_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/chebi_xrefs/chebi_xrefs.parquet",
+   "declared_size": 2583566,
+   "declared_checksum": "sha256:74bf469ab829787fd864b348f8965c5bae628395121747c45f798f88111977bf",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/cso_hierarchy/cso_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/cso_hierarchy/cso_hierarchy.parquet",
+   "declared_size": 397863,
+   "declared_checksum": "sha256:d2e3c5dcf10794c5b0f4f2437da9e7ebd962c083646c635d89566f8ea0a1a412",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/cso_terms/cso_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/cso_terms/cso_terms.parquet",
+   "declared_size": 320594,
+   "declared_checksum": "sha256:67b5e5b5df2d8b6db2a42aee867dd0a16b30bbd8673000f6508767b0b6288b81",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/cso_xrefs/cso_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/cso_xrefs/cso_xrefs.parquet",
+   "declared_size": 240850,
+   "declared_checksum": "sha256:e0759b9330426ac76207178fa2a46bcc8bd7359bd82bd3a91862a0759bba414b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/doid_hierarchy/doid_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/doid_hierarchy/doid_hierarchy.parquet",
+   "declared_size": 80016,
+   "declared_checksum": "sha256:214fbd5cdd5380b7f836e8a58074b3ff0142d1ab40ff5246f985f733df2652c1",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/doid_terms/doid_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/doid_terms/doid_terms.parquet",
+   "declared_size": 911165,
+   "declared_checksum": "sha256:8bd3c7d8c1c309ca4c91ad648ae9c09befc202f3906c9ab28c0a032b865af620",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/doid_xrefs/doid_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/doid_xrefs/doid_xrefs.parquet",
+   "declared_size": 309580,
+   "declared_checksum": "sha256:03f0965b0282ed1d88134f84f2df95c781c51fe01142983c4f67451fb463b72c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/edam_hierarchy/edam_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/edam_hierarchy/edam_hierarchy.parquet",
+   "declared_size": 24083,
+   "declared_checksum": "sha256:cd6ab9c282627c0db0ec201dbd5baa617fc988d0b3b386f0e8128ccb0d43ce14",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/edam_terms/edam_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/edam_terms/edam_terms.parquet",
+   "declared_size": 73652,
+   "declared_checksum": "sha256:a8b3b3ef1d6fce026cad5932dbcf1cd43bf8008b93c2b821e66b30bbb6a5fef5",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/edam_xrefs/edam_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/edam_xrefs/edam_xrefs.parquet",
+   "declared_size": 6209,
+   "declared_checksum": "sha256:04ea3285dabe07c1d58204228f164e7f304614d03d1ccedc2d05becc3e1cdd7f",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/go_hierarchy/go_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/go_hierarchy/go_hierarchy.parquet",
+   "declared_size": 390212,
+   "declared_checksum": "sha256:3fb451941a0e522a42f431d0a6ef50345aa39116c55501f861031f05bf7fe3db",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/go_terms/go_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/go_terms/go_terms.parquet",
+   "declared_size": 3246092,
+   "declared_checksum": "sha256:0ad81273290d172dcb002280b771918dac72bebcaf83c907d6a14318ad75756c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/go_xrefs/go_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/go_xrefs/go_xrefs.parquet",
+   "declared_size": 236630,
+   "declared_checksum": "sha256:8303f6448d88d3a61822430587d78650c916607ca8389d1fbff01551a43219ed",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/hpo_hierarchy/hpo_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/hpo_hierarchy/hpo_hierarchy.parquet",
+   "declared_size": 129542,
+   "declared_checksum": "sha256:49b85336e4d65f6717fdf8f8769130ad00be35025f00222b97c0e08f550ba901",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/hpo_terms/hpo_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/hpo_terms/hpo_terms.parquet",
+   "declared_size": 1241512,
+   "declared_checksum": "sha256:57765ddd077862faf1dc4077a7d663bd71ad47f3080917e6c7ee0e13e4d943a5",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/hpo_xrefs/hpo_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/hpo_xrefs/hpo_xrefs.parquet",
+   "declared_size": 158642,
+   "declared_checksum": "sha256:89657be85335c55138ef72099d4bb142bd68fe70e95f3dcf7a456012d7709b2c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/mesh_terms/mesh_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/mesh_terms/mesh_terms.parquet",
+   "declared_size": 15269000,
+   "declared_checksum": "sha256:5bfa2245bf7bfcb524b9c4b50e75ef0ee3c651fae9fdaad176ab24d797b6ae29",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "ontologies/msc2020_hierarchy/msc2020_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/msc2020_hierarchy/msc2020_hierarchy.parquet",
+   "declared_size": 29821,
+   "declared_checksum": "sha256:ec18068bafca6ce8ff33f68e52b1edb0ec46c96a33470def8b8b4dec72381a5b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/msc2020_terms/msc2020_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/msc2020_terms/msc2020_terms.parquet",
+   "declared_size": 221061,
+   "declared_checksum": "sha256:54131c315bad0cc3968ef07f96558c9436aec99e9824cc3fc8182916bb67da7c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/ncit_hierarchy/ncit_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/ncit_hierarchy/ncit_hierarchy.parquet",
+   "declared_size": 1148673,
+   "declared_checksum": "sha256:13e7906c718b90a246672dc856890b79101959b7b3af41bb455292c2ebdb8f80",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/ncit_terms/ncit_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/ncit_terms/ncit_terms.parquet",
+   "declared_size": 16154136,
+   "declared_checksum": "sha256:c61d4962bc3c195daf6ceeff18594f0613d4d9060983e43d1d3145cada31c4be",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "ontologies/ncit_xrefs/ncit_xrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/ncit_xrefs/ncit_xrefs.parquet",
+   "declared_size": 20689,
+   "declared_checksum": "sha256:9102774d930353c1bfa1fdb93836a81b485e8674efa86d1783caea246cd8573d",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/physh_hierarchy/physh_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/physh_hierarchy/physh_hierarchy.parquet",
+   "declared_size": 202775,
+   "declared_checksum": "sha256:db3e375598621fdef120dc93252c126f28bc949f44cacdddb083d8f69bef5031",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/physh_terms/physh_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/physh_terms/physh_terms.parquet",
+   "declared_size": 147115,
+   "declared_checksum": "sha256:5492f5005f023e8b9360e0929df6bce8e389ee3df2d653e93242c7b8dad61c1c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/stw_hierarchy/stw_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/stw_hierarchy/stw_hierarchy.parquet",
+   "declared_size": 135365,
+   "declared_checksum": "sha256:5dee0d0a4f90d35f112b891a79cbf681fd69a0b519033b320c30a4227633fa0e",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/stw_terms/stw_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/stw_terms/stw_terms.parquet",
+   "declared_size": 211904,
+   "declared_checksum": "sha256:f384977fb39493b441c91d5d14901228ebc544d605bbd951bb7e1957bc4d1e52",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/unesco_hierarchy/unesco_hierarchy.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/unesco_hierarchy/unesco_hierarchy.parquet",
+   "declared_size": 53054,
+   "declared_checksum": "sha256:6386628d8adb2d940949ba12bee95d0878c7f6dedd8ecb30205a67587fc13d2b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ontologies/unesco_terms/unesco_terms.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ontologies/unesco_terms/unesco_terms.parquet",
+   "declared_size": 118815,
+   "declared_checksum": "sha256:af81c9b84e478646aaa94541dcf8badb68b897e677bbe06905ee2e280ef14933",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/authors/authors.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/authors/authors.parquet",
+   "declared_size": 5646956678,
+   "declared_checksum": "sha256:a675d1c7df55edd36c0cc603f3b92cabea8f7bd57219f7bf36b5b37c44e5b8f0",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/authors_counts_by_year/authors_counts_by_year.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/authors_counts_by_year/authors_counts_by_year.parquet",
+   "declared_size": 1454212524,
+   "declared_checksum": "sha256:4b48eec273274766c187a32f1e6d4b17d41f4e564ab138f196208e6c9c8ddcc8",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/authors_ids/authors_ids.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/authors_ids/authors_ids.parquet",
+   "declared_size": 1348001609,
+   "declared_checksum": "sha256:0db868b6d2acba579063f3809d50d9934df1ef22daae4a1f20ce29bb0c6f2857",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/awards/awards.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/awards/awards.parquet",
+   "declared_size": 1986941135,
+   "declared_checksum": "sha256:be539302cfc405eee6f03181ce3bd52ababd536f8a860fe39de81e65373dea72",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/concepts/concepts.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/concepts/concepts.parquet",
+   "declared_size": 4545589,
+   "declared_checksum": "sha256:001e95159c6e9017591c23b5f1752707eae9179d5232f66cf963cafbf5516a62",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/domains/domains.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/domains/domains.parquet",
+   "declared_size": 3569,
+   "declared_checksum": "sha256:7cfa0a4f907eb4c63621d4d134e7bbd90782faf05fa846e8b1029894e369cf63",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/fields/fields.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/fields/fields.parquet",
+   "declared_size": 6793,
+   "declared_checksum": "sha256:2be0ec481d85b0f7bd894c682cd567d579cff7d5400c296ae5e08bba3af75710",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/funders/funders.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/funders/funders.parquet",
+   "declared_size": 2570028,
+   "declared_checksum": "sha256:6bef1acb00a885e68aa06603d2c8aefab10a92fa3a7f98614cb43c8b61365b60",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/institutions/institutions.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/institutions/institutions.parquet",
+   "declared_size": 10750579,
+   "declared_checksum": "sha256:ab936e14d46c2d0d963aadae11ce17023603f8438dc3723bd192b7bf14f230b5",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/publishers/publishers.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/publishers/publishers.parquet",
+   "declared_size": 800587,
+   "declared_checksum": "sha256:e046f438151bacf21c802ea4bd328908c1117cc4c3689c0af7fb365362f3676d",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/sources/sources.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/sources/sources.parquet",
+   "declared_size": 13879430,
+   "declared_checksum": "sha256:bf2f3f33220a7542be1bd468e4e5bba890376f6c25767bb327aa58534f3a0a23",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/subfields/subfields.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/subfields/subfields.parquet",
+   "declared_size": 25535,
+   "declared_checksum": "sha256:b3b78441d1ce5bb64aa42f836b218b527ece32d5a30a2676e0f689a17dd19434",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/topics/topics.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/topics/topics.parquet",
+   "declared_size": 945844,
+   "declared_checksum": "sha256:a072600fe8b131b54b40e0be70f2bc53734acd331f4a1c04080768861635793e",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "openalex/works/works.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works/works.parquet",
+   "declared_size": 134752212966,
+   "declared_checksum": "sha256:842b1e3ac39c597bdcc9ac9ab1a05df3502ed8c45de31f1bf9e45e9f4b1a8751",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_authorships/works_authorships.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_authorships/works_authorships.parquet",
+   "declared_size": 48804651590,
+   "declared_checksum": "sha256:32114f78ede1043a8ebe4a1a8e011a9b4026679ce00e51e44c03e9dd14225984",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_best_oa_location/works_best_oa_location.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_best_oa_location/works_best_oa_location.parquet",
+   "declared_size": 5491714186,
+   "declared_checksum": "sha256:e16d727d6d8392b933cbc3305c7dc7c78933a914ccdbf57ea1d89817a562e91c",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_biblio/works_biblio.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_biblio/works_biblio.parquet",
+   "declared_size": 4130346052,
+   "declared_checksum": "sha256:e01570ad373b1aa1fd6c97dcdac1776f2ffbfca0c6b8b7c35a165e30228b8e39",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_concepts/works_concepts.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_concepts/works_concepts.parquet",
+   "declared_size": 52401699503,
+   "declared_checksum": "sha256:38390dae50bbaf502b6439a8dc9395c1b97fd86b6837f6ea0a38d5a3c84c911b",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_counts_by_year/works_counts_by_year.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_counts_by_year/works_counts_by_year.parquet",
+   "declared_size": 1457297413,
+   "declared_checksum": "sha256:07890ba2d21686148ce4c8399f70807d852830a9beb39e705441b0996ea738a3",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_ids/works_ids.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_ids/works_ids.parquet",
+   "declared_size": 9909613022,
+   "declared_checksum": "sha256:fb5289dcc8f54edac4caec654e655907d7a03d83b562ea6000b2501920e05324",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_keywords/works_keywords.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_keywords/works_keywords.parquet",
+   "declared_size": 40464888075,
+   "declared_checksum": "sha256:34bea886a4ea191ce6dc201f0450dc093a723503d219fb52be93bec54d7d588a",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_locations/works_locations.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_locations/works_locations.parquet",
+   "declared_size": 17290371692,
+   "declared_checksum": "sha256:3a637e06205eabcf4a648a425f320bffa37d8dd2d92603cec4de2d8596b752a0",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_open_access/works_open_access.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_open_access/works_open_access.parquet",
+   "declared_size": 6112363394,
+   "declared_checksum": "sha256:4b99d398213b2858ad76c32bc8ffbd1e52daea6191de42fe0ef4b96972f72488",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_referenced_works/works_referenced_works.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_referenced_works/works_referenced_works.parquet",
+   "declared_size": 21421697980,
+   "declared_checksum": "sha256:00306815acc771c1248ab7af04b8f5169e6e8f20338f5b11d4ca417318fc9c52",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_related_works/works_related_works.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_related_works/works_related_works.parquet",
+   "declared_size": 16904791212,
+   "declared_checksum": "sha256:84838863ff5eba01bc9ba61c9c366efc1a062f8ce3fd3eae734e78258d4561fb",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "openalex/works_topics/works_topics.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/openalex/works_topics/works_topics.parquet",
+   "declared_size": 8175113316,
+   "declared_checksum": "sha256:951ea214350dc0f29fe497f34f39d22bf22a56c5884e018d8427039cab30cf08",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "p2p/preprint_to_paper/preprint_to_paper.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/p2p/preprint_to_paper/preprint_to_paper.parquet",
+   "declared_size": 189676236,
+   "declared_checksum": "sha256:f1e660f55bc055208e822e4a3c5b7e815585f5395e8b890c2ad5dd1c4fcf3ed4",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "p2p/preprint_to_paper/preprint_to_paper_grayzone.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/p2p/preprint_to_paper/preprint_to_paper_grayzone.parquet",
+   "declared_size": 7540,
+   "declared_checksum": "sha256:802941da35dd64c9fc59b3d76faef4e9f2c849501215cc5852dedfc7f9b8da31",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/areas/areas.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/areas/areas.parquet",
+   "declared_size": 2292,
+   "declared_checksum": "sha256:02b4e8989a26fec10a99ad81d3a9ed69b788c1d0ab14b7233c26a5fcb596cab8",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/book_indices/book_indices.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/book_indices/book_indices.parquet",
+   "declared_size": 41491,
+   "declared_checksum": "sha256:d058879facd9142012585efdcf69c9f070407aa77617baad3397e285d0a06f0a",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/code_repos/code_repos.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/code_repos/code_repos.parquet",
+   "declared_size": 5766098,
+   "declared_checksum": "sha256:1a2b8dfd88928f34dbddd5e9abddcae033c4f7d7e8eb9d8c0f2dd61d67a85ede",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/collection_isin_area/collection_isin_area.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/collection_isin_area/collection_isin_area.parquet",
+   "declared_size": 7698,
+   "declared_checksum": "sha256:853526d81006e93b54a2ff1c30ba83477dce89f137929bf7716e4711c6cb5b0d",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/collections/collections.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/collections/collections.parquet",
+   "declared_size": 13237,
+   "declared_checksum": "sha256:6d561df6ea5216e3e21f281f38e5427c5fe0d9c96c6ff540abf3f51005557b07",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/conferences/conferences.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/conferences/conferences.parquet",
+   "declared_size": 17794,
+   "declared_checksum": "sha256:180570f77882ed11bb5d5b681dec37e280f568a73e59d5f3e7beb58efe5bdc55",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/cso_topics/cso_topics.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/cso_topics/cso_topics.parquet",
+   "declared_size": 33853,
+   "declared_checksum": "sha256:42d1ae4ec5bc820c59ea4deff36837b7a566b9fc03a174af367df0f83a134a60",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/dataset_has_task/dataset_has_task.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/dataset_has_task/dataset_has_task.parquet",
+   "declared_size": 183664,
+   "declared_checksum": "sha256:e393961bbab515696c2e4c84e1b224a8fae09ba883dc5b923e82c4c4c792af90",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/datasets/datasets.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/datasets/datasets.parquet",
+   "declared_size": 4906420,
+   "declared_checksum": "sha256:34a2e378d769683032f555f45515be3f0a972d6105e68a3c371c23f3311f9fee",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/method_isin_collection/method_isin_collection.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/method_isin_collection/method_isin_collection.parquet",
+   "declared_size": 37075,
+   "declared_checksum": "sha256:65e6476983157bfb7a1712558cb4571d29dc2cad3b8bdb991e836bfa8567f091",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/methods/methods.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/methods/methods.parquet",
+   "declared_size": 937519,
+   "declared_checksum": "sha256:df8d43071ed6be07c6d2b8c5f3a589ed9121354ac82742a817c6acb4d382131b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/paper_has_code/paper_has_code.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_has_code/paper_has_code.parquet",
+   "declared_size": 13024321,
+   "declared_checksum": "sha256:616f13a10194c7002c9adf084d4ce0c587d90a2e448b8d18f079a458dc4c4aa5",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/paper_has_embedding/paper_has_embedding.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_has_embedding/paper_has_embedding.parquet",
+   "declared_size": 2434268507,
+   "declared_checksum": "sha256:b1fea20ed7fe514aee9641cf0d46fb3993cbe1031f3129fdffd1e13245794376",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/paper_has_openalexAuthorID/paper_has_openalexAuthorID.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_has_openalexAuthorID/paper_has_openalexAuthorID.parquet",
+   "declared_size": 22259591,
+   "declared_checksum": "sha256:cfa66f8b4e3613091d9c684c5451479c92bbac2d5378ed0a3dc941e4de464cbe",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/paper_has_openalexWorkID/paper_has_openalexWorkID.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_has_openalexWorkID/paper_has_openalexWorkID.parquet",
+   "declared_size": 13384380,
+   "declared_checksum": "sha256:d6dede2d72b3ca43e82c2737d581639d0da2d9bfadcd326a093f7c74702487ef",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/paper_has_task/paper_has_task.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_has_task/paper_has_task.parquet",
+   "declared_size": 13616407,
+   "declared_checksum": "sha256:32f9f5b445833322cb06e16367d42fe8e4ccf8c951d2a6e009eb54e9add6c88a",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/paper_introduces_dataset/paper_introduces_dataset.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_introduces_dataset/paper_introduces_dataset.parquet",
+   "declared_size": 963572,
+   "declared_checksum": "sha256:448150b4184519ef7ed98ee5401e55024b62107310d16c1574a1dda86cb6004b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/paper_introduces_method/paper_introduces_method.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_introduces_method/paper_introduces_method.parquet",
+   "declared_size": 67972,
+   "declared_checksum": "sha256:e6180fb6cd944cde154fe325ee1dea7a3bdc18ae04d1acf9b24cea4e8c8396a1",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/paper_isin_conference/paper_isin_conference.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_isin_conference/paper_isin_conference.parquet",
+   "declared_size": 2599256,
+   "declared_checksum": "sha256:1adc4eeba5c6d26ddfaefcf1519f14efd0bcdb1d28c31d4ac69561c9c07d3f3f",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/paper_links/paper_links.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_links/paper_links.parquet",
+   "declared_size": 16466366,
+   "declared_checksum": "sha256:2e4f071ad76a92157add1fde179e2c40c74503849acb988491469db841f25f16",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/paper_uses_method/paper_uses_method.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/paper_uses_method/paper_uses_method.parquet",
+   "declared_size": 6008732,
+   "declared_checksum": "sha256:9b28415a5d46bbd464e8a3f9373a0eeb6848a4bdc1677d3fca6c0d7ae12c0e75",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/papers/papers.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/papers/papers.parquet",
+   "declared_size": 370029995,
+   "declared_checksum": "sha256:0d1d5d49bf4dd79faa4051320a94664f649e310c917a9f84780cf065551b1daf",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/papers_fulltexts/papers_fulltexts.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/papers_fulltexts/papers_fulltexts.parquet",
+   "declared_size": 3649092960,
+   "declared_checksum": "sha256:9c13ed99c3e380c16838c4f56d741410c98a87438f89d073430a3220e090d0ff",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/patent_cites_paper/patent_cites_paper.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/patent_cites_paper/patent_cites_paper.parquet",
+   "declared_size": 3347230,
+   "declared_checksum": "sha256:117785748dd608db18720e82114606588ced3866f473bb7b5127508ea9189d99",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/patent_paper_pairs/patent_paper_pairs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/patent_paper_pairs/patent_paper_pairs.parquet",
+   "declared_size": 143471,
+   "declared_checksum": "sha256:5b533d0699bc6c50d43ae3c853fda6695666ac3b10bc230115dc41841496f8a2",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "pwc/patents/patents.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/patents/patents.parquet",
+   "declared_size": 33144945,
+   "declared_checksum": "sha256:7a38618dab80aa41a67c55074cebd827d4b71e5ae85c0b7af0750e0290e5e13b",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "pwc/tasks/tasks.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/pwc/tasks/tasks.parquet",
+   "declared_size": 451533,
+   "declared_checksum": "sha256:f97e85aca1775007316be5f3fde4d7a1f3c2a4c2c5f9e9f2babde9bf07fa5575",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "retwatch/retraction_watch/retraction_watch.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/retwatch/retraction_watch/retraction_watch.parquet",
+   "declared_size": 10221619,
+   "declared_checksum": "sha256:1672157ce6facb36a45f7ee47c5547118c6954e3fb0b970fce5c7b8dede23c3f",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ros/patent_paper_pairs/patent_paper_pairs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ros/patent_paper_pairs/patent_paper_pairs.parquet",
+   "declared_size": 5099745,
+   "declared_checksum": "sha256:9674857f6cdb75889fa1f609174f92f58bc3673ed06f1cb7874869d878ba3748",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ros/patent_paper_pairs_plus/patent_paper_pairs_plus.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ros/patent_paper_pairs_plus/patent_paper_pairs_plus.parquet",
+   "declared_size": 6472289,
+   "declared_checksum": "sha256:5834d71daa8ecf80fda457e0c38fa879a734e3e79c4d2cafee28783b6db599c5",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "ros/pcs_oa/pcs_oa.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/ros/pcs_oa/pcs_oa.parquet",
+   "declared_size": 309852990,
+   "declared_checksum": "sha256:76af22e5f457a96090bc908a8489f2d555e2e6818e61408dc42d01c39532272e",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/funders.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/funders.parquet",
+   "declared_size": 9733461,
+   "declared_checksum": "sha256:e4124549a450ca004be8a4d2ddda95da64068fd043f9d1e1e38f326dc4211ea3",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/hit_papers_level0.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/hit_papers_level0.parquet",
+   "declared_size": 2694352977,
+   "declared_checksum": "sha256:453bf5e5fe4bd2427b467c35aaea36a9d5c1b8b61d1e01d84496fd7fd5e6d6aa",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/hit_papers_level1.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/hit_papers_level1.parquet",
+   "declared_size": 2706364051,
+   "declared_checksum": "sha256:f79ddf6e417e9d601ae04e6c898c72bc7b60118d3967cb03fe6fc708eab953ae",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/normalized_citations_level0.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/normalized_citations_level0.parquet",
+   "declared_size": 4228594336,
+   "declared_checksum": "sha256:28cf2c4df74b757d006a3ce2cd262ed07541a7abf67ff3c3796ace5d8995e4da",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/normalized_citations_level1.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/normalized_citations_level1.parquet",
+   "declared_size": 5852537374,
+   "declared_checksum": "sha256:f0703760d9461837194cf0cca059fca9fd40ce764a4a58f0167b813ee89f263b",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_affiliations.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_affiliations.parquet",
+   "declared_size": 5271363,
+   "declared_checksum": "sha256:8cb50e952aceac7226bbed08828050e9c2af46f46e975c0638493d3d6a81f65e",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_affl_assoc_affl.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_affl_assoc_affl.parquet",
+   "declared_size": 312783,
+   "declared_checksum": "sha256:3eeb1891867c37151033bba3ef54a8b7f26a6ac360937928c7b1c7e34acb1b0f",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_author_details.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_author_details.parquet",
+   "declared_size": 4003024526,
+   "declared_checksum": "sha256:62c373c747d74879585c3b1cfbbe70971c86927ec4fbc601482d3c2513ad9c1a",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_authors.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_authors.parquet",
+   "declared_size": 2393613254,
+   "declared_checksum": "sha256:17669bf36ddfe2c6fcebd759bdbc292269d3651292792babe0211a6161ae492e",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_authors_paperid.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_authors_paperid.parquet",
+   "declared_size": 12117262877,
+   "declared_checksum": "sha256:c97f4552f22d8e05b1c2bb70746b5a16f29c41c2807738d3c49f3852573910f2",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_clinicaltrials_metadata.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_clinicaltrials_metadata.parquet",
+   "declared_size": 34190464,
+   "declared_checksum": "sha256:75eabb6d903f24181341d0db61fa885129799b5939ee90c2b2257783297761eb",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_fields.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_fields.parquet",
+   "declared_size": 41206,
+   "declared_checksum": "sha256:f78b1fc5287de26aee57665943a50c95aa980420449d7c099c351600cd584c7a",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_link_clinicaltrials.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_link_clinicaltrials.parquet",
+   "declared_size": 4567637,
+   "declared_checksum": "sha256:0effbb06cb20b8446c3b6016d895c3d644290843e96d325e8ab40078e9a8d94f",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_link_newsfeed.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_link_newsfeed.parquet",
+   "declared_size": 33966264,
+   "declared_checksum": "sha256:1a1593fd6d501351cc8232cf9986da6787a34db1ebdba01e18b35577bee8b5a0",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_link_nih.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_link_nih.parquet",
+   "declared_size": 51506185,
+   "declared_checksum": "sha256:7bd4f0daeb41efbd241ef51564580882186cf067b4679b52555b17f342fba046",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_link_nobellaureates.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_link_nobellaureates.parquet",
+   "declared_size": 482106,
+   "declared_checksum": "sha256:dd460055c2ed05d836ff0be995de4ad7754175d83ca68a4d8fd016d7b31c782b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_link_nsf.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_link_nsf.parquet",
+   "declared_size": 16641218,
+   "declared_checksum": "sha256:c27288455727c5d3c584b8d38183cd149e0f07b79fa21fc6a9b8ce135e2d4b88",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_link_patents.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_link_patents.parquet",
+   "declared_size": 330056856,
+   "declared_checksum": "sha256:4f1cea34bbe78b4239c7e8b7cb98d0dc2b577c44726dfb160caa5ccf0a6a99b2",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_link_twitter.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_link_twitter.parquet",
+   "declared_size": 383022268,
+   "declared_checksum": "sha256:eae031a825c8a6c850f393f3fc721556eb34fb757eafd83f56efa89a95295202",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_newsfeed_metadata.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_newsfeed_metadata.parquet",
+   "declared_size": 74444686,
+   "declared_checksum": "sha256:685173f15532f005e684a0cec69cd190bb3ad9afc3ae1c9ec271986dd3a2fb60",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_nih_metadata.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_nih_metadata.parquet",
+   "declared_size": 9577113,
+   "declared_checksum": "sha256:52bbcd1add461d52d060b86e67664a7af106de44281dfdc7097176ed9a7becc6",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_nsf_metadata.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_nsf_metadata.parquet",
+   "declared_size": 9269655,
+   "declared_checksum": "sha256:c2dbcce793be2d8d68f50db103f1347fcdb4eafb8f4b0134ebdff6d944458e66",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_paper_author_affiliation.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_paper_author_affiliation.parquet",
+   "declared_size": 6862441844,
+   "declared_checksum": "sha256:6b468f3f562b9e1292d8d656909990790ab8512d0a1e45dbec13b9d0900ca6ef",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_paperfields.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_paperfields.parquet",
+   "declared_size": 10642677839,
+   "declared_checksum": "sha256:2c9f1061aff9bdf636c8a1fe72a2d657ad9056a0a2c79552e28540ce3ca76cfe",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_paperrefs.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_paperrefs.parquet",
+   "declared_size": 19518597600,
+   "declared_checksum": "sha256:ee51617318e9b8d0613d1542b94e04521f2bf78ea32a0e06de1bcb2c0f532a3b",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_papers.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_papers.parquet",
+   "declared_size": 5261714692,
+   "declared_checksum": "sha256:6aa915684d32440978e80269d58ba4a19473a04b326ccc79c7e9bebc0e608bc9",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_papers_pmid_pmcid.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_papers_pmid_pmcid.parquet",
+   "declared_size": 156076224,
+   "declared_checksum": "sha256:5e5ecde4de9e9efe3d38c10ced4ea5ff200f2bdc0d56648a16f7713c574471fe",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_papersources.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_papersources.parquet",
+   "declared_size": 4375975096,
+   "declared_checksum": "sha256:6a8daa489bca8f4f416cabada6fb20062b93a456165d8397d1b9cd3e23e8caf2",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_sources.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_sources.parquet",
+   "declared_size": 8904295,
+   "declared_checksum": "sha256:d9f3eba0f94b571c60fcefd3d6d7a079ee322734b2f234e6d4e2a9e4fb4fadbd",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "sciscinet/core/sciscinet_twitter_metadata.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/core/sciscinet_twitter_metadata.parquet",
+   "declared_size": 1343621812,
+   "declared_checksum": "sha256:bef297be3eab916503e17fb309c631ffa48012a7f4fae98a0e79ffdec9acb397",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "sciscinet/large/sciscinet_paperdetails_clean.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/sciscinet/large/sciscinet_paperdetails_clean.parquet",
+   "declared_size": 78170891363,
+   "declared_checksum": "sha256:f6109b332fa9b90b79ba1129c0e5c2139c84cd523d68df16b86ac29e146a7f46",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/coverage_stats/coverage_summary.json",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/coverage_stats/coverage_summary.json",
+   "declared_size": 266,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/coverage_stats/upset_data.json",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/coverage_stats/upset_data.json",
+   "declared_size": 7451,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/coverage_stats/year_distribution.json",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/coverage_stats/year_distribution.json",
+   "declared_size": 3613,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/ontology_bridges/data_0.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/ontology_bridges/data_0.parquet",
+   "declared_size": 16839,
+   "declared_checksum": "sha256:2e9ae36ee50a1f3d4d7b0f88111cb32bdd6ac1894f8f87f522a0d96e7818315c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/topic_ontology_map/data_0.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/topic_ontology_map/data_0.parquet",
+   "declared_size": 378514,
+   "declared_checksum": "sha256:af63de19c13bf332fe6ca553ccc5d7ea67b29031d670b994cffc22826c318372",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_0.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_0.parquet",
+   "declared_size": 986686207,
+   "declared_checksum": "sha256:75cd3d29f5dc847e8d38191a882ad9124b5f4170e405b3f151cfec664c83d8ae",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_1.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_1.parquet",
+   "declared_size": 997113173,
+   "declared_checksum": "sha256:8775d2360c234469535af911f2507b3ee8a5e95e6b08ae7c35298cda7b7c63a4",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_10.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_10.parquet",
+   "declared_size": 1023473389,
+   "declared_checksum": "sha256:b9e3465c9729fda1f8c65c3d191c0d28c38b591d0f9a9f687fbaf1e2ec44c2aa",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_11.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_11.parquet",
+   "declared_size": 945759128,
+   "declared_checksum": "sha256:877368345c93449c0f840b74401672fc9ba6f166cc694793d825cb0257929d26",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_12.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_12.parquet",
+   "declared_size": 1076450341,
+   "declared_checksum": "sha256:d241dde0474750d8454539a67054b8b4a4e032b3e891b228d8b44aec1a1e6770",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_13.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_13.parquet",
+   "declared_size": 976465546,
+   "declared_checksum": "sha256:9efe8dd129670046022770412637ca000f5152822bc0f7b20f55f1316ab22135",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_14.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_14.parquet",
+   "declared_size": 1024052818,
+   "declared_checksum": "sha256:24f50f397326f3723eeee7940fff8e99407bf11d3c0955c093a54c9266744530",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_15.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_15.parquet",
+   "declared_size": 1007742098,
+   "declared_checksum": "sha256:406f2230919c56578c3786e36c87fa4ed2b7e8c29f35246e6c892ee4fe699ab5",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_16.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_16.parquet",
+   "declared_size": 2450333,
+   "declared_checksum": "sha256:64f628d76e83ce449eae01760134c418844eb8fa9a5b87665cf5004f2352d3a7",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_17.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_17.parquet",
+   "declared_size": 2460660,
+   "declared_checksum": "sha256:ad62dc62acb0c06b28a7d3cb61b4d3d42346b68adabb9d22f2dc185bb2455aff",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_18.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_18.parquet",
+   "declared_size": 2453025,
+   "declared_checksum": "sha256:208b9b65a11f636a5fdedef6059597f1f20bbe570dbc033095ad0140ec0a0a99",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_19.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_19.parquet",
+   "declared_size": 2446209,
+   "declared_checksum": "sha256:1e970c4b164f057ea6eef06d4e4981b88a3e3d0402514ac4966404ffb4bee4ee",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_2.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_2.parquet",
+   "declared_size": 978164380,
+   "declared_checksum": "sha256:deb3e115ac7f3bc4b8861751eb83bb1aa3af60a47b8af9f61e833d2945244771",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_20.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_20.parquet",
+   "declared_size": 2461110,
+   "declared_checksum": "sha256:9498933dce084180deb3f803e20afd2f742891560217ca78ea183a67438a6280",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_21.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_21.parquet",
+   "declared_size": 2426257,
+   "declared_checksum": "sha256:ac8d630f9f9dab7962a9c3b270ca8b94b0568c39367f24a218458b03cb724979",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_22.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_22.parquet",
+   "declared_size": 2453533,
+   "declared_checksum": "sha256:9561dcfa20a1cf260f5f78ed701b6bba787146775c199fb6cbbf00f07b3239d2",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_23.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_23.parquet",
+   "declared_size": 2452768,
+   "declared_checksum": "sha256:e0549784c1cc8988223f7de02033a273898f96caba237cd0e8009f871d7e8640",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_24.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_24.parquet",
+   "declared_size": 2157137,
+   "declared_checksum": "sha256:9fca67cdd0f729e28fcaaac364a78518f31f538d4ee13a993bdab977c6e6a064",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_25.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_25.parquet",
+   "declared_size": 2754305,
+   "declared_checksum": "sha256:3c93be5b7a53e1dd63804c0fbe6ea000a7c7a32c0fdd35c000af43b26a096210",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_26.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_26.parquet",
+   "declared_size": 2452244,
+   "declared_checksum": "sha256:11692dd9ffb0e90c4ce4eae6fb55c1979ced3174a83a2ed8e622e3f560133357",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_27.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_27.parquet",
+   "declared_size": 2472300,
+   "declared_checksum": "sha256:ef4dda866392255b9bc25867b2ae02fedee0b61f803d3e6249624a4b3c415ba5",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_28.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_28.parquet",
+   "declared_size": 2459360,
+   "declared_checksum": "sha256:ea81b1ad7d3f82e9919476ed30ef96778e28e9665c1668bd048c23360a9bf37b",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_29.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_29.parquet",
+   "declared_size": 2424170,
+   "declared_checksum": "sha256:0e570fcc0c1f3b997187031688de4ff285cacc3dc7d001547982ade6d1363001",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_3.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_3.parquet",
+   "declared_size": 909211908,
+   "declared_checksum": "sha256:f8b9a2849a1f9edf1f1b24d5180e564ebafcc7ad1f3b25d1340ceb900e3195f2",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_30.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_30.parquet",
+   "declared_size": 2448745,
+   "declared_checksum": "sha256:817ce58d0bc0c9bb94c5fccd7db6875425567e1fbde9fe6adb657e3c3bb6baf8",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_31.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_31.parquet",
+   "declared_size": 2440018,
+   "declared_checksum": "sha256:72ca0eab5041dfb7ed9b57c1ddcaa93353c9fb9fd3fbad3562438c3fface6f7c",
+   "format": null,
+   "stored": null,
+   "skipped": "repository file budget (300 MB) reached"
+  },
+  {
+   "name": "xref/unified_papers/data_4.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_4.parquet",
+   "declared_size": 1116031710,
+   "declared_checksum": "sha256:a6fece6ed975e700fed910548b9d40e7888999addb7ac8d137e4668e9f389afa",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_5.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_5.parquet",
+   "declared_size": 1049476861,
+   "declared_checksum": "sha256:8ac1aa18328c6e9ffb81fad46ffbde5534e76bea7f71a3d344af9decd10d9f7e",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_6.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_6.parquet",
+   "declared_size": 1060712596,
+   "declared_checksum": "sha256:833a22db861e41be8daa2269f0dfd759023bc81f27b9ab3ddd45c4332e0b7a18",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_7.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_7.parquet",
+   "declared_size": 983396114,
+   "declared_checksum": "sha256:7653ac1d272b15b245642bdf6117bd783ec4aa910a1e0244689b9afdf197ce68",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_8.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_8.parquet",
+   "declared_size": 967927460,
+   "declared_checksum": "sha256:a90d70dd2232c578feb83f53b51aad62edd9ca92175b9acbb1ea35b7b641df28",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  },
+  {
+   "name": "xref/unified_papers/data_9.parquet",
+   "url": "https://huggingface.co/datasets/GodotCN/science-datalake/resolve/8897a7aecbc2fc01fbf99e4f835935e1fad81d50/xref/unified_papers/data_9.parquet",
+   "declared_size": 873175822,
+   "declared_checksum": "sha256:529a11a46ab697437c2586413ef6d22aab05408fba598aa82a4feb955263ae7e",
+   "format": null,
+   "stored": null,
+   "skipped": "larger than 10 MB"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
