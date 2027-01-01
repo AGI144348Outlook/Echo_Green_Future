@@ -1,0 +1,98 @@
+{
+ "id": "huggingface:seonjeongh/science_reasoning",
+ "title": "seonjeongh/science_reasoning",
+ "url": "https://huggingface.co/datasets/seonjeongh/science_reasoning",
+ "doi": null,
+ "description": "\n\t\n\t\t\n\t\n\t\n\t\tscience_reasoning\n\t\n\nMistral-7B의 과학 지식·추론 능력 향상을 위해 6개 공개 과학 객관식 QA 데이터셋을 통일 포맷으로 변환하고, ARC-Challenge test와의 오염을 제거한 데이터셋입니다.\n\n\t\n\t\t\n\t\n\t\n\t\t원본 데이터셋\n\t\n\n\nallenai/sciq\nallenai/openbookqa (main)\nallenai/qasc\nallenai/quartz\nallenai/ai2_arc (ARC-Easy / ARC-Challenge)\nnguyen-brat/worldtree\n\n\n\t\n\t\t\n\t\n\t\n\t\t전처리\n\t\n\n\n포맷 통일: 각 데이터셋의 서로 다른 스키마를 unique_id, orig_id, source, question, choices, answer, support 필드로 변환. support는 근거 문단/문장으로, 데이터셋별 원본 필드(support/fact/para/cot)에서 구성하거나 없으면 빈 문자열.… See the full description on the dataset page: https://huggingface.co/datasets/seonjeongh/science_reasoning.",
+ "found_by_keywords": [
+  "science"
+ ],
+ "topic_section": "echo study topics",
+ "provenance": {
+  "source": {
+   "value": "https://huggingface.co/datasets/seonjeongh/science_reasoning",
+   "status": "unverified"
+  },
+  "version": {
+   "value": "1d23a9311e55513f7f3e4868b1bfd0189322d79b",
+   "status": "unverified"
+  },
+  "date": {
+   "value": "2026-07-23T11:13:28.000Z",
+   "status": "unverified"
+  },
+  "license": {
+   "value": "cc-by-nc-sa-4.0",
+   "normalized": "cc-by-nc",
+   "status": "unverified"
+  },
+  "method": {
+   "value": "catalog API search (huggingface) for 'science'",
+   "status": "unverified"
+  },
+  "checksum": {
+   "value": "sha256:27522ebfcc5a3c463022a0746ab752bcfe6b280cd62881037fb2064f4a262a0e",
+   "of": "record.raw.json.gz (uncompressed)",
+   "status": "unverified"
+  }
+ },
+ "fetched_at": "2027-01-01T11:30:27+00:00",
+ "files": [
+  {
+   "name": ".gitattributes",
+   "url": "https://huggingface.co/datasets/seonjeongh/science_reasoning/resolve/1d23a9311e55513f7f3e4868b1bfd0189322d79b/.gitattributes",
+   "declared_size": 2610,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "README.md",
+   "url": "https://huggingface.co/datasets/seonjeongh/science_reasoning/resolve/1d23a9311e55513f7f3e4868b1bfd0189322d79b/README.md",
+   "declared_size": 1881,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "qra/train.jsonl",
+   "url": "https://huggingface.co/datasets/seonjeongh/science_reasoning/resolve/1d23a9311e55513f7f3e4868b1bfd0189322d79b/qra/train.jsonl",
+   "declared_size": 15320667,
+   "declared_checksum": "sha256:512747e823e3b5ec38c85d10382059ad1c71bda55e0bc6940d0a90b16a28f68d",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "qra/valid.jsonl",
+   "url": "https://huggingface.co/datasets/seonjeongh/science_reasoning/resolve/1d23a9311e55513f7f3e4868b1bfd0189322d79b/qra/valid.jsonl",
+   "declared_size": 1266493,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "total/train.jsonl",
+   "url": "https://huggingface.co/datasets/seonjeongh/science_reasoning/resolve/1d23a9311e55513f7f3e4868b1bfd0189322d79b/total/train.jsonl",
+   "declared_size": 18442406,
+   "declared_checksum": "sha256:922af161b3930e053e3f294747488023ed14dce92948c77d3cea78e2e4706bf6",
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  },
+  {
+   "name": "total/valid.jsonl",
+   "url": "https://huggingface.co/datasets/seonjeongh/science_reasoning/resolve/1d23a9311e55513f7f3e4868b1bfd0189322d79b/total/valid.jsonl",
+   "declared_size": 1799555,
+   "declared_checksum": null,
+   "format": null,
+   "stored": null,
+   "skipped": "license 'cc-by-nc' is not on the download list"
+  }
+ ],
+ "skip_reason": null,
+ "executable": false
+}
